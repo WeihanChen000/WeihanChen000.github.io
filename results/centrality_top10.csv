@@ -1,0 +1,121 @@
+﻿year,metric,rank,author,author_id,score
+2020,degree,1,F. Maxwell Harper,name:f. maxwell harper,0.020681
+2020,degree,2,Ed H. Chi,orcid:0000-0003-3230-5338,0.020681
+2020,degree,3,Xiao Lin,name:xiao lin,0.019465
+2020,degree,4,Yongfeng Zhang,name:yongfeng zhang,0.019465
+2020,degree,5,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.018248
+2020,degree,6,Barry Smyth,orcid:0000-0003-0962-3362,0.018248
+2020,degree,7,Jilin Chen,name:jilin chen,0.017032
+2020,degree,8,Qian Zhao,name:qian zhao,0.017032
+2020,degree,9,Wenwu Ou,name:wenwu ou,0.017032
+2020,degree,10,Paolo Cremonesi,orcid:0000-0002-1253-8081,0.017032
+2020,betweenness,1,Qian Zhao,name:qian zhao,0.001395
+2020,betweenness,2,F. Maxwell Harper,name:f. maxwell harper,0.000701
+2020,betweenness,3,Ed H. Chi,orcid:0000-0003-3230-5338,0.000670
+2020,betweenness,4,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.000668
+2020,betweenness,5,Paolo Cremonesi,orcid:0000-0002-1253-8081,0.000530
+2020,betweenness,6,Jilin Chen,name:jilin chen,0.000379
+2020,betweenness,7,Dietmar Jannach,orcid:0000-0002-4698-8507,0.000373
+2020,betweenness,8,Martijn C. Willemsen,orcid:0000-0001-5908-9511,0.000370
+2020,betweenness,9,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.000323
+2020,betweenness,10,Robin Burke,orcid:0000-0001-5766-6434,0.000308
+2020,PageRank,1,Julian J. McAuley,orcid:0000-0003-0955-7588,0.004392
+2020,PageRank,2,F. Maxwell Harper,name:f. maxwell harper,0.004332
+2020,PageRank,3,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.003601
+2020,PageRank,4,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.003598
+2020,PageRank,5,Barry Smyth,orcid:0000-0003-0962-3362,0.003518
+2020,PageRank,6,Francesco Ricci,orcid:0000-0001-5931-5566,0.003268
+2020,PageRank,7,Dietmar Jannach,orcid:0000-0002-4698-8507,0.003234
+2020,PageRank,8,Noam Koenigstein,orcid:0000-0001-8219-4512,0.003114
+2020,PageRank,9,Paolo Cremonesi,orcid:0000-0002-1253-8081,0.003000
+2020,PageRank,10,Pigi Kouki,name:pigi kouki,0.002797
+2021,degree,1,Ed H. Chi,orcid:0000-0003-3230-5338,0.023000
+2021,degree,2,Qian Zhao,name:qian zhao,0.022000
+2021,degree,3,Alykhan Tejani,name:alykhan tejani,0.018000
+2021,degree,4,Pranay Kumar Myana,name:pranay kumar myana,0.018000
+2021,degree,5,Sofia Ira Ktena,name:sofia ira ktena,0.018000
+2021,degree,6,Wenzhe Shi,orcid:0000-0002-9750-6379,0.018000
+2021,degree,7,Barry Smyth,orcid:0000-0003-0962-3362,0.018000
+2021,degree,8,F. Maxwell Harper,name:f. maxwell harper,0.017000
+2021,degree,9,Xiao Lin,name:xiao lin,0.016000
+2021,degree,10,Yongfeng Zhang,name:yongfeng zhang,0.016000
+2021,betweenness,1,Qian Zhao,name:qian zhao,0.002167
+2021,betweenness,2,Ed H. Chi,orcid:0000-0003-3230-5338,0.000999
+2021,betweenness,3,Panagiotis Symeonidis,name:panagiotis symeonidis,0.000837
+2021,betweenness,4,Markus Zanker,name:markus zanker,0.000833
+2021,betweenness,5,F. Maxwell Harper,name:f. maxwell harper,0.000651
+2021,betweenness,6,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.000644
+2021,betweenness,7,Francesco Ricci,orcid:0000-0001-5931-5566,0.000508
+2021,betweenness,8,Barry Smyth,orcid:0000-0003-0962-3362,0.000504
+2021,betweenness,9,Paolo Cremonesi,orcid:0000-0002-1253-8081,0.000486
+2021,betweenness,10,Dietmar Jannach,orcid:0000-0002-4698-8507,0.000380
+2021,PageRank,1,F. Maxwell Harper,name:f. maxwell harper,0.003690
+2021,PageRank,2,Julian J. McAuley,orcid:0000-0003-0955-7588,0.003612
+2021,PageRank,3,Qian Zhao,name:qian zhao,0.003520
+2021,PageRank,4,Barry Smyth,orcid:0000-0003-0962-3362,0.003461
+2021,PageRank,5,Dietmar Jannach,orcid:0000-0002-4698-8507,0.003246
+2021,PageRank,6,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.003135
+2021,PageRank,7,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.003057
+2021,PageRank,8,Noam Koenigstein,orcid:0000-0001-8219-4512,0.003005
+2021,PageRank,9,Ed H. Chi,orcid:0000-0003-3230-5338,0.002656
+2021,PageRank,10,Aonghus Lawlor,orcid:0000-0002-6160-4639,0.002588
+2022,degree,1,Ed H. Chi,orcid:0000-0003-3230-5338,0.025461
+2022,degree,2,Yongfeng Zhang,name:yongfeng zhang,0.022827
+2022,degree,3,Qian Zhao,name:qian zhao,0.019315
+2022,degree,4,Alykhan Tejani,name:alykhan tejani,0.015803
+2022,degree,5,Pranay Kumar Myana,name:pranay kumar myana,0.015803
+2022,degree,6,Sofia Ira Ktena,name:sofia ira ktena,0.015803
+2022,degree,7,Minmin Chen,orcid:0000-0002-7342-9022,0.015803
+2022,degree,8,Wenzhe Shi,orcid:0000-0002-9750-6379,0.015803
+2022,degree,9,Barry Smyth,orcid:0000-0003-0962-3362,0.015803
+2022,degree,10,F. Maxwell Harper,name:f. maxwell harper,0.014925
+2022,betweenness,1,Qian Zhao,name:qian zhao,0.003463
+2022,betweenness,2,Martijn C. Willemsen,orcid:0000-0001-5908-9511,0.002662
+2022,betweenness,3,Alain Starke,orcid:0000-0002-9873-8016,0.002342
+2022,betweenness,4,Christoph Trattner,orcid:0000-0002-1193-0508,0.002233
+2022,betweenness,5,Ed H. Chi,orcid:0000-0003-3230-5338,0.001589
+2022,betweenness,6,Leandro Balby Marinho,orcid:0000-0001-7599-372X,0.001426
+2022,betweenness,7,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.001270
+2022,betweenness,8,F. Maxwell Harper,name:f. maxwell harper,0.000915
+2022,betweenness,9,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.000877
+2022,betweenness,10,Minmin Chen,orcid:0000-0002-7342-9022,0.000674
+2022,PageRank,1,Julian J. McAuley,orcid:0000-0003-0955-7588,0.004262
+2022,PageRank,2,F. Maxwell Harper,name:f. maxwell harper,0.003261
+2022,PageRank,3,Qian Zhao,name:qian zhao,0.003103
+2022,PageRank,4,Barry Smyth,orcid:0000-0003-0962-3362,0.003034
+2022,PageRank,5,Longqi Yang,name:longqi yang,0.002908
+2022,PageRank,6,Ed H. Chi,orcid:0000-0003-3230-5338,0.002905
+2022,PageRank,7,Dietmar Jannach,orcid:0000-0002-4698-8507,0.002846
+2022,PageRank,8,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.002748
+2022,PageRank,9,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.002704
+2022,PageRank,10,Noam Koenigstein,orcid:0000-0001-8219-4512,0.002635
+2023,degree,1,Yongfeng Zhang,name:yongfeng zhang,0.025457
+2023,degree,2,Ed H. Chi,orcid:0000-0003-3230-5338,0.025457
+2023,degree,3,Julian J. McAuley,orcid:0000-0003-0955-7588,0.018298
+2023,degree,4,Qian Zhao,name:qian zhao,0.017502
+2023,degree,5,Minmin Chen,orcid:0000-0002-7342-9022,0.016706
+2023,degree,6,Alykhan Tejani,name:alykhan tejani,0.014320
+2023,degree,7,Pranay Kumar Myana,name:pranay kumar myana,0.014320
+2023,degree,8,Sofia Ira Ktena,name:sofia ira ktena,0.014320
+2023,degree,9,Wenzhe Shi,orcid:0000-0002-9750-6379,0.014320
+2023,degree,10,Barry Smyth,orcid:0000-0003-0962-3362,0.014320
+2023,betweenness,1,Qian Zhao,name:qian zhao,0.003178
+2023,betweenness,2,Martijn C. Willemsen,orcid:0000-0001-5908-9511,0.002322
+2023,betweenness,3,Alain Starke,orcid:0000-0002-9873-8016,0.002040
+2023,betweenness,4,Christoph Trattner,orcid:0000-0002-1193-0508,0.001940
+2023,betweenness,5,Ed H. Chi,orcid:0000-0003-3230-5338,0.001507
+2023,betweenness,6,Leandro Balby Marinho,orcid:0000-0001-7599-372X,0.001231
+2023,betweenness,7,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.001093
+2023,betweenness,8,F. Maxwell Harper,name:f. maxwell harper,0.000781
+2023,betweenness,9,Joseph A. Konstan,orcid:0000-0002-7788-2748,0.000752
+2023,betweenness,10,Yongfeng Zhang,name:yongfeng zhang,0.000717
+2023,PageRank,1,Julian J. McAuley,orcid:0000-0003-0955-7588,0.004488
+2023,PageRank,2,Yongfeng Zhang,name:yongfeng zhang,0.003028
+2023,PageRank,3,Ed H. Chi,orcid:0000-0003-3230-5338,0.002987
+2023,PageRank,4,F. Maxwell Harper,name:f. maxwell harper,0.002929
+2023,PageRank,5,Qian Zhao,name:qian zhao,0.002785
+2023,PageRank,6,Barry Smyth,orcid:0000-0003-0962-3362,0.002749
+2023,PageRank,7,Longqi Yang,name:longqi yang,0.002635
+2023,PageRank,8,Dietmar Jannach,orcid:0000-0002-4698-8507,0.002573
+2023,PageRank,9,Noam Koenigstein,orcid:0000-0001-8219-4512,0.002568
+2023,PageRank,10,Rodrygo L. T. Santos,orcid:0000-0003-2921-8444,0.002489

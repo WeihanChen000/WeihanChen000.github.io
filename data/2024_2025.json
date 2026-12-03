@@ -1,0 +1,5564 @@
+[
+ {
+  "year": 2024,
+  "key": "conf/recsys/ChenSJCZLLG024",
+  "title": "A Multi-modal Modeling Framework for Cold-start Short-video Recommendation.",
+  "section": "Cold-start",
+  "authors": [
+   {
+    "name": "Gaode Chen",
+    "orcid": "0000-0002-0619-1464"
+   },
+   {
+    "name": "Ruina Sun",
+    "orcid": "0009-0009-6525-9754"
+   },
+   {
+    "name": "Yuezihan Jiang",
+    "orcid": "0009-0001-5293-6885"
+   },
+   {
+    "name": "Jiangxia Cao",
+    "orcid": "0000-0003-2681-0119"
+   },
+   {
+    "name": "Qi Zhang",
+    "orcid": "0009-0009-8971-503X"
+   },
+   {
+    "name": "Jingjian Lin",
+    "orcid": "0009-0001-1043-3593"
+   },
+   {
+    "name": "Han Li",
+    "orcid": "0009-0000-9801-9292"
+   },
+   {
+    "name": "Kun Gai",
+    "orcid": "0000-0002-3636-3618"
+   },
+   {
+    "name": "Xinghua Zhang",
+    "orcid": "0000-0001-6954-5605"
+   }
+  ],
+  "official_line": 48,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/GanhorMHNS24",
+  "title": "A Multimodal Single-Branch Embedding Network for Recommendation in Cold-Start and Missing Modality Scenarios.",
+  "section": "Cold-start",
+  "authors": [
+   {
+    "name": "Christian Ganhör",
+    "orcid": "0000-0003-1850-2626"
+   },
+   {
+    "name": "Marta Moscati",
+    "orcid": "0000-0002-5541-4919"
+   },
+   {
+    "name": "Anna Hausberger",
+    "orcid": "0009-0003-5562-681X"
+   },
+   {
+    "name": "Shah Nawaz",
+    "orcid": "0000-0002-7715-4409"
+   },
+   {
+    "name": "Markus Schedl",
+    "orcid": "0000-0003-1706-3406"
+   }
+  ],
+  "official_line": 56,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WangRS24",
+  "title": "A Pre-trained Zero-shot Sequential Recommendation Framework via Popularity Dynamics.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Junting Wang",
+    "orcid": "0009-0009-1205-9492"
+   },
+   {
+    "name": "Praneet Rathi",
+    "orcid": "0000-0002-9108-6422"
+   },
+   {
+    "name": "Hari Sundaram",
+    "orcid": "0000-0003-3315-6055"
+   }
+  ],
+  "official_line": 64,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YiO24",
+  "title": "A Unified Graph Transformer for Overcoming Isolations in Multi-modal Recommendation.",
+  "section": "Graph learning",
+  "authors": [
+   {
+    "name": "Zixuan Yi",
+    "orcid": "0000-0002-7752-8650"
+   },
+   {
+    "name": "Iadh Ounis",
+    "orcid": "0000-0003-4701-3223"
+   }
+  ],
+  "official_line": 72,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WuCTZ0S24",
+  "title": "Accelerating the Surrogate Retraining for Poisoning Attacks against Recommender Systems.",
+  "section": "Robust recommender systems",
+  "authors": [
+   {
+    "name": "Yunfan Wu",
+    "orcid": "0000-0001-6994-6791"
+   },
+   {
+    "name": "Qi Cao",
+    "orcid": "0000-0003-3454-4789"
+   },
+   {
+    "name": "Shuchang Tao",
+    "orcid": "0000-0001-6113-6145"
+   },
+   {
+    "name": "Kaike Zhang",
+    "orcid": "0000-0002-1197-5212"
+   },
+   {
+    "name": "Fei Sun",
+    "orcid": "0000-0002-6146-148X"
+   },
+   {
+    "name": "Huawei Shen",
+    "orcid": "0000-0002-1081-8119"
+   }
+  ],
+  "official_line": 81,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YangYZXPLW0Y24",
+  "title": "Adaptive Fusion of Multi-View for Graph Contrastive Recommendation.",
+  "section": "Collaborative filtering",
+  "authors": [
+   {
+    "name": "Mengduo Yang",
+    "orcid": "0000-0002-6233-9902"
+   },
+   {
+    "name": "Yi Yuan",
+    "orcid": "0009-0003-6415-0163"
+   },
+   {
+    "name": "Jie Zhou",
+    "orcid": "0009-0007-7212-0836"
+   },
+   {
+    "name": "Meng Xi",
+    "orcid": "0000-0002-6335-8312"
+   },
+   {
+    "name": "Xiaohua Pan",
+    "orcid": "0009-0005-0577-7163"
+   },
+   {
+    "name": "Ying Li",
+    "orcid": "0000-0003-1503-8725"
+   },
+   {
+    "name": "Yangyang Wu",
+    "orcid": "0000-0001-9531-0906"
+   },
+   {
+    "name": "Jinshan Zhang",
+    "orcid": "0000-0003-3427-9014"
+   },
+   {
+    "name": "Jianwei Yin",
+    "orcid": "0000-0003-4703-7348"
+   }
+  ],
+  "official_line": 89,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YangCZZDGZDT24",
+  "title": "AIE: Auction Information Enhanced Framework for CTR Prediction in Online Advertising.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Yang Yang",
+    "orcid": "0009-0001-4920-4245"
+   },
+   {
+    "name": "Bo Chen",
+    "orcid": "0000-0003-3750-2533"
+   },
+   {
+    "name": "Chenxu Zhu",
+    "orcid": "0000-0001-8320-6845"
+   },
+   {
+    "name": "Menghui Zhu",
+    "orcid": "0000-0002-8567-2185"
+   },
+   {
+    "name": "Xinyi Dai",
+    "orcid": "0000-0002-3351-5401"
+   },
+   {
+    "name": "Huifeng Guo",
+    "orcid": "0000-0002-7393-8994"
+   },
+   {
+    "name": "Muyu Zhang",
+    "orcid": "0009-0003-3616-8374"
+   },
+   {
+    "name": "Zhenhua Dong",
+    "orcid": "0000-0002-2231-4663"
+   },
+   {
+    "name": "Ruiming Tang",
+    "orcid": "0000-0002-9224-2431"
+   }
+  ],
+  "official_line": 97,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/AustinKTS24",
+  "title": "Bayesian Optimization with LLM-Based Acquisition Functions for Natural Language Preference Elicitation.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "David Eric Austin",
+    "orcid": "0009-0000-1520-9091"
+   },
+   {
+    "name": "Anton Korikov",
+    "orcid": "0009-0003-4487-9504"
+   },
+   {
+    "name": "Armin Toroghi",
+    "orcid": "0009-0007-8058-2088"
+   },
+   {
+    "name": "Scott Sanner",
+    "orcid": "0000-0001-7984-8394"
+   }
+  ],
+  "official_line": 104,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Balasubramanian24",
+  "title": "Biased User History Synthesis for Personalized Long-Tail Item Recommendation.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Keshav Balasubramanian",
+    "orcid": "0009-0008-0824-5471"
+   },
+   {
+    "name": "Abdulla Alshabanah",
+    "orcid": "0009-0009-7619-874X"
+   },
+   {
+    "name": "Elan Markowitz",
+    "orcid": "0009-0001-3925-7335"
+   },
+   {
+    "name": "Greg Ver Steeg",
+    "orcid": "0000-0002-0793-141X"
+   },
+   {
+    "name": "Murali Annavaram",
+    "orcid": "0000-0002-4633-6867"
+   }
+  ],
+  "official_line": 114,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/PenhaVPNB24",
+  "title": "Bridging Search and Recommendation in Generative Retrieval: Does One Task Help the Other?",
+  "section": "Multi-task learning",
+  "authors": [
+   {
+    "name": "Gustavo Penha",
+    "orcid": "0000-0002-7373-0800"
+   },
+   {
+    "name": "Ali Vardasbi",
+    "orcid": "0000-0002-9342-5272"
+   },
+   {
+    "name": "Enrico Palumbo",
+    "orcid": "0000-0003-3898-7480"
+   },
+   {
+    "name": "Marco De Nadai",
+    "orcid": "0000-0001-8466-3933"
+   },
+   {
+    "name": "Hugues Bouchard",
+    "orcid": "0000-0003-2315-8268"
+   }
+  ],
+  "official_line": 121,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiZAYVKH24",
+  "title": "CALRec: Contrastive Alignment of Generative LLMs for Sequential Recommendation.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Yaoyiran Li",
+    "orcid": "0000-0001-9529-3878"
+   },
+   {
+    "name": "Xiang Zhai",
+    "orcid": "0009-0005-1255-0733"
+   },
+   {
+    "name": "Moustafa Alzantot",
+    "orcid": "0000-0003-2614-9877"
+   },
+   {
+    "name": "Keyi Yu",
+    "orcid": "0009-0007-7970-5714"
+   },
+   {
+    "name": "Ivan Vulic",
+    "orcid": "0000-0002-3663-7252"
+   },
+   {
+    "name": "Anna Korhonen",
+    "orcid": "0000-0002-3692-3144"
+   },
+   {
+    "name": "Mohamed Hammad",
+    "orcid": "0009-0000-4911-5560"
+   }
+  ],
+  "official_line": 131,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YuZY24",
+  "title": "ConFit: Improving Resume-Job Matching using Data Augmentation and Contrastive Learning.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Xiao Yu",
+    "orcid": "0009-0001-0924-6432"
+   },
+   {
+    "name": "Jinzhong Zhang",
+    "orcid": "0000-0001-7026-1300"
+   },
+   {
+    "name": "Zhou Yu",
+    "orcid": "0000-0002-1524-5890"
+   }
+  ],
+  "official_line": 139,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SamraFVGV24",
+  "title": "Cross-Domain Latent Factors Sharing via Implicit Matrix Factorization.",
+  "section": "Cross-domain and cross-modal learning",
+  "authors": [
+   {
+    "name": "Abdulaziz Samra",
+    "orcid": "0009-0004-9793-7832"
+   },
+   {
+    "name": "Evgeny Frolov",
+    "orcid": "0000-0003-3679-5311"
+   },
+   {
+    "name": "Alexey Vasilev",
+    "orcid": "0009-0007-1415-2004"
+   },
+   {
+    "name": "Alexander Grigorevskiy",
+    "orcid": "0000-0003-4815-0641"
+   },
+   {
+    "name": "Anton Vakhrushev",
+    "orcid": "0009-0007-1797-8688"
+   }
+  ],
+  "official_line": 146,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhaoS24",
+  "title": "Discerning Canonical User Representation for Cross-Domain Recommendation.",
+  "section": "Cross-domain and cross-modal learning",
+  "authors": [
+   {
+    "name": "Siqian Zhao",
+    "orcid": "0009-0008-3913-7836"
+   },
+   {
+    "name": "Sherry Sahebi",
+    "orcid": "0000-0002-8933-3279"
+   }
+  ],
+  "official_line": 153,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/CuiLWWTWWC24",
+  "title": "Distillation Matters: Empowering Sequential Recommenders to Match the Performance of Large Language Models.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Yu Cui",
+    "orcid": "0009-0001-6203-3022"
+   },
+   {
+    "name": "Feng Liu",
+    "orcid": "0009-0004-9265-9431"
+   },
+   {
+    "name": "Pengbo Wang",
+    "orcid": "0009-0003-1509-0256"
+   },
+   {
+    "name": "Bohao Wang",
+    "orcid": "0009-0006-8264-3182"
+   },
+   {
+    "name": "Heng Tang",
+    "orcid": "0009-0000-7933-8706"
+   },
+   {
+    "name": "Yi Wan",
+    "orcid": "0009-0006-7876-7182"
+   },
+   {
+    "name": "Jun Wang",
+    "orcid": "0000-0002-0481-5341"
+   },
+   {
+    "name": "Jiawei Chen",
+    "orcid": "0000-0002-4752-2629"
+   }
+  ],
+  "official_line": 161,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Zhang00GZZG0Y24",
+  "title": "DNS-Rec: Data-aware Neural Architecture Search for Recommender Systems.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Sheng Zhang",
+    "orcid": "0009-0006-1758-6708"
+   },
+   {
+    "name": "Maolin Wang",
+    "orcid": "0000-0002-0073-0172"
+   },
+   {
+    "name": "Xiangyu Zhao",
+    "orcid": "0000-0003-2926-4416"
+   },
+   {
+    "name": "Ruocheng Guo",
+    "orcid": "0000-0002-8522-6142"
+   },
+   {
+    "name": "Yao Zhao",
+    "orcid": "0000-0002-0807-929X"
+   },
+   {
+    "name": "Chenyi Zhuang",
+    "orcid": "0000-0003-1891-5666"
+   },
+   {
+    "name": "Jinjie Gu",
+    "orcid": "0000-0001-7596-4945"
+   },
+   {
+    "name": "Zijian Zhang",
+    "orcid": "0000-0003-1194-8334"
+   },
+   {
+    "name": "Hongzhi Yin",
+    "orcid": "0000-0003-1395-261X"
+   }
+  ],
+  "official_line": 170,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiLP024",
+  "title": "Dynamic Stage-aware User Interest Learning for Heterogeneous Sequential Recommendation.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Weixin Li",
+    "orcid": "0009-0006-9449-2596"
+   },
+   {
+    "name": "Xiaolin Lin",
+    "orcid": "0009-0000-2654-5912"
+   },
+   {
+    "name": "Weike Pan",
+    "orcid": "0000-0001-6326-9531"
+   },
+   {
+    "name": "Zhong Ming",
+    "orcid": "0000-0002-6933-5760"
+   }
+  ],
+  "official_line": 179,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ShimizuTKKNS24",
+  "title": "Effective Off-Policy Evaluation and Learning in Contextual Combinatorial Bandits.",
+  "section": "Off-policy learning",
+  "authors": [
+   {
+    "name": "Tatsuhiro Shimizu",
+    "orcid": "0009-0009-9746-3346"
+   },
+   {
+    "name": "Koichi Tanaka",
+    "orcid": "0009-0007-4790-5092"
+   },
+   {
+    "name": "Ren Kishimoto",
+    "orcid": "0009-0002-7443-5325"
+   },
+   {
+    "name": "Haruka Kiyohara",
+    "orcid": "0009-0000-6378-4365"
+   },
+   {
+    "name": "Masahiro Nomura",
+    "orcid": "0000-0002-4945-5984"
+   },
+   {
+    "name": "Yuta Saito",
+    "orcid": "0000-0003-4357-5835"
+   }
+  ],
+  "official_line": 188,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiuZKSZLZLW24",
+  "title": "Embedding Optimization for Training Large-scale Deep Learning Recommendation Systems with EMBark.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Shijie Liu",
+    "orcid": "0009-0007-5431-5787"
+   },
+   {
+    "name": "Nan Zheng",
+    "orcid": "0000-0003-3261-2135"
+   },
+   {
+    "name": "Hui Kang",
+    "orcid": "0009-0002-6797-6422"
+   },
+   {
+    "name": "Xavier Simmons",
+    "orcid": "0009-0008-4356-7054"
+   },
+   {
+    "name": "Junjie Zhang",
+    "orcid": "0009-0001-5065-6986"
+   },
+   {
+    "name": "Matthias Langer",
+    "orcid": "0000-0003-1776-8000"
+   },
+   {
+    "name": "Wenjing Zhu",
+    "orcid": "0009-0003-9004-1649"
+   },
+   {
+    "name": "Minseok Lee",
+    "orcid": "0000-0002-8367-1939"
+   },
+   {
+    "name": "Zehuan Wang",
+    "orcid": "0000-0002-1072-2651"
+   }
+  ],
+  "official_line": 197,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SunYLW0024",
+  "title": "End-to-End Cost-Effective Incentive Recommendation under Budget Constraint with Uplift Modeling.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Zexu Sun",
+    "orcid": "0000-0002-6727-6242"
+   },
+   {
+    "name": "Hao Yang",
+    "orcid": "0009-0008-5365-897X"
+   },
+   {
+    "name": "Dugang Liu",
+    "orcid": "0000-0003-3612-709X"
+   },
+   {
+    "name": "Yunpeng Weng",
+    "orcid": "0000-0001-7593-2169"
+   },
+   {
+    "name": "Xing Tang",
+    "orcid": "0000-0003-4360-0754"
+   },
+   {
+    "name": "Xiuqiang He",
+    "orcid": "0000-0002-4115-8205"
+   }
+  ],
+  "official_line": 204,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/TomitaY24",
+  "title": "Fair Reciprocal Recommendation in Matching Markets.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Yoji Tomita",
+    "orcid": "0009-0007-6828-4424"
+   },
+   {
+    "name": "Tomohiko Yokoyama",
+    "orcid": "0009-0004-7641-029X"
+   }
+  ],
+  "official_line": 212,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiuFGL24",
+  "title": "FairCRS: Towards User-oriented Fairness in Conversational Recommendation Systems.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Qin Liu",
+    "orcid": "0009-0005-4078-4414"
+   },
+   {
+    "name": "Xuan Feng",
+    "orcid": "0000-0003-1661-6590"
+   },
+   {
+    "name": "Tianlong Gu",
+    "orcid": "0000-0002-1593-1292"
+   },
+   {
+    "name": "Xiaoli Liu",
+    "orcid": "0000-0001-6488-9732"
+   }
+  ],
+  "official_line": 221,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/DingZFSLZ24",
+  "title": "FedLoCA: Low-Rank Coordinated Adaptation with Knowledge Decoupling for Federated Recommendations.",
+  "section": "Robust recommender systems",
+  "authors": [
+   {
+    "name": "Yuchen Ding",
+    "orcid": "0009-0008-3193-1082"
+   },
+   {
+    "name": "Siqing Zhang",
+    "orcid": "0009-0009-0518-5888"
+   },
+   {
+    "name": "Boyu Fan",
+    "orcid": "0000-0003-0790-6035"
+   },
+   {
+    "name": "Wei Sun",
+    "orcid": "0000-0002-7319-004X"
+   },
+   {
+    "name": "Yong Liao",
+    "orcid": "0000-0001-6403-0557"
+   },
+   {
+    "name": "Peng Yuan Zhou",
+    "orcid": "0000-0002-7909-4059"
+   }
+  ],
+  "official_line": 228,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WangLLCZT0024",
+  "title": "FLIP: Fine-grained Alignment between ID-based Models and Pretrained Language Models for CTR Prediction.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Hangyu Wang",
+    "orcid": "0009-0006-0410-5426"
+   },
+   {
+    "name": "Jianghao Lin",
+    "orcid": "0000-0002-8953-3203"
+   },
+   {
+    "name": "Xiangyang Li",
+    "orcid": "0000-0003-2862-0239"
+   },
+   {
+    "name": "Bo Chen",
+    "orcid": "0000-0003-3750-2533"
+   },
+   {
+    "name": "Chenxu Zhu",
+    "orcid": "0000-0001-8320-6845"
+   },
+   {
+    "name": "Ruiming Tang",
+    "orcid": "0000-0002-9224-2431"
+   },
+   {
+    "name": "Weinan Zhang",
+    "orcid": "0000-0002-0127-2425"
+   },
+   {
+    "name": "Yong Yu",
+    "orcid": "0000-0003-0281-8271"
+   }
+  ],
+  "official_line": 236,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ChenZY24",
+  "title": "Improving Adversarial Robustness for Recommendation Model via Cross-Domain Distributional Adversarial Training.",
+  "section": "Cross-domain and cross-modal learning",
+  "authors": [
+   {
+    "name": "Jingyu Chen",
+    "orcid": "0000-0002-1938-3422"
+   },
+   {
+    "name": "Lilin Zhang",
+    "orcid": "0000-0002-5374-5693"
+   },
+   {
+    "name": "Ning Yang",
+    "orcid": "0000-0002-2265-3155"
+   }
+  ],
+  "official_line": 245,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhangCW0SC24",
+  "title": "Improving the Shortest Plank: Vulnerability-Aware Adversarial Training for Robust Recommender System.",
+  "section": "Robust recommender systems",
+  "authors": [
+   {
+    "name": "Kaike Zhang",
+    "orcid": "0000-0002-1197-5212"
+   },
+   {
+    "name": "Qi Cao",
+    "orcid": "0000-0003-3454-4789"
+   },
+   {
+    "name": "Yunfan Wu",
+    "orcid": "0000-0001-6994-6791"
+   },
+   {
+    "name": "Fei Sun",
+    "orcid": "0000-0002-6146-148X"
+   },
+   {
+    "name": "Huawei Shen",
+    "orcid": "0000-0002-1081-8119"
+   },
+   {
+    "name": "Xueqi Cheng",
+    "orcid": "0000-0002-5201-8195"
+   }
+  ],
+  "official_line": 253,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/GuoYWLYPC24",
+  "title": "Information-Controllable Graph Contrastive Learning for Recommendation.",
+  "section": "Graph learning",
+  "authors": [
+   {
+    "name": "Zirui Guo",
+    "orcid": "0000-0003-3274-8323"
+   },
+   {
+    "name": "Yanhua Yu",
+    "orcid": "0000-0002-4137-2420"
+   },
+   {
+    "name": "Yuling Wang",
+    "orcid": "0000-0002-5804-9742"
+   },
+   {
+    "name": "Kangkang Lu",
+    "orcid": "0000-0003-0983-758X"
+   },
+   {
+    "name": "Zixuan Yang",
+    "orcid": "0009-0009-9275-8997"
+   },
+   {
+    "name": "Liang Pang",
+    "orcid": "0000-0003-1161-8546"
+   },
+   {
+    "name": "Tat-Seng Chua",
+    "orcid": "0000-0001-6097-7807"
+   }
+  ],
+  "official_line": 260,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/PetruzzelliMLRG24",
+  "title": "Instructing and Prompting Large Language Models for Explainable Cross-domain Recommendations.",
+  "section": "Cross-domain and cross-modal learning",
+  "authors": [
+   {
+    "name": "Alessandro Petruzzelli",
+    "orcid": "0009-0008-2880-6715"
+   },
+   {
+    "name": "Cataldo Musto",
+    "orcid": "0000-0001-6089-928X"
+   },
+   {
+    "name": "Lucrezia Laraspata",
+    "orcid": "0009-0003-8136-9140"
+   },
+   {
+    "name": "Ivan Rinaldi",
+    "orcid": "0009-0003-9597-064X"
+   },
+   {
+    "name": "Marco de Gemmis",
+    "orcid": "0000-0002-2007-9559"
+   },
+   {
+    "name": "Pasquale Lops",
+    "orcid": "0000-0002-6866-9451"
+   },
+   {
+    "name": "Giovanni Semeraro",
+    "orcid": "0000-0001-6883-1853"
+   }
+  ],
+  "official_line": 268,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WanYXJL024",
+  "title": "LARR: Large Language Model Aided Real-time Scene Recommendation with Semantic Understanding.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Zhizhong Wan",
+    "orcid": "0009-0005-8624-9249"
+   },
+   {
+    "name": "Bin Yin",
+    "orcid": "0009-0007-3228-2670"
+   },
+   {
+    "name": "Junjie Xie",
+    "orcid": "0009-0009-2793-0092"
+   },
+   {
+    "name": "Fei Jiang",
+    "orcid": "0000-0002-7019-140X"
+   },
+   {
+    "name": "Xiang Li",
+    "orcid": "0000-0003-2834-8765"
+   },
+   {
+    "name": "Wei Lin",
+    "orcid": "0000-0003-2851-820X"
+   }
+  ],
+  "official_line": 276,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ShtoffVHSRB24",
+  "title": "Low Rank Field-Weighted Factorization Machines for Low Latency Item Recommendation.",
+  "section": "Collaborative filtering",
+  "authors": [
+   {
+    "name": "Alex Shtoff",
+    "orcid": "0009-0000-1147-3872"
+   },
+   {
+    "name": "Michael Viderman",
+    "orcid": "0009-0008-8555-1042"
+   },
+   {
+    "name": "Naama Haramaty-Krasne",
+    "orcid": "0009-0006-5692-7368"
+   },
+   {
+    "name": "Oren Somekh",
+    "orcid": "0009-0003-8454-5568"
+   },
+   {
+    "name": "Ariel Raviv",
+    "orcid": "0009-0004-4868-3426"
+   },
+   {
+    "name": "Tularam Ban",
+    "orcid": "0009-0000-6694-2867"
+   }
+  ],
+  "official_line": 284,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/MonteilVLMH24",
+  "title": "MARec: Metadata Alignment for cold-start Recommendation.",
+  "section": "Cold-start",
+  "authors": [
+   {
+    "name": "Julien Monteil",
+    "orcid": "0000-0002-8723-2677"
+   },
+   {
+    "name": "Volodymyr Vaskovych",
+    "orcid": "0000-0002-1075-4549"
+   },
+   {
+    "name": "Wentao Lu",
+    "orcid": "0009-0006-6710-3858"
+   },
+   {
+    "name": "Anirban Majumder",
+    "orcid": "0000-0002-6328-5002"
+   },
+   {
+    "name": "Anton van den Hengel",
+    "orcid": "0000-0003-3027-8364"
+   }
+  ],
+  "official_line": 294,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YangGGYYCNZ24",
+  "title": "MLoRA: Multi-Domain Low-Rank Adaptive Network for CTR Prediction.",
+  "section": "Cross-domain and cross-modal learning",
+  "authors": [
+   {
+    "name": "Zhiming Yang",
+    "orcid": "0009-0009-4016-0977"
+   },
+   {
+    "name": "Haining Gao",
+    "orcid": "0009-0006-5841-0880"
+   },
+   {
+    "name": "Dehong Gao",
+    "orcid": "0000-0002-6636-5702"
+   },
+   {
+    "name": "Luwei Yang",
+    "orcid": "0000-0003-3949-4119"
+   },
+   {
+    "name": "Libin Yang",
+    "orcid": "0000-0001-5316-7689"
+   },
+   {
+    "name": "Xiaoyan Cai",
+    "orcid": "0000-0002-1406-107X"
+   },
+   {
+    "name": "Wei Ning",
+    "orcid": "0000-0001-8487-9910"
+   },
+   {
+    "name": "Guannan Zhang",
+    "orcid": "0000-0002-7091-2318"
+   }
+  ],
+  "official_line": 301,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/JiangLC0ZLJ0Z24",
+  "title": "MMGCL: Meta Knowledge-Enhanced Multi-view Graph Contrastive Learning for Recommendations.",
+  "section": "Graph learning",
+  "authors": [
+   {
+    "name": "Yuezihan Jiang",
+    "orcid": "0009-0001-5293-6885"
+   },
+   {
+    "name": "Changyu Li",
+    "orcid": "0009-0009-6090-2050"
+   },
+   {
+    "name": "Gaode Chen",
+    "orcid": "0000-0002-0619-1464"
+   },
+   {
+    "name": "Peiyi Li",
+    "orcid": "0009-0006-0542-9772"
+   },
+   {
+    "name": "Qi Zhang",
+    "orcid": "0009-0009-8971-503X"
+   },
+   {
+    "name": "Jingjian Lin",
+    "orcid": "0009-0001-1043-3593"
+   },
+   {
+    "name": "Peng Jiang",
+    "orcid": "0000-0002-9266-0780"
+   },
+   {
+    "name": "Fei Sun",
+    "orcid": "0000-0002-6146-148X"
+   },
+   {
+    "name": "Wentao Zhang",
+    "orcid": "0000-0002-7532-5550"
+   }
+  ],
+  "official_line": 309,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/JeunenMPAVSU24",
+  "title": "Multi-Objective Recommendation via Multivariate Policy Learning.",
+  "section": "Off-policy learning",
+  "authors": [
+   {
+    "name": "Olivier Jeunen",
+    "orcid": "0000-0001-6256-5814"
+   },
+   {
+    "name": "Jatin Mandav",
+    "orcid": "0009-0007-9640-1704"
+   },
+   {
+    "name": "Ivan Potapov",
+    "orcid": "0009-0002-7529-7753"
+   },
+   {
+    "name": "Nakul Agarwal",
+    "orcid": "0009-0003-2181-1419"
+   },
+   {
+    "name": "Sourabh Vaid",
+    "orcid": "0009-0005-6395-413X"
+   },
+   {
+    "name": "Wenzhe Shi",
+    "orcid": "0000-0002-9750-6379"
+   },
+   {
+    "name": "Aleksei Ustimenko",
+    "orcid": "0009-0006-4942-7779"
+   }
+  ],
+  "official_line": 317,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/DongHS24",
+  "title": "Not All Videos Become Outdated: Short-Video Recommendation by Learning to Deconfound Release Interval Bias.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Lulu Dong",
+    "orcid": "0009-0007-1130-3575"
+   },
+   {
+    "name": "Guoxiu He",
+    "orcid": "0000-0002-1419-7495"
+   },
+   {
+    "name": "Aixin Sun",
+    "orcid": "0000-0003-0764-4258"
+   }
+  ],
+  "official_line": 325,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/0001JOR24",
+  "title": "Optimal Baseline Corrections for Off-Policy Contextual Bandits.",
+  "section": "Off-policy learning",
+  "authors": [
+   {
+    "name": "Shashank Gupta",
+    "orcid": "0000-0003-1291-7951"
+   },
+   {
+    "name": "Olivier Jeunen",
+    "orcid": "0000-0001-6256-5814"
+   },
+   {
+    "name": "Harrie Oosterhuis",
+    "orcid": "0000-0002-0458-9233"
+   },
+   {
+    "name": "Maarten de Rijke",
+    "orcid": "0000-0002-1086-0202"
+   }
+  ],
+  "official_line": 332,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/JiangC0WJZLJB24",
+  "title": "Prompt Tuning for Item Cold-start Recommendation.",
+  "section": "Cold-start",
+  "authors": [
+   {
+    "name": "Yuezihan Jiang",
+    "orcid": "0009-0001-5293-6885"
+   },
+   {
+    "name": "Gaode Chen",
+    "orcid": "0000-0002-0619-1464"
+   },
+   {
+    "name": "Wenhan Zhang",
+    "orcid": "0009-0007-3015-8596"
+   },
+   {
+    "name": "Jingchi Wang",
+    "orcid": "0009-0004-1557-1161"
+   },
+   {
+    "name": "Yinjie Jiang",
+    "orcid": "0000-0003-3058-269X"
+   },
+   {
+    "name": "Qi Zhang",
+    "orcid": "0009-0009-8971-503X"
+   },
+   {
+    "name": "Jingjian Lin",
+    "orcid": "0009-0001-1043-3593"
+   },
+   {
+    "name": "Peng Jiang",
+    "orcid": "0000-0002-9266-0780"
+   },
+   {
+    "name": "Kaigui Bian",
+    "orcid": "0000-0003-0136-6082"
+   }
+  ],
+  "official_line": 340,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/UngruhDVPH24",
+  "title": "Putting Popularity Bias Mitigation to the Test: A User-Centric Evaluation in Music Recommenders.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Robin Ungruh",
+    "orcid": "0009-0004-4787-8897"
+   },
+   {
+    "name": "Karlijn Dinnissen",
+    "orcid": "0000-0003-2498-2881"
+   },
+   {
+    "name": "Anja Volk",
+    "orcid": "0000-0002-6755-9592"
+   },
+   {
+    "name": "Maria Soledad Pera",
+    "orcid": "0000-0002-2008-9204"
+   },
+   {
+    "name": "Hanna Hauptmann",
+    "orcid": "0000-0002-6840-5341"
+   }
+  ],
+  "official_line": 348,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiuJSWDXTZL24",
+  "title": "Ranking-Aware Unbiased Post-Click Conversion Rate Estimation via AUC Optimization on Entire Exposure Space.",
+  "section": "Multi-task learning",
+  "authors": [
+   {
+    "name": "Yu Liu",
+    "orcid": "0009-0008-4087-1026"
+   },
+   {
+    "name": "Qinglin Jia",
+    "orcid": "0000-0002-3583-6719"
+   },
+   {
+    "name": "Shuting Shi",
+    "orcid": "0009-0008-9597-4532"
+   },
+   {
+    "name": "Chuhan Wu",
+    "orcid": "0000-0001-5730-8792"
+   },
+   {
+    "name": "Zhaocheng Du",
+    "orcid": "0000-0002-1811-129X"
+   },
+   {
+    "name": "Zheng Xie",
+    "orcid": "0000-0001-6457-0887"
+   },
+   {
+    "name": "Ruiming Tang",
+    "orcid": "0000-0002-9224-2431"
+   },
+   {
+    "name": "Muyu Zhang",
+    "orcid": "0009-0003-3616-8374"
+   },
+   {
+    "name": "Ming Li",
+    "orcid": "0000-0001-7977-5500"
+   }
+  ],
+  "official_line": 354,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/TianHGCZYL0ZC24",
+  "title": "ReLand: Integrating Large Language Models' Insights into Industrial Recommenders via a Controllable Reasoning Pool.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Changxin Tian",
+    "orcid": "0000-0002-3013-9439"
+   },
+   {
+    "name": "Binbin Hu",
+    "orcid": "0000-0002-2505-1619"
+   },
+   {
+    "name": "Chunjing Gan",
+    "orcid": "0009-0006-7926-6320"
+   },
+   {
+    "name": "Haoyu Chen",
+    "orcid": "0009-0007-1401-1957"
+   },
+   {
+    "name": "Zhuo Zhang",
+    "orcid": "0009-0000-5140-4660"
+   },
+   {
+    "name": "Li Yu",
+    "orcid": "0000-0002-3045-2775"
+   },
+   {
+    "name": "Ziqi Liu",
+    "orcid": "0000-0002-4112-3504"
+   },
+   {
+    "name": "Zhiqiang Zhang",
+    "orcid": "0000-0002-2321-7259"
+   },
+   {
+    "name": "Jun Zhou",
+    "orcid": "0000-0001-6033-6102"
+   },
+   {
+    "name": "Jiawei Chen",
+    "orcid": "0000-0002-4752-2629"
+   }
+  ],
+  "official_line": 362,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/DangLYGJ0Z24",
+  "title": "Repeated Padding for Sequential Recommendation.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Yizhou Dang",
+    "orcid": "0000-0002-7402-4553"
+   },
+   {
+    "name": "Yuting Liu",
+    "orcid": "0000-0002-0774-0007"
+   },
+   {
+    "name": "Enneng Yang",
+    "orcid": "0000-0001-5419-5286"
+   },
+   {
+    "name": "Guibing Guo",
+    "orcid": "0000-0002-1709-5056"
+   },
+   {
+    "name": "Linying Jiang",
+    "orcid": "0000-0001-7492-0473"
+   },
+   {
+    "name": "Xingwei Wang",
+    "orcid": "0000-0003-2856-4716"
+   },
+   {
+    "name": "Jianzhe Zhao",
+    "orcid": "0000-0003-4492-5075"
+   }
+  ],
+  "official_line": 369,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiSMSZ24",
+  "title": "Right Tool, Right Job: Recommendation for Repeat and Exploration Consumption in Food Delivery.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Jiayu Li",
+    "orcid": "0000-0002-6351-897X"
+   },
+   {
+    "name": "Aixin Sun",
+    "orcid": "0000-0003-0764-4258"
+   },
+   {
+    "name": "Weizhi Ma",
+    "orcid": "0000-0001-5604-7527"
+   },
+   {
+    "name": "Peijie Sun",
+    "orcid": "0000-0001-9733-0521"
+   },
+   {
+    "name": "Min Zhang",
+    "orcid": "0000-0003-3158-1920"
+   }
+  ],
+  "official_line": 378,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SuCWWZZWG24",
+  "title": "RPAF: A Reinforcement Prediction-Allocation Framework for Cache Allocation in Large-Scale Recommender Systems.",
+  "section": "Robust recommender systems",
+  "authors": [
+   {
+    "name": "Shuo Su",
+    "orcid": "0009-0007-2775-9956"
+   },
+   {
+    "name": "Xiaoshuang Chen",
+    "orcid": "0000-0003-1267-1680"
+   },
+   {
+    "name": "Yao Wang",
+    "orcid": "0009-0006-4667-5523"
+   },
+   {
+    "name": "Yulin Wu",
+    "orcid": "0000-0003-0661-6562"
+   },
+   {
+    "name": "Ziqiang Zhang",
+    "orcid": "0009-0006-2040-6405"
+   },
+   {
+    "name": "Kaiqiao Zhan",
+    "orcid": "0009-0000-1642-7840"
+   },
+   {
+    "name": "Ben Wang",
+    "orcid": "0009-0007-1329-3876"
+   },
+   {
+    "name": "Kun Gai",
+    "orcid": "0000-0002-3636-3618"
+   }
+  ],
+  "official_line": 386,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/MezentsevGOF24",
+  "title": "Scalable Cross-Entropy Loss for Sequential Recommendations with Large Item Catalogs.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Gleb Mezentsev",
+    "orcid": "0009-0003-7591-3082"
+   },
+   {
+    "name": "Danil Gusak",
+    "orcid": "0009-0008-1238-6533"
+   },
+   {
+    "name": "Ivan V. Oseledets",
+    "orcid": "0000-0003-2071-2163"
+   },
+   {
+    "name": "Evgeny Frolov",
+    "orcid": "0000-0003-3679-5311"
+   }
+  ],
+  "official_line": 393,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhangHLCZW24",
+  "title": "Scaling Law of Large Sequential Recommendation Models.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Gaowei Zhang",
+    "orcid": "0000-0002-8112-4552"
+   },
+   {
+    "name": "Yupeng Hou",
+    "orcid": "0000-0002-0747-8010"
+   },
+   {
+    "name": "Hongyu Lu",
+    "orcid": "0000-0002-0247-2496"
+   },
+   {
+    "name": "Yu Chen",
+    "orcid": ""
+   },
+   {
+    "name": "Wayne Xin Zhao",
+    "orcid": "0000-0002-8333-6196"
+   },
+   {
+    "name": "Ji-Rong Wen",
+    "orcid": "0000-0002-9777-9676"
+   }
+  ],
+  "official_line": 400,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiZLTZZ24",
+  "title": "Scene-wise Adaptive Network for Dynamic Cold-start Scenes Optimization in CTR Prediction.",
+  "section": "Cold-start",
+  "authors": [
+   {
+    "name": "Wenhao Li",
+    "orcid": ""
+   },
+   {
+    "name": "Jie Zhou",
+    "orcid": "0000-0003-2094-4255"
+   },
+   {
+    "name": "Chuan Luo",
+    "orcid": "0000-0001-5028-1064"
+   },
+   {
+    "name": "Chao Tang",
+    "orcid": "0009-0001-4565-5268"
+   },
+   {
+    "name": "Kun Zhang",
+    "orcid": "0009-0002-6311-0840"
+   },
+   {
+    "name": "Shixiong Zhao",
+    "orcid": "0000-0002-1643-2583"
+   }
+  ],
+  "official_line": 409,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WangX0GCX24",
+  "title": "SeCor: Aligning Semantic and Collaborative Representations by Large Language Models for Next-Point-of-Interest Recommendations.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Shirui Wang",
+    "orcid": "0009-0008-2572-4706"
+   },
+   {
+    "name": "Bohan Xie",
+    "orcid": "0009-0004-3356-0845"
+   },
+   {
+    "name": "Ling Ding",
+    "orcid": "0000-0002-5055-8868"
+   },
+   {
+    "name": "Xiaoying Gao",
+    "orcid": "0009-0008-3507-5025"
+   },
+   {
+    "name": "Jianting Chen",
+    "orcid": "0000-0002-0149-4335"
+   },
+   {
+    "name": "Yang Xiang",
+    "orcid": "0000-0001-9714-1210"
+   }
+  ],
+  "official_line": 417,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/QuXXKS24",
+  "title": "The Elephant in the Room: Rethinking the Usage of Pre-trained Language Model in Sequential Recommendation.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Zekai Qu",
+    "orcid": "0009-0007-6918-074X"
+   },
+   {
+    "name": "Ruobing Xie",
+    "orcid": "0000-0003-3170-5647"
+   },
+   {
+    "name": "Chaojun Xiao",
+    "orcid": "0000-0001-6039-0942"
+   },
+   {
+    "name": "Zhanhui Kang",
+    "orcid": "0009-0006-5151-4222"
+   },
+   {
+    "name": "Xingwu Sun",
+    "orcid": "0009-0008-3222-0901"
+   }
+  ],
+  "official_line": 424,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/BesbesKK24",
+  "title": "The Fault in Our Recommendations: On the Perils of Optimizing the Measurable.",
+  "section": "Bias and fairness",
+  "authors": [
+   {
+    "name": "Omar Besbes",
+    "orcid": "0000-0002-2982-3794"
+   },
+   {
+    "name": "Yash Kanoria",
+    "orcid": "0000-0002-7221-357X"
+   },
+   {
+    "name": "Akshit Kumar",
+    "orcid": "0000-0002-3418-2514"
+   }
+  ],
+  "official_line": 432,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/PauwG24",
+  "title": "The Role of Unknown Interactions in Implicit Matrix Factorization - A Probabilistic View.",
+  "section": "Collaborative filtering",
+  "authors": [
+   {
+    "name": "Joey De Pauw",
+    "orcid": "0000-0002-1417-922X"
+   },
+   {
+    "name": "Bart Goethals",
+    "orcid": "0000-0001-9327-9554"
+   }
+  ],
+  "official_line": 441,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/0007QLL024",
+  "title": "Touch the Core: Exploring Task Dependence Among Hybrid Targets for Recommendation.",
+  "section": "Multi-task learning",
+  "authors": [
+   {
+    "name": "Xing Tang",
+    "orcid": "0000-0003-4360-0754"
+   },
+   {
+    "name": "Yang Qiao",
+    "orcid": "0009-0007-1668-213X"
+   },
+   {
+    "name": "Fuyuan Lyu",
+    "orcid": "0000-0001-9345-1828"
+   },
+   {
+    "name": "Dugang Liu",
+    "orcid": "0000-0003-3612-709X"
+   },
+   {
+    "name": "Xiuqiang He",
+    "orcid": "0000-0002-4115-8205"
+   }
+  ],
+  "official_line": 450,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhangXL0RL0KRR24",
+  "title": "Towards Empathetic Conversational Recommender Systems.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Xiaoyu Zhang",
+    "orcid": "0000-0002-5667-1036"
+   },
+   {
+    "name": "Ruobing Xie",
+    "orcid": "0000-0003-3170-5647"
+   },
+   {
+    "name": "Yougang Lyu",
+    "orcid": "0009-0000-1082-9267"
+   },
+   {
+    "name": "Xin Xin",
+    "orcid": "0000-0001-6116-9115"
+   },
+   {
+    "name": "Pengjie Ren",
+    "orcid": "0000-0003-2964-6422"
+   },
+   {
+    "name": "Mingfei Liang",
+    "orcid": "0000-0002-0599-1806"
+   },
+   {
+    "name": "Bo Zhang",
+    "orcid": "0000-0003-2942-1311"
+   },
+   {
+    "name": "Zhanhui Kang",
+    "orcid": "0009-0006-5151-4222"
+   },
+   {
+    "name": "Maarten de Rijke",
+    "orcid": "0000-0002-1086-0202"
+   },
+   {
+    "name": "Zhaochun Ren",
+    "orcid": "0000-0002-9076-6565"
+   }
+  ],
+  "official_line": 458,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/XiLLCZZCT0024",
+  "title": "Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Yunjia Xi",
+    "orcid": "0000-0001-6883-881X"
+   },
+   {
+    "name": "Weiwen Liu",
+    "orcid": "0000-0002-9148-3997"
+   },
+   {
+    "name": "Jianghao Lin",
+    "orcid": "0000-0002-8953-3203"
+   },
+   {
+    "name": "Xiaoling Cai",
+    "orcid": "0009-0000-3366-5437"
+   },
+   {
+    "name": "Hong Zhu",
+    "orcid": "0000-0003-2943-7997"
+   },
+   {
+    "name": "Jieming Zhu",
+    "orcid": "0000-0002-5666-8320"
+   },
+   {
+    "name": "Bo Chen",
+    "orcid": "0000-0003-3750-2533"
+   },
+   {
+    "name": "Ruiming Tang",
+    "orcid": "0000-0002-9224-2431"
+   },
+   {
+    "name": "Weinan Zhang",
+    "orcid": "0000-0002-0127-2425"
+   },
+   {
+    "name": "Yong Yu",
+    "orcid": "0000-0003-0281-8271"
+   }
+  ],
+  "official_line": 466,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/TranSSH24",
+  "title": "Transformers Meet ACT-R: Repeat-Aware and Sequential Listening Session Recommendation.",
+  "section": "Sequential recommendation",
+  "authors": [
+   {
+    "name": "Viet-Anh Tran",
+    "orcid": "0009-0002-9023-6772"
+   },
+   {
+    "name": "Guillaume Salha-Galvan",
+    "orcid": "0000-0002-2452-1041"
+   },
+   {
+    "name": "Bruno Massoni Sguerra",
+    "orcid": "0000-0003-1158-9095"
+   },
+   {
+    "name": "Romain Hennequin",
+    "orcid": "0000-0001-8158-5562"
+   }
+  ],
+  "official_line": 474,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ChuaD0WZO24",
+  "title": "Unified Denoising Training for Recommendation.",
+  "section": "Optimisation and evaluation",
+  "authors": [
+   {
+    "name": "Haoyan Chua",
+    "orcid": "0009-0004-7787-2728"
+   },
+   {
+    "name": "Yingpeng Du",
+    "orcid": "0000-0001-9881-7171"
+   },
+   {
+    "name": "Zhu Sun",
+    "orcid": "0000-0002-3350-7022"
+   },
+   {
+    "name": "Ziyan Wang",
+    "orcid": "0000-0001-5463-7099"
+   },
+   {
+    "name": "Jie Zhang",
+    "orcid": "0000-0001-8996-7581"
+   },
+   {
+    "name": "Yew-Soon Ong",
+    "orcid": "0000-0002-4480-169X"
+   }
+  ],
+  "official_line": 482,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/YangC24",
+  "title": "Unleashing the Retrieval Potential of Large Language Models in Conversational Recommender Systems.",
+  "section": "Large language models",
+  "authors": [
+   {
+    "name": "Ting Yang",
+    "orcid": "0000-0001-7291-6104"
+   },
+   {
+    "name": "Li Chen",
+    "orcid": "0000-0002-5842-838X"
+   }
+  ],
+  "official_line": 491,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhaoCHS024",
+  "title": "Unlocking the Hidden Treasures: Enhancing Recommendations with Unlabeled Data.",
+  "section": "Collaborative filtering",
+  "authors": [
+   {
+    "name": "Yuhan Zhao",
+    "orcid": "0000-0002-1427-4139"
+   },
+   {
+    "name": "Rui Chen",
+    "orcid": "0000-0002-3853-6308"
+   },
+   {
+    "name": "Qilong Han",
+    "orcid": "0000-0002-5185-8387"
+   },
+   {
+    "name": "Hongtao Song",
+    "orcid": "0000-0001-6132-5843"
+   },
+   {
+    "name": "Li Chen",
+    "orcid": "0000-0002-5842-838X"
+   }
+  ],
+  "official_line": 500,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Huang0WJHDX24",
+  "title": "Utilizing Non-click Samples via Semi-supervised Learning for Conversion Rate Prediction.",
+  "section": "Multi-task learning",
+  "authors": [
+   {
+    "name": "Jiahui Huang",
+    "orcid": "0009-0004-7444-0436"
+   },
+   {
+    "name": "Lan Zhang",
+    "orcid": "0000-0003-1004-8588"
+   },
+   {
+    "name": "Junhao Wang",
+    "orcid": "0000-0001-8124-7977"
+   },
+   {
+    "name": "Shanyang Jiang",
+    "orcid": "0009-0002-9661-392X"
+   },
+   {
+    "name": "Dongbo Huang",
+    "orcid": "0000-0003-3515-7481"
+   },
+   {
+    "name": "Cheng Ding",
+    "orcid": "0009-0001-9713-2637"
+   },
+   {
+    "name": "Lan Xu",
+    "orcid": "0000-0003-0743-1965"
+   }
+  ],
+  "official_line": 508,
+  "track": "long"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/BorgersenGGS24",
+  "title": "A Dataset for Adapting Recommender Systems to the Fashion Rental Economy.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Karl Audun Kagnes Borgersen",
+    "orcid": "0009-0004-8270-4411"
+   },
+   {
+    "name": "Morten Goodwin",
+    "orcid": "0000-0001-6331-702X"
+   },
+   {
+    "name": "Morten Grundetjern",
+    "orcid": "0009-0004-8026-2808"
+   },
+   {
+    "name": "Jivitesh Sharma",
+    "orcid": "0000-0001-5754-9078"
+   }
+  ],
+  "official_line": 520,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SinghV0KSZHHWTC24",
+  "title": "Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Anima Singh",
+    "orcid": "0009-0000-7065-5596"
+   },
+   {
+    "name": "Trung Vu",
+    "orcid": "0000-0002-9038-4620"
+   },
+   {
+    "name": "Nikhil Mehta",
+    "orcid": "0009-0002-2928-7925"
+   },
+   {
+    "name": "Raghunandan H. Keshavan",
+    "orcid": "0009-0001-7292-9965"
+   },
+   {
+    "name": "Maheswaran Sathiamoorthy",
+    "orcid": "0009-0005-2192-3423"
+   },
+   {
+    "name": "Yilin Zheng",
+    "orcid": "0009-0001-9803-270X"
+   },
+   {
+    "name": "Lichan Hong",
+    "orcid": "0009-0004-9563-554X"
+   },
+   {
+    "name": "Lukasz Heldt",
+    "orcid": "0009-0003-0593-7345"
+   },
+   {
+    "name": "Li Wei",
+    "orcid": "0009-0008-9321-3983"
+   },
+   {
+    "name": "Devansh Tandon",
+    "orcid": "0000-0002-8737-1511"
+   },
+   {
+    "name": "Ed H. Chi",
+    "orcid": ""
+   },
+   {
+    "name": "Xinyang Yi",
+    "orcid": "0009-0006-5646-2791"
+   }
+  ],
+  "official_line": 533,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Sato24",
+  "title": "Calibrating the Predictions for Top-N Recommendations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Masahiro Sato",
+    "orcid": "0000-0003-0000-6341"
+   }
+  ],
+  "official_line": 541,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/EntrupEH24",
+  "title": "Can Editorial Decisions Impair Journal Recommendations? Analysing the Impact of Journal Characteristics on Recommendation Systems.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Elias Entrup",
+    "orcid": "0000-0002-7380-1189"
+   },
+   {
+    "name": "Ralph Ewerth",
+    "orcid": "0000-0003-0918-6297"
+   },
+   {
+    "name": "Anett Hoppe",
+    "orcid": "0000-0002-1452-9509"
+   }
+  ],
+  "official_line": 547,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/CruzSKC24",
+  "title": "CAPRI-FAIR: Integration of Multi-sided Fairness in Contextual POI Recommendation Framework.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Francis Zac dela Cruz",
+    "orcid": "0009-0005-5790-3379"
+   },
+   {
+    "name": "Flora D. Salim",
+    "orcid": "0000-0002-1237-1664"
+   },
+   {
+    "name": "Yonchanok Khaokaew",
+    "orcid": "0000-0003-4297-6274"
+   },
+   {
+    "name": "Jeffrey Chan",
+    "orcid": "0000-0002-7865-072X"
+   }
+  ],
+  "official_line": 554,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/TammA24",
+  "title": "Comparative Analysis of Pretrained Audio Representations in Music Recommender Systems.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Yan-Martin Tamm",
+    "orcid": "0000-0002-6174-7736"
+   },
+   {
+    "name": "Anna Aljanaki",
+    "orcid": "0000-0002-7119-8312"
+   }
+  ],
+  "official_line": 561,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhuJLQD024",
+  "title": "CoST: Contrastive Quantization based Semantic Tokenization for Generative Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Jieming Zhu",
+    "orcid": "0000-0002-5666-8320"
+   },
+   {
+    "name": "Mengqun Jin",
+    "orcid": "0009-0007-8591-7406"
+   },
+   {
+    "name": "Qijiong Liu",
+    "orcid": "0000-0001-6087-383X"
+   },
+   {
+    "name": "Zexuan Qiu",
+    "orcid": "0000-0002-3360-544X"
+   },
+   {
+    "name": "Zhenhua Dong",
+    "orcid": "0000-0002-2231-4663"
+   },
+   {
+    "name": "Xiu Li",
+    "orcid": "0000-0003-0403-1923"
+   }
+  ],
+  "official_line": 568,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Kusano24",
+  "title": "Data Augmentation using Reverse Prompt for Cost-Efficient Cold-Start Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Genki Kusano",
+    "orcid": "0009-0002-8099-7762"
+   }
+  ],
+  "official_line": 576,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WangLZCZ0L24",
+  "title": "Do Not Wait: Learning Re-Ranking Model Without User Feedback At Serving Time in E-Commerce.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Yuan Wang",
+    "orcid": "0000-0002-3630-9179"
+   },
+   {
+    "name": "Zhiyu Li",
+    "orcid": "0000-0002-8187-4177"
+   },
+   {
+    "name": "Changshuo Zhang",
+    "orcid": "0009-0001-8481-9421"
+   },
+   {
+    "name": "Sirui Chen",
+    "orcid": "0000-0001-7740-508X"
+   },
+   {
+    "name": "Xiao Zhang",
+    "orcid": "0000-0001-7397-5632"
+   },
+   {
+    "name": "Jun Xu",
+    "orcid": "0000-0001-7170-111X"
+   },
+   {
+    "name": "Quan Lin",
+    "orcid": "0009-0002-7149-5525"
+   }
+  ],
+  "official_line": 583,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/KlenitskiyVPV24",
+  "title": "Does It Look Sequential? An Analysis of Datasets for Evaluation of Sequential Recommendations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Anton Klenitskiy",
+    "orcid": "0009-0005-8961-6921"
+   },
+   {
+    "name": "Anna Volodkevich",
+    "orcid": "0009-0002-7958-0097"
+   },
+   {
+    "name": "Anton Pembek",
+    "orcid": "0009-0005-1757-3379"
+   },
+   {
+    "name": "Alexey Vasilev",
+    "orcid": "0009-0007-1415-2004"
+   }
+  ],
+  "official_line": 592,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/PetrovMT24",
+  "title": "Efficient Inference of Sub-Item Id-based Sequential Recommendation Models with Millions of Items.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Aleksandr Vladimirovich Petrov",
+    "orcid": "0000-0002-0911-3605"
+   },
+   {
+    "name": "Craig Macdonald",
+    "orcid": "0000-0003-3143-279X"
+   },
+   {
+    "name": "Nicola Tonellotto",
+    "orcid": "0000-0002-7427-1001"
+   }
+  ],
+  "official_line": 599,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ZhangSWCLAJLZPY24",
+  "title": "EmbSum: Leveraging the Summarization Capabilities of Large Language Models for Content-Based Recommendations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Chiyu Zhang",
+    "orcid": "0000-0002-5981-352X"
+   },
+   {
+    "name": "Yifei Sun",
+    "orcid": "0000-0003-4154-7910"
+   },
+   {
+    "name": "Minghao Wu",
+    "orcid": "0000-0002-5717-9318"
+   },
+   {
+    "name": "Jun Chen",
+    "orcid": "0009-0004-1892-425X"
+   },
+   {
+    "name": "Jie Lei",
+    "orcid": "0000-0002-3267-9383"
+   },
+   {
+    "name": "Muhammad Abdul-Mageed",
+    "orcid": "0000-0002-8590-2040"
+   },
+   {
+    "name": "Rong Jin",
+    "orcid": "0000-0002-8797-4646"
+   },
+   {
+    "name": "Angli Liu",
+    "orcid": "0009-0000-1556-5416"
+   },
+   {
+    "name": "Ji Zhu",
+    "orcid": "0009-0003-9471-8063"
+   },
+   {
+    "name": "Sem Park",
+    "orcid": "0009-0007-9599-5301"
+   },
+   {
+    "name": "Ning Yao",
+    "orcid": "0009-0007-0335-1964"
+   },
+   {
+    "name": "Bo Long",
+    "orcid": "0000-0003-2489-200X"
+   }
+  ],
+  "official_line": 607,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SeshadriSK24",
+  "title": "Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Pavan Seshadri",
+    "orcid": "0009-0008-7838-9614"
+   },
+   {
+    "name": "Shahrzad Shashaani",
+    "orcid": "0000-0003-4344-2696"
+   },
+   {
+    "name": "Peter Knees",
+    "orcid": "0000-0003-3906-1292"
+   }
+  ],
+  "official_line": 614,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/JametMSV24",
+  "title": "Evaluation and simplification of text difficulty using LLMs in the context of recommending texts in French to facilitate language learning.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Henri Jamet",
+    "orcid": "0000-0001-6061-2154"
+   },
+   {
+    "name": "Maxime Manderlier",
+    "orcid": "0000-0002-5641-9818"
+   },
+   {
+    "name": "Yash Raj Shrestha",
+    "orcid": "0000-0002-2699-4723"
+   },
+   {
+    "name": "Michalis Vlachos",
+    "orcid": "0000-0003-1008-5290"
+   }
+  ],
+  "official_line": 622,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Tommasel24",
+  "title": "Fairness Matters: A look at LLM-generated group recommendations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Antonela Tommasel",
+    "orcid": "0000-0001-6091-8305"
+   }
+  ],
+  "official_line": 628,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/AliQ0MK024",
+  "title": "GLAMOR: Graph-based LAnguage MOdel embedding for citation Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Zafar Ali",
+    "orcid": "0000-0002-6404-645X"
+   },
+   {
+    "name": "Guilin Qi",
+    "orcid": "0000-0003-0150-7236"
+   },
+   {
+    "name": "Irfan Ullah",
+    "orcid": "0000-0003-0693-5467"
+   },
+   {
+    "name": "Adam A. Q. Mohammed",
+    "orcid": "0000-0001-7327-5572"
+   },
+   {
+    "name": "Pavlos Kefalas",
+    "orcid": "0000-0002-7197-1416"
+   },
+   {
+    "name": "Khan Muhammad",
+    "orcid": "0000-0002-5302-1150"
+   }
+  ],
+  "official_line": 635,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/VandenbrouckeS24",
+  "title": "It's (not) all about that CTR: A Multi-Stakeholder Perspective on News Recommender Metrics.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Hanne Vandenbroucke",
+    "orcid": "0009-0004-0407-2025"
+   },
+   {
+    "name": "Annelien Smets",
+    "orcid": "0000-0003-4771-7159"
+   }
+  ],
+  "official_line": 642,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/FerraroE024",
+  "title": "It's Not You, It's Me: The Impact of Choice Models and Ranking Strategies on Gender Imbalance in Music Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Andres Ferraro",
+    "orcid": "0000-0003-1236-2503"
+   },
+   {
+    "name": "Michael D. Ekstrand",
+    "orcid": "0000-0003-2467-0108"
+   },
+   {
+    "name": "Christine Bauer",
+    "orcid": "0000-0001-5724-1137"
+   }
+  ],
+  "official_line": 649,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/MengYO24",
+  "title": "Knowledge-Enhanced Multi-Behaviour Contrastive Learning for Effective Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Zeyuan Meng",
+    "orcid": "0009-0001-7402-1918"
+   },
+   {
+    "name": "Zixuan Yi",
+    "orcid": "0000-0002-7752-8650"
+   },
+   {
+    "name": "Iadh Ounis",
+    "orcid": "0000-0003-4701-3223"
+   }
+  ],
+  "official_line": 655,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WuCS0WH24",
+  "title": "Learned Ranking Function: From Short-term Behavior Predictions to Long-term User Satisfaction.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Yi Wu",
+    "orcid": "0009-0005-9363-2086"
+   },
+   {
+    "name": "Daryl Chang",
+    "orcid": "0009-0003-2100-6161"
+   },
+   {
+    "name": "Jennifer She",
+    "orcid": "0009-0006-6660-0019"
+   },
+   {
+    "name": "Zhe Zhao",
+    "orcid": "0000-0002-6847-0186"
+   },
+   {
+    "name": "Li Wei",
+    "orcid": "0009-0008-9321-3983"
+   },
+   {
+    "name": "Lukasz Heldt",
+    "orcid": "0009-0003-0593-7345"
+   }
+  ],
+  "official_line": 664,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/WangLLMWGZHBBCC24",
+  "title": "LLMs for User Interest Exploration in Large-scale Recommendation Systems.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Jianling Wang",
+    "orcid": "0000-0001-9916-0976"
+   },
+   {
+    "name": "Haokai Lu",
+    "orcid": "0009-0008-7696-7732"
+   },
+   {
+    "name": "Yifan Liu",
+    "orcid": "0000-0001-7937-0773"
+   },
+   {
+    "name": "He Ma",
+    "orcid": "0000-0001-8987-8562"
+   },
+   {
+    "name": "Yueqi Wang",
+    "orcid": "0000-0001-8828-3516"
+   },
+   {
+    "name": "Yang Gu",
+    "orcid": "0009-0004-1489-3046"
+   },
+   {
+    "name": "Shuzhou Zhang",
+    "orcid": "0000-0001-9039-9809"
+   },
+   {
+    "name": "Ningren Han",
+    "orcid": "0000-0003-4513-8575"
+   },
+   {
+    "name": "Shuchao Bi",
+    "orcid": "0009-0003-7545-4410"
+   },
+   {
+    "name": "Lexi Baugher",
+    "orcid": "0009-0002-9200-270X"
+   },
+   {
+    "name": "Ed H. Chi",
+    "orcid": "0000-0003-3230-5338"
+   },
+   {
+    "name": "Minmin Chen",
+    "orcid": "0000-0002-7342-9022"
+   }
+  ],
+  "official_line": 670,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/DuncanKBM24",
+  "title": "MAWI Rec: Leveraging Severe Weather Data in Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Brendan Andrew Duncan",
+    "orcid": "0000-0002-7851-9297"
+   },
+   {
+    "name": "Surya Kallumadi",
+    "orcid": "0000-0002-5638-0482"
+   },
+   {
+    "name": "Taylor Berg-Kirkpatrick",
+    "orcid": "0000-0002-1283-4075"
+   },
+   {
+    "name": "Julian J. McAuley",
+    "orcid": "0000-0003-0955-7588"
+   }
+  ],
+  "official_line": 677,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiZFLLH24",
+  "title": "MODEM: Decoupling User Behavior for Shared-Account Video Recommendations on Large Screen Devices.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Jiang Li",
+    "orcid": "0009-0000-2853-4803"
+   },
+   {
+    "name": "Zhen Zhang",
+    "orcid": "0009-0008-7439-853X"
+   },
+   {
+    "name": "Xiang Feng",
+    "orcid": "0009-0008-7972-4517"
+   },
+   {
+    "name": "Muyang Li",
+    "orcid": "0009-0006-8354-8435"
+   },
+   {
+    "name": "Yongqi Liu",
+    "orcid": "0009-0005-2153-6722"
+   },
+   {
+    "name": "Lantao Hu",
+    "orcid": "0000-0003-0697-8985"
+   }
+  ],
+  "official_line": 683,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ElsayedRS24",
+  "title": "Multi-Behavioral Sequential Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Shereen Elsayed",
+    "orcid": "0009-0006-9030-5597"
+   },
+   {
+    "name": "Ahmed Rashed",
+    "orcid": "0009-0008-1327-9393"
+   },
+   {
+    "name": "Lars Schmidt-Thieme",
+    "orcid": "0000-0001-5729-6023"
+   }
+  ],
+  "official_line": 691,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/XieWJHSJLKM24",
+  "title": "Neighborhood-Based Collaborative Filtering for Conversational Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Zhouhang Xie",
+    "orcid": "0009-0004-6712-0063"
+   },
+   {
+    "name": "Junda Wu",
+    "orcid": "0000-0001-6464-7813"
+   },
+   {
+    "name": "Hyunsik Jeon",
+    "orcid": "0000-0003-0122-9854"
+   },
+   {
+    "name": "Zhankui He",
+    "orcid": "0000-0002-9139-8004"
+   },
+   {
+    "name": "Harald Steck",
+    "orcid": "0009-0007-7448-8335"
+   },
+   {
+    "name": "Rahul Jha",
+    "orcid": "0009-0003-1317-6312"
+   },
+   {
+    "name": "Dawen Liang",
+    "orcid": "0009-0002-9701-6473"
+   },
+   {
+    "name": "Nathan Kallus",
+    "orcid": "0000-0003-1672-0507"
+   },
+   {
+    "name": "Julian J. McAuley",
+    "orcid": "0000-0003-0955-7588"
+   }
+  ],
+  "official_line": 697,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LesotaGWKS24",
+  "title": "Oh, Behave! Country Representation Dynamics Created by Feedback Loops in Music Recommender Systems.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Oleg Lesota",
+    "orcid": "0000-0002-8321-6565"
+   },
+   {
+    "name": "Jonas Geiger",
+    "orcid": "0009-0001-6426-6858"
+   },
+   {
+    "name": "Max Walder",
+    "orcid": "0009-0002-0644-801X"
+   },
+   {
+    "name": "Dominik Kowald",
+    "orcid": "0000-0003-3230-6234"
+   },
+   {
+    "name": "Markus Schedl",
+    "orcid": "0000-0003-1706-3406"
+   }
+  ],
+  "official_line": 703,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SpisakBHP24",
+  "title": "On Interpretability of Linear Autoencoders.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Martin Spisák",
+    "orcid": "0009-0006-7763-5575"
+   },
+   {
+    "name": "Radek Bartyzal",
+    "orcid": "0000-0002-5482-0886"
+   },
+   {
+    "name": "Antonín Hoskovec",
+    "orcid": "0000-0003-1963-0283"
+   },
+   {
+    "name": "Ladislav Peska",
+    "orcid": "0000-0001-8082-4509"
+   }
+  ],
+  "official_line": 710,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Raziperchikolaei24",
+  "title": "One-class recommendation systems with the hinge pairwise distance loss and orthogonal representations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Ramin Raziperchikolaei",
+    "orcid": "0009-0007-5811-1079"
+   },
+   {
+    "name": "Young-joo Chung",
+    "orcid": "0009-0001-8430-5391"
+   }
+  ],
+  "official_line": 716,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LiuLL24",
+  "title": "Pay Attention to Attention for Sequential Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Yuli Liu",
+    "orcid": "0000-0002-8268-6792"
+   },
+   {
+    "name": "Min Liu",
+    "orcid": "0009-0005-5223-5041"
+   },
+   {
+    "name": "Xiaojing Liu",
+    "orcid": "0009-0008-6539-7703"
+   }
+  ],
+  "official_line": 723,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Merinov024",
+  "title": "Positive-Sum Impact of Multistakeholder Recommender Systems for Urban Tourism Promotion and User Utility.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Pavel Merinov",
+    "orcid": "0009-0009-5690-5718"
+   },
+   {
+    "name": "Francesco Ricci",
+    "orcid": "0000-0001-5931-5566"
+   }
+  ],
+  "official_line": 730,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/XuLWCZW24",
+  "title": "Promoting Two-sided Fairness with Adaptive Weights for Providers and Customers in Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Lanling Xu",
+    "orcid": "0000-0002-7464-3776"
+   },
+   {
+    "name": "Zihan Lin",
+    "orcid": "0000-0002-6877-4470"
+   },
+   {
+    "name": "Jinpeng Wang",
+    "orcid": "0000-0002-0080-8988"
+   },
+   {
+    "name": "Sheng Chen",
+    "orcid": "0009-0001-7186-4960"
+   },
+   {
+    "name": "Wayne Xin Zhao",
+    "orcid": "0000-0002-8333-6196"
+   },
+   {
+    "name": "Ji-Rong Wen",
+    "orcid": "0000-0002-9777-9676"
+   }
+  ],
+  "official_line": 737,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/PetruzzelliMCTS24",
+  "title": "Recommending Healthy and Sustainable Meals exploiting Food Retrieval and Large Language Models.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Alessandro Petruzzelli",
+    "orcid": "0009-0008-2880-6715"
+   },
+   {
+    "name": "Cataldo Musto",
+    "orcid": ""
+   },
+   {
+    "name": "Michele Ciro Di Carlo",
+    "orcid": ""
+   },
+   {
+    "name": "Giovanni Tempesta",
+    "orcid": ""
+   },
+   {
+    "name": "Giovanni Semeraro",
+    "orcid": ""
+   }
+  ],
+  "official_line": 744,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/Feely0LS24",
+  "title": "Recommending Personalised Targeted Training Adjustments for Marathon Runners.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Ciara Feely",
+    "orcid": "0009-0001-6645-8802"
+   },
+   {
+    "name": "Brian Caulfield",
+    "orcid": "0000-0003-0290-9587"
+   },
+   {
+    "name": "Aonghus Lawlor",
+    "orcid": "0000-0002-6160-4639"
+   },
+   {
+    "name": "Barry Smyth",
+    "orcid": "0000-0003-0962-3362"
+   }
+  ],
+  "official_line": 751,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/LeeKS24",
+  "title": "Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Geon Lee",
+    "orcid": "0000-0001-6339-9758"
+   },
+   {
+    "name": "Kyungho Kim",
+    "orcid": "0009-0008-8304-9585"
+   },
+   {
+    "name": "Kijung Shin",
+    "orcid": "0000-0002-2872-1526"
+   }
+  ],
+  "official_line": 759,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/FrolovMMO24",
+  "title": "Self-Attentive Sequential Recommendations with Hyperbolic Representations.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Evgeny Frolov",
+    "orcid": "0000-0003-3679-5311"
+   },
+   {
+    "name": "Tatyana Matveeva",
+    "orcid": "0009-0004-0680-5050"
+   },
+   {
+    "name": "Leyla Mirvakhabova",
+    "orcid": "0009-0000-5798-8492"
+   },
+   {
+    "name": "Ivan V. Oseledets",
+    "orcid": "0000-0003-2071-2163"
+   }
+  ],
+  "official_line": 767,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/ThorburnPV24",
+  "title": "Societal Sorting as a Systemic Risk of Recommenders.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Luke Thorburn",
+    "orcid": "0000-0003-4120-5056"
+   },
+   {
+    "name": "Maria Polukarov",
+    "orcid": "0000-0002-7421-3012"
+   },
+   {
+    "name": "Carmine Ventre",
+    "orcid": "0000-0003-1464-1215"
+   }
+  ],
+  "official_line": 773,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/AridorGKKK24",
+  "title": "The MovieLens Beliefs Dataset: Collecting Pre-Choice Data for Online Recommender Systems.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Guy Aridor",
+    "orcid": "0000-0003-3109-4241"
+   },
+   {
+    "name": "Duarte Gonçalves",
+    "orcid": "0000-0002-8586-6078"
+   },
+   {
+    "name": "Ruoyan Kong",
+    "orcid": "0000-0003-0585-0453"
+   },
+   {
+    "name": "Daniel Kluver",
+    "orcid": "0000-0002-2810-7243"
+   },
+   {
+    "name": "Joseph A. Konstan",
+    "orcid": "0000-0002-7788-2748"
+   }
+  ],
+  "official_line": 780,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/SpilloFMMS24",
+  "title": "Towards Green Recommender Systems: Investigating the Impact of Data Reduction on Carbon Footprint and Algorithm Performances.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Giuseppe Spillo",
+    "orcid": "0000-0001-8345-4232"
+   },
+   {
+    "name": "Allegra De Filippo",
+    "orcid": "0000-0002-1954-7271"
+   },
+   {
+    "name": "Cataldo Musto",
+    "orcid": "0000-0001-6089-928X"
+   },
+   {
+    "name": "Michela Milano",
+    "orcid": "0000-0001-7379-1411"
+   },
+   {
+    "name": "Giovanni Semeraro",
+    "orcid": "0000-0001-6883-1853"
+   }
+  ],
+  "official_line": 786,
+  "track": "short"
+ },
+ {
+  "year": 2024,
+  "key": "conf/recsys/JeunenU24",
+  "title": "Δ-OPE: Off-Policy Estimation with Pairs of Policies.",
+  "section": "Short papers",
+  "authors": [
+   {
+    "name": "Olivier Jeunen",
+    "orcid": "0000-0001-6256-5814"
+   },
+   {
+    "name": "Aleksei Ustimenko",
+    "orcid": "0009-0006-4942-7779"
+   }
+  ],
+  "official_line": 793,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Charolois-Pasqua25",
+  "title": "A Language Model-Based Playlist Generation Recommender System.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Enzo Charolois-Pasqua",
+    "orcid": "0009-0004-9659-8816"
+   },
+   {
+    "name": "Eléa Vellard",
+    "orcid": ""
+   },
+   {
+    "name": "Youssra Rebboud",
+    "orcid": "0000-0003-3507-5646"
+   },
+   {
+    "name": "Pasquale Lisena",
+    "orcid": "0000-0003-3094-5585"
+   },
+   {
+    "name": "Raphaël Troncy",
+    "orcid": "0000-0003-0457-1436"
+   }
+  ],
+  "official_line": 47,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Liu0YYT025",
+  "title": "A Multi-Factor Collaborative Prediction for Review-based Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Junrui Liu",
+    "orcid": "0000-0003-1632-1354"
+   },
+   {
+    "name": "Tong Li",
+    "orcid": "0000-0002-8881-0037"
+   },
+   {
+    "name": "Mingliang Yu",
+    "orcid": "0009-0002-6435-0715"
+   },
+   {
+    "name": "Shiqiu Yang",
+    "orcid": "0009-0005-8811-7565"
+   },
+   {
+    "name": "Zifang Tang",
+    "orcid": "0009-0005-3485-069X"
+   },
+   {
+    "name": "Zhen Yang",
+    "orcid": "0000-0002-6058-0217"
+   }
+  ],
+  "official_line": 51,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/KrauseO25",
+  "title": "A Non-Parametric Choice Model That Learns How Users Choose Between Recommended Options.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Thorsten Krause",
+    "orcid": "0000-0002-3830-7708"
+   },
+   {
+    "name": "Harrie Oosterhuis",
+    "orcid": "0000-0002-0458-9233"
+   }
+  ],
+  "official_line": 57,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/YilmaL25",
+  "title": "Affect-aware Cross-Domain Recommendation for Art Therapy via Music Preference Elicitation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Bereket Abera Yilma",
+    "orcid": "0000-0001-7210-9919"
+   },
+   {
+    "name": "Luis A. Leiva",
+    "orcid": "0000-0002-5011-1847"
+   }
+  ],
+  "official_line": 64,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/KiyoharaCSJ25",
+  "title": "An Off-Policy Learning Approach for Steering Sentence Generation towards Personalization.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Haruka Kiyohara",
+    "orcid": "0009-0000-6378-4365"
+   },
+   {
+    "name": "Daniel Yiming Cao",
+    "orcid": "0009-0006-5294-5542"
+   },
+   {
+    "name": "Yuta Saito",
+    "orcid": "0000-0003-4357-5835"
+   },
+   {
+    "name": "Thorsten Joachims",
+    "orcid": "0000-0003-3654-3683"
+   }
+  ],
+  "official_line": 68,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/FabbriB25",
+  "title": "Auditing Recommender Systems for User Empowerment in Very Large Online Platforms under the Digital Services Act.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Matteo Fabbri",
+    "orcid": "0000-0001-8994-2464"
+   },
+   {
+    "name": "Ludovico Boratto",
+    "orcid": "0000-0002-6053-3015"
+   }
+  ],
+  "official_line": 73,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/JiangPZC25",
+  "title": "Beyond Immediate Click: Engagement-Aware and MoE-Enhanced Transformers for Sequential Movie Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Haotian Jiang",
+    "orcid": "0000-0002-5952-7689"
+   },
+   {
+    "name": "Sibendu Paul",
+    "orcid": "0000-0003-0465-8769"
+   },
+   {
+    "name": "Haiyang Zhang",
+    "orcid": "0009-0003-6790-029X"
+   },
+   {
+    "name": "Caren Chen",
+    "orcid": "0009-0004-1330-9266"
+   }
+  ],
+  "official_line": 80,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LiZLC0B25",
+  "title": "Breaking Knowledge Boundaries: Cognitive Distillation-enhanced Cross-Behavior Course Recommendation Model.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Ruoyu Li",
+    "orcid": "0009-0007-1878-4893"
+   },
+   {
+    "name": "Yangtao Zhou",
+    "orcid": "0009-0008-8561-922X"
+   },
+   {
+    "name": "Chenzhang Li",
+    "orcid": "0009-0006-7038-4144"
+   },
+   {
+    "name": "Hua Chu",
+    "orcid": "0009-0006-0334-6375"
+   },
+   {
+    "name": "Jianan Li",
+    "orcid": "0000-0001-5219-4597"
+   },
+   {
+    "name": "Yuhan Bian",
+    "orcid": "0009-0001-0312-8101"
+   }
+  ],
+  "official_line": 86,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/MengZW0FH00G25",
+  "title": "Enhancing Online Video Recommendation via a Coarse-to-fine Dynamic Uplift Modeling Framework.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Chang Meng",
+    "orcid": "0000-0002-2914-6527"
+   },
+   {
+    "name": "Chenhao Zhai",
+    "orcid": "0009-0007-9506-0477"
+   },
+   {
+    "name": "Xueliang Wang",
+    "orcid": "0000-0001-5935-3757"
+   },
+   {
+    "name": "Shuchang Liu",
+    "orcid": "0000-0002-1440-911X"
+   },
+   {
+    "name": "Xiaoqiang Feng",
+    "orcid": "0009-0001-6058-4090"
+   },
+   {
+    "name": "Lantao Hu",
+    "orcid": "0000-0003-0697-8985"
+   },
+   {
+    "name": "Xiu Li",
+    "orcid": "0000-0003-0403-1923"
+   },
+   {
+    "name": "Han Li",
+    "orcid": "0009-0000-9801-9292"
+   },
+   {
+    "name": "Kun Gai",
+    "orcid": "0000-0002-3636-3618"
+   }
+  ],
+  "official_line": 93,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/0005L0YBLLZW25",
+  "title": "Enhancing Sequential Recommender with Large Language Models for Joint Video and Comment Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Bowen Zheng",
+    "orcid": ""
+   },
+   {
+    "name": "Zihan Lin",
+    "orcid": "0000-0002-6877-4470"
+   },
+   {
+    "name": "Enze Liu",
+    "orcid": "0009-0007-8344-4780"
+   },
+   {
+    "name": "Chen Yang",
+    "orcid": ""
+   },
+   {
+    "name": "Enyang Bai",
+    "orcid": ""
+   },
+   {
+    "name": "Cheng Ling",
+    "orcid": "0009-0007-7513-8767"
+   },
+   {
+    "name": "Han Li",
+    "orcid": ""
+   },
+   {
+    "name": "Wayne Xin Zhao",
+    "orcid": ""
+   },
+   {
+    "name": "Ji-Rong Wen",
+    "orcid": ""
+   }
+  ],
+  "official_line": 100,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/WangXBTLL25",
+  "title": "Enhancing Transferability and Consistency in Cross-Domain Recommendations via Supervised Disentanglement.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yuhan Wang",
+    "orcid": "0000-0003-1526-276X"
+   },
+   {
+    "name": "Qing Xie",
+    "orcid": "0000-0003-4530-588X"
+   },
+   {
+    "name": "Zhifeng Bao",
+    "orcid": "0000-0003-2477-381X"
+   },
+   {
+    "name": "Mengzi Tang",
+    "orcid": "0000-0001-5611-673X"
+   },
+   {
+    "name": "Lin Li",
+    "orcid": "0000-0001-7553-6916"
+   },
+   {
+    "name": "Yongjian Liu",
+    "orcid": "0009-0005-8388-6736"
+   }
+  ],
+  "official_line": 106,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LaiJZZDCLW25",
+  "title": "Exploring Scaling Laws of CTR Model for Online Performance Improvement.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Weijiang Lai",
+    "orcid": "0009-0005-3600-9618"
+   },
+   {
+    "name": "Beihong Jin",
+    "orcid": "0000-0003-3683-4034"
+   },
+   {
+    "name": "Jiongyan Zhang",
+    "orcid": "0009-0007-5574-4030"
+   },
+   {
+    "name": "Yiyuan Zheng",
+    "orcid": "0009-0006-3356-8446"
+   },
+   {
+    "name": "Jian Dong",
+    "orcid": "0000-0001-8498-9589"
+   },
+   {
+    "name": "Jia Cheng",
+    "orcid": "0000-0003-1702-4263"
+   },
+   {
+    "name": "Jun Lei",
+    "orcid": "0000-0002-4015-8668"
+   },
+   {
+    "name": "Xingxing Wang",
+    "orcid": "0000-0001-5495-0827"
+   }
+  ],
+  "official_line": 112,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/MaZZKMGRPXCKNDM25",
+  "title": "GRACE: Generative Recommendation via Journey-Aware Sparse Attention on Chain-of-Thought Tokenization.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Luyi Ma",
+    "orcid": "0009-0002-7454-3959"
+   },
+   {
+    "name": "Wanjia Zhang",
+    "orcid": "0000-0002-9124-2843"
+   },
+   {
+    "name": "Kai Zhao",
+    "orcid": "0000-0003-1040-0211"
+   },
+   {
+    "name": "Abhishek Kulkarni",
+    "orcid": "0009-0004-0698-2727"
+   },
+   {
+    "name": "Lalitesh Morishetti",
+    "orcid": "0009-0004-9085-9587"
+   },
+   {
+    "name": "Anjana Ganesh",
+    "orcid": "0009-0005-1164-7760"
+   },
+   {
+    "name": "Ashish Ranjan",
+    "orcid": "0009-0009-6977-2387"
+   },
+   {
+    "name": "Aashika Padmanabhan",
+    "orcid": "0009-0007-2288-3851"
+   },
+   {
+    "name": "Jianpeng Xu",
+    "orcid": "0000-0003-3702-528X"
+   },
+   {
+    "name": "Jason H. D. Cho",
+    "orcid": "0000-0002-8106-2961"
+   },
+   {
+    "name": "Praveenkumar Kanumala",
+    "orcid": "0009-0009-1606-8409"
+   },
+   {
+    "name": "Kaushiki Nag",
+    "orcid": "0009-0008-4859-2937"
+   },
+   {
+    "name": "Sumit Dutta",
+    "orcid": "0009-0004-9269-7198"
+   },
+   {
+    "name": "Kamiya Motwani",
+    "orcid": "0009-0004-1030-3299"
+   },
+   {
+    "name": "Malay Patel",
+    "orcid": "0009-0009-4819-5090"
+   },
+   {
+    "name": "Evren Körpeoglu",
+    "orcid": "0009-0003-7754-3652"
+   },
+   {
+    "name": "Sushant Kumar",
+    "orcid": "0009-0000-5643-5263"
+   },
+   {
+    "name": "Kannan Achan",
+    "orcid": "0009-0000-9186-3175"
+   }
+  ],
+  "official_line": 119,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ShiX0Z00Y25",
+  "title": "GenSAR: Unifying Balanced Search and Recommendation with Generative Retrieval.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Teng Shi",
+    "orcid": "0009-0004-6148-742X"
+   },
+   {
+    "name": "Jun Xu",
+    "orcid": ""
+   },
+   {
+    "name": "Xiao Zhang",
+    "orcid": ""
+   },
+   {
+    "name": "Xiaoxue Zang",
+    "orcid": "0000-0002-5923-3429"
+   },
+   {
+    "name": "Kai Zheng",
+    "orcid": "0009-0006-3822-2815"
+   },
+   {
+    "name": "Yang Song",
+    "orcid": ""
+   },
+   {
+    "name": "Enyun Yu",
+    "orcid": ""
+   }
+  ],
+  "official_line": 126,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Bao0LZSFC25",
+  "title": "Heterogeneous User Modeling for LLM-based Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Honghui Bao",
+    "orcid": "0009-0001-7908-4256"
+   },
+   {
+    "name": "Wenjie Wang",
+    "orcid": "0000-0002-5199-1428"
+   },
+   {
+    "name": "Xinyu Lin",
+    "orcid": "0000-0002-6931-3182"
+   },
+   {
+    "name": "Fengbin Zhu",
+    "orcid": "0000-0001-6776-2040"
+   },
+   {
+    "name": "Teng Sun",
+    "orcid": "0000-0003-0932-8910"
+   },
+   {
+    "name": "Fuli Feng",
+    "orcid": "0000-0002-5828-9842"
+   },
+   {
+    "name": "Tat-Seng Chua",
+    "orcid": "0000-0001-6097-7807"
+   }
+  ],
+  "official_line": 133,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/0001SS0T00Y25",
+  "title": "Hierarchical Graph Information Bottleneck for Multi-Behavior Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Hengyu Zhang",
+    "orcid": "0000-0003-4232-4874"
+   },
+   {
+    "name": "Chunxu Shen",
+    "orcid": "0009-0005-0361-1709"
+   },
+   {
+    "name": "Xiangguo Sun",
+    "orcid": "0000-0002-2224-4634"
+   },
+   {
+    "name": "Jie Tan",
+    "orcid": "0009-0001-5126-9101"
+   },
+   {
+    "name": "Yanchao Tan",
+    "orcid": "0000-0002-3526-6859"
+   },
+   {
+    "name": "Yu Rong",
+    "orcid": "0000-0001-7387-302X"
+   },
+   {
+    "name": "Hong Cheng",
+    "orcid": "0000-0002-4673-2587"
+   },
+   {
+    "name": "Lingling Yi",
+    "orcid": "0000-0001-8809-7676"
+   }
+  ],
+  "official_line": 139,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/DokoupilBP25",
+  "title": "How Do Users Perceive Recommender Systems' Objectives?",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Patrik Dokoupil",
+    "orcid": "0000-0002-1423-628X"
+   },
+   {
+    "name": "Ludovico Boratto",
+    "orcid": "0000-0002-6053-3015"
+   },
+   {
+    "name": "Ladislav Peska",
+    "orcid": "0000-0001-8082-4509"
+   }
+  ],
+  "official_line": 146,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Wu00ZX0L25",
+  "title": "IP2: Entity-Guided Interest Probing for Personalized News Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Youlin Wu",
+    "orcid": "0009-0004-0565-2478"
+   },
+   {
+    "name": "Yuanyuan Sun",
+    "orcid": "0000-0002-6515-134X"
+   },
+   {
+    "name": "Xiaokun Zhang",
+    "orcid": "0000-0002-9755-2471"
+   },
+   {
+    "name": "Haoxi Zhan",
+    "orcid": "0000-0001-9310-1510"
+   },
+   {
+    "name": "Bo Xu",
+    "orcid": "0000-0001-5453-978X"
+   },
+   {
+    "name": "Liang Yang",
+    "orcid": "0000-0002-5557-7515"
+   },
+   {
+    "name": "Hongfei Lin",
+    "orcid": "0000-0003-0872-7688"
+   }
+  ],
+  "official_line": 151,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/AirdSBAHMB25",
+  "title": "Integrating Individual and Group Fairness for Recommender Systems through Social Choice.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Amanda Aird",
+    "orcid": "0009-0002-0348-5843"
+   },
+   {
+    "name": "Elena Stefancova",
+    "orcid": "0000-0001-8683-939X"
+   },
+   {
+    "name": "Anas Buhayh",
+    "orcid": "0009-0009-7987-7967"
+   },
+   {
+    "name": "Cassidy All",
+    "orcid": "0009-0001-7603-9951"
+   },
+   {
+    "name": "Martin Homola",
+    "orcid": "0000-0001-6384-9771"
+   },
+   {
+    "name": "Nicholas Mattei",
+    "orcid": "0000-0002-3569-4335"
+   },
+   {
+    "name": "Robin Burke",
+    "orcid": "0000-0001-5766-6434"
+   }
+  ],
+  "official_line": 157,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Zhao0LW0R25",
+  "title": "LANCE: Exploration and Reflection for LLM-based Textual Attacks on News Recommender Systems.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yuyue Zhao",
+    "orcid": "0000-0002-5298-0309"
+   },
+   {
+    "name": "Jin Huang",
+    "orcid": "0000-0001-9273-9037"
+   },
+   {
+    "name": "Shuchang Liu",
+    "orcid": "0000-0002-1440-911X"
+   },
+   {
+    "name": "Jiancan Wu",
+    "orcid": "0000-0002-6941-5218"
+   },
+   {
+    "name": "Xiang Wang",
+    "orcid": "0000-0002-6148-6329"
+   },
+   {
+    "name": "Maarten de Rijke",
+    "orcid": "0000-0002-1086-0202"
+   }
+  ],
+  "official_line": 162,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/JiangAA25",
+  "title": "LEAF: Lightweight, Efficient, Adaptive and Flexible Embedding for Large-Scale Recommendation Models.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Chaoyi Jiang",
+    "orcid": "0009-0008-8235-9303"
+   },
+   {
+    "name": "Abdulla Alshabanah",
+    "orcid": "0009-0009-7619-874X"
+   },
+   {
+    "name": "Murali Annavaram",
+    "orcid": "0000-0002-4633-6867"
+   }
+  ],
+  "official_line": 168,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Li0S025",
+  "title": "LLM-RecG: A Semantic Bias-Aware Framework for Zero-Shot Sequential Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yunzhe Li",
+    "orcid": "0000-0003-4146-8542"
+   },
+   {
+    "name": "Junting Wang",
+    "orcid": "0009-0009-1205-9492"
+   },
+   {
+    "name": "Hari Sundaram",
+    "orcid": "0000-0003-3315-6055"
+   },
+   {
+    "name": "Zhining Liu",
+    "orcid": "0000-0003-1828-2109"
+   }
+  ],
+  "official_line": 173,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ChaiRXYHZCLZYXR25",
+  "title": "LONGER: Scaling Up Long Sequence Modeling in Industrial Recommenders.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Zheng Chai",
+    "orcid": "0000-0001-9823-2990"
+   },
+   {
+    "name": "Qin Ren",
+    "orcid": "0009-0006-9138-6448"
+   },
+   {
+    "name": "Xijun Xiao",
+    "orcid": "0009-0001-1329-6379"
+   },
+   {
+    "name": "Huizhi Yang",
+    "orcid": "0009-0007-0201-1861"
+   },
+   {
+    "name": "Bo Han",
+    "orcid": "0009-0000-0060-3264"
+   },
+   {
+    "name": "Sijun Zhang",
+    "orcid": "0009-0001-5699-6930"
+   },
+   {
+    "name": "Di Chen",
+    "orcid": "0009-0002-6151-5369"
+   },
+   {
+    "name": "Hui Lu",
+    "orcid": "0000-0002-5133-4452"
+   },
+   {
+    "name": "Wenlin Zhao",
+    "orcid": "0000-0002-0655-4317"
+   },
+   {
+    "name": "Lele Yu",
+    "orcid": "0009-0004-4199-861X"
+   },
+   {
+    "name": "Xionghang Xie",
+    "orcid": "0009-0009-2004-950X"
+   },
+   {
+    "name": "Shiru Ren",
+    "orcid": "0000-0002-2430-2009"
+   },
+   {
+    "name": "Xiang Sun",
+    "orcid": "0009-0000-1751-2385"
+   },
+   {
+    "name": "Yaocheng Tan",
+    "orcid": "0009-0001-6103-4381"
+   },
+   {
+    "name": "Peng Xu",
+    "orcid": "0009-0008-2580-0983"
+   },
+   {
+    "name": "Yuchao Zheng",
+    "orcid": "0000-0002-9804-2721"
+   },
+   {
+    "name": "Di Wu",
+    "orcid": "0009-0006-8084-7608"
+   }
+  ],
+  "official_line": 180,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ChenYZWCLL25",
+  "title": "Lasso: Large Language Model-based User Simulator for Cross-Domain Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yue Chen",
+    "orcid": ""
+   },
+   {
+    "name": "Susen Yang",
+    "orcid": ""
+   },
+   {
+    "name": "Tong Zhang",
+    "orcid": ""
+   },
+   {
+    "name": "Chao Wang",
+    "orcid": ""
+   },
+   {
+    "name": "Mingyue Cheng",
+    "orcid": ""
+   },
+   {
+    "name": "Chenyi Lei",
+    "orcid": ""
+   },
+   {
+    "name": "Han Li",
+    "orcid": ""
+   }
+  ],
+  "official_line": 185,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Chen00P25",
+  "title": "Leave No One Behind: Fairness-Aware Cross-Domain Recommender Systems for Non-Overlapping Users.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Weixin Chen",
+    "orcid": "0000-0002-4435-4017"
+   },
+   {
+    "name": "Yuhan Zhao",
+    "orcid": "0000-0002-1427-4139"
+   },
+   {
+    "name": "Li Chen",
+    "orcid": "0000-0002-5842-838X"
+   },
+   {
+    "name": "Weike Pan",
+    "orcid": "0000-0001-6326-9531"
+   }
+  ],
+  "official_line": 192,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LiZ25",
+  "title": "MDSBR: Multimodal Denoising for Session-based Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yutong Li",
+    "orcid": "0009-0008-6496-8850"
+   },
+   {
+    "name": "Xinyi Zhang",
+    "orcid": "0009-0008-1950-3034"
+   }
+  ],
+  "official_line": 197,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/KayaB25",
+  "title": "Mapping Stakeholder Needs to Multi-Sided Fairness in Candidate Recommendation for Algorithmic Hiring.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Mesut Kaya",
+    "orcid": "0000-0003-2305-6683"
+   },
+   {
+    "name": "Toine Bogers",
+    "orcid": "0000-0003-0716-676X"
+   }
+  ],
+  "official_line": 202,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/DouLX25",
+  "title": "Measuring Interaction-Level Unlearning Difficulty for Collaborative Filtering.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Haocheng Dou",
+    "orcid": "0009-0009-7380-2761"
+   },
+   {
+    "name": "Tao Lian",
+    "orcid": "0000-0002-8941-5143"
+   },
+   {
+    "name": "Xin Xin",
+    "orcid": "0000-0001-6116-9115"
+   }
+  ],
+  "official_line": 209,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Qin00SZH0025",
+  "title": "MoRE: A Mixture of Reflectors Framework for Large Language Model-Based Sequential Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Weicong Qin",
+    "orcid": "0009-0007-2904-9616"
+   },
+   {
+    "name": "Yi Xu",
+    "orcid": "0009-0004-2076-5374"
+   },
+   {
+    "name": "Weijie Yu",
+    "orcid": "0000-0002-5676-4339"
+   },
+   {
+    "name": "Chenglei Shen",
+    "orcid": "0009-0000-3567-8071"
+   },
+   {
+    "name": "Xiao Zhang",
+    "orcid": "0000-0001-7397-5632"
+   },
+   {
+    "name": "Ming He",
+    "orcid": "0000-0002-1870-7472"
+   },
+   {
+    "name": "Jianping Fan",
+    "orcid": "0000-0002-4923-0910"
+   },
+   {
+    "name": "Jun Xu",
+    "orcid": "0000-0001-7170-111X"
+   }
+  ],
+  "official_line": 215,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LaiJZZZDLW25",
+  "title": "Modeling Long-term User Behaviors with Diffusion-driven Multi-interest Network for CTR Prediction.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Weijiang Lai",
+    "orcid": "0009-0005-3600-9618"
+   },
+   {
+    "name": "Beihong Jin",
+    "orcid": "0000-0003-3683-4034"
+   },
+   {
+    "name": "Yapeng Zhang",
+    "orcid": "0000-0003-4207-3374"
+   },
+   {
+    "name": "Yiyuan Zheng",
+    "orcid": "0009-0006-3356-8446"
+   },
+   {
+    "name": "Rui Zhao",
+    "orcid": "0009-0008-2460-1261"
+   },
+   {
+    "name": "Jian Dong",
+    "orcid": "0000-0001-8498-9589"
+   },
+   {
+    "name": "Jun Lei",
+    "orcid": "0000-0002-4015-8668"
+   },
+   {
+    "name": "Xingxing Wang",
+    "orcid": "0000-0001-5495-0827"
+   }
+  ],
+  "official_line": 222,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ZhaoMCZY025",
+  "title": "Multi-Granularity Distribution Modeling for Video Watch Time Prediction via Exponential-Gaussian Mixture Network.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Xu Zhao",
+    "orcid": "0000-0001-5146-5789"
+   },
+   {
+    "name": "Ruibo Ma",
+    "orcid": "0009-0006-4995-0789"
+   },
+   {
+    "name": "Jiaqi Chen",
+    "orcid": "0009-0004-4874-177X"
+   },
+   {
+    "name": "Weiqi Zhao",
+    "orcid": "0000-0003-2735-408X"
+   },
+   {
+    "name": "Ping Yang",
+    "orcid": "0009-0006-2642-3652"
+   },
+   {
+    "name": "Yao Hu",
+    "orcid": "0009-0006-1274-7111"
+   }
+  ],
+  "official_line": 229,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/000300000HN25",
+  "title": "NLGCL: Naturally Existing Neighbor Layers Graph Contrastive Learning for Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Jinfeng Xu",
+    "orcid": "0009-0001-7876-3740"
+   },
+   {
+    "name": "Zheyu Chen",
+    "orcid": "0009-0003-5779-3523"
+   },
+   {
+    "name": "Shuo Yang",
+    "orcid": ""
+   },
+   {
+    "name": "Jinze Li",
+    "orcid": ""
+   },
+   {
+    "name": "Hewei Wang",
+    "orcid": ""
+   },
+   {
+    "name": "Wei Wang",
+    "orcid": ""
+   },
+   {
+    "name": "Xiping Hu",
+    "orcid": "0000-0002-4952-699X"
+   },
+   {
+    "name": "Edith C. H. Ngai",
+    "orcid": ""
+   }
+  ],
+  "official_line": 235,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/OuyangJV025",
+  "title": "Non-parametric Graph Convolution for Re-ranking in Recommendation Systems.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Zhongyu Ouyang",
+    "orcid": "0000-0002-4830-6768"
+   },
+   {
+    "name": "Mingxuan Ju",
+    "orcid": "0009-0008-9054-3856"
+   },
+   {
+    "name": "Soroush Vosoughi",
+    "orcid": "0000-0002-2564-8909"
+   },
+   {
+    "name": "Yanfang Ye",
+    "orcid": "0000-0002-5800-8377"
+   }
+  ],
+  "official_line": 240,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/HayashiGS25",
+  "title": "Off-Policy Evaluation and Learning for Matching Markets.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yudai Hayashi",
+    "orcid": "0000-0001-7952-8606"
+   },
+   {
+    "name": "Shuhei Goda",
+    "orcid": "0009-0005-9656-1420"
+   },
+   {
+    "name": "Yuta Saito",
+    "orcid": "0000-0003-4357-5835"
+   }
+  ],
+  "official_line": 246,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/WangSS025",
+  "title": "Off-Policy Evaluation of Candidate Generators in Two-Stage Recommender Systems.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Peiyao Wang",
+    "orcid": "0000-0002-5567-3339"
+   },
+   {
+    "name": "Zhan Shi",
+    "orcid": "0009-0007-4342-3133"
+   },
+   {
+    "name": "Amina Shabbeer",
+    "orcid": "0000-0003-2308-3198"
+   },
+   {
+    "name": "Ben London",
+    "orcid": "0009-0001-9515-5456"
+   }
+  ],
+  "official_line": 253,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/PereiraSS25",
+  "title": "On the Reliability of Sampling Strategies in Offline Recommender Evaluation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Bruno L. Pereira",
+    "orcid": "0009-0004-2857-2913"
+   },
+   {
+    "name": "Alan Said",
+    "orcid": "0000-0002-2929-0529"
+   },
+   {
+    "name": "Rodrygo L. T. Santos",
+    "orcid": "0000-0003-2921-8444"
+   }
+  ],
+  "official_line": 259,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ShenZZ0H025",
+  "title": "Paragon: Parameter Generation for Controllable Multi-Task Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Chenglei Shen",
+    "orcid": "0009-0000-3567-8071"
+   },
+   {
+    "name": "Jiahao Zhao",
+    "orcid": "0009-0000-2651-7786"
+   },
+   {
+    "name": "Xiao Zhang",
+    "orcid": ""
+   },
+   {
+    "name": "Weijie Yu",
+    "orcid": "0000-0002-5676-4339"
+   },
+   {
+    "name": "Ming He",
+    "orcid": "0000-0002-1870-7472"
+   },
+   {
+    "name": "Jianping Fan",
+    "orcid": "0000-0002-4923-0910"
+   }
+  ],
+  "official_line": 265,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ChenRLWLLJEYHX025",
+  "title": "PinFM: Foundation Model for User Activity Sequences at a Billion-scale Visual Discovery Platform.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Xiangyi Chen",
+    "orcid": "0000-0003-3908-9797"
+   },
+   {
+    "name": "Kousik Rajesh",
+    "orcid": "0000-0001-6657-7521"
+   },
+   {
+    "name": "Matthew Lawhon",
+    "orcid": "0000-0002-8049-5204"
+   },
+   {
+    "name": "Zelun Wang",
+    "orcid": ""
+   },
+   {
+    "name": "Hanyu Li",
+    "orcid": "0000-0002-7848-731X"
+   },
+   {
+    "name": "Haomiao Li",
+    "orcid": "0009-0007-7208-3051"
+   },
+   {
+    "name": "Saurabh Vishwas Joshi",
+    "orcid": "0009-0001-2414-4151"
+   },
+   {
+    "name": "Pong Eksombatchai",
+    "orcid": "0009-0001-7855-4594"
+   },
+   {
+    "name": "Jaewon Yang",
+    "orcid": "0009-0001-2224-7915"
+   },
+   {
+    "name": "Yi-Ping Hsu",
+    "orcid": "0009-0002-3764-3643"
+   },
+   {
+    "name": "Jiajing Xu",
+    "orcid": "0000-0002-4761-5171"
+   },
+   {
+    "name": "Charles Rosenberg",
+    "orcid": "0009-0003-9664-8644"
+   }
+  ],
+  "official_line": 271,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Chen0JWFWL25",
+  "title": "Privacy-Preserving Social Recommendation: Privacy Leakage and Countermeasure.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Yuyue Chen",
+    "orcid": "0009-0008-9402-6477"
+   },
+   {
+    "name": "Peng Yang",
+    "orcid": "0009-0008-5233-2986"
+   },
+   {
+    "name": "Zoe Lin Jiang",
+    "orcid": "0000-0002-8944-7444"
+   },
+   {
+    "name": "Wenhao Wu",
+    "orcid": "0009-0009-8867-5662"
+   },
+   {
+    "name": "Junbin Fang",
+    "orcid": "0000-0002-0730-8732"
+   },
+   {
+    "name": "Xuan Wang",
+    "orcid": "0000-0002-3512-0649"
+   },
+   {
+    "name": "Chuanyi Liu",
+    "orcid": "0000-0002-0891-2544"
+   }
+  ],
+  "official_line": 277,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/TomasiFCKLD25",
+  "title": "Prompt-to-Slate: Diffusion Models for Prompt-Conditioned Slate Generation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Federico Tomasi",
+    "orcid": "0000-0002-8718-3844"
+   },
+   {
+    "name": "Francesco Fabbri",
+    "orcid": "0000-0002-9631-1799"
+   },
+   {
+    "name": "Justin Carter",
+    "orcid": "0009-0000-1714-4199"
+   },
+   {
+    "name": "Elias Kalomiris",
+    "orcid": "0009-0006-6319-8132"
+   },
+   {
+    "name": "Mounia Lalmas",
+    "orcid": "0000-0002-3531-3096"
+   },
+   {
+    "name": "Zhenwen Dai",
+    "orcid": "0000-0003-2061-4977"
+   }
+  ],
+  "official_line": 284,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/0003GC25",
+  "title": "RecPS: Privacy Risk Scoring for Recommender Systems.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Jiajie He",
+    "orcid": "0009-0009-7956-8355"
+   },
+   {
+    "name": "Yuechun Gu",
+    "orcid": "0009-0006-4945-7310"
+   },
+   {
+    "name": "Keke Chen",
+    "orcid": "0000-0002-9996-156X"
+   }
+  ],
+  "official_line": 290,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/AnwarDS25",
+  "title": "Recommendation and Temptation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Md Sanzeed Anwar",
+    "orcid": "0009-0004-3938-1469"
+   },
+   {
+    "name": "Paramveer S. Dhillon",
+    "orcid": "0000-0002-0994-9488"
+   },
+   {
+    "name": "Grant Schoenebeck",
+    "orcid": "0000-0001-6878-0670"
+   }
+  ],
+  "official_line": 295,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/GuZX0L0G25",
+  "title": "R^{4}ec: A Reasoning, Reflection, and Refinement Framework for Recommendation Systems.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Hao Gu",
+    "orcid": "0009-0006-6044-8239"
+   },
+   {
+    "name": "Rui Zhong",
+    "orcid": "0009-0004-0704-015X"
+   },
+   {
+    "name": "Yu Xia",
+    "orcid": "0009-0002-4128-6968"
+   },
+   {
+    "name": "Wei Yang",
+    "orcid": "0009-0004-0151-2160"
+   },
+   {
+    "name": "Chi Lu",
+    "orcid": "0009-0009-9196-6241"
+   },
+   {
+    "name": "Peng Jiang",
+    "orcid": "0000-0002-9266-0780"
+   },
+   {
+    "name": "Kun Gai",
+    "orcid": "0000-0002-3636-3618"
+   }
+  ],
+  "official_line": 301,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/KersbergenSKRS25",
+  "title": "Scalable Data Debugging for Neighborhood-based Recommendation with Data Shapley Values.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Barrie Kersbergen",
+    "orcid": "0000-0001-9486-128X"
+   },
+   {
+    "name": "Olivier Sprangers",
+    "orcid": "0000-0002-0533-4574"
+   },
+   {
+    "name": "Bojan Karlas",
+    "orcid": "0000-0002-6462-3579"
+   },
+   {
+    "name": "Maarten de Rijke",
+    "orcid": "0000-0002-1086-0202"
+   },
+   {
+    "name": "Sebastian Schelter",
+    "orcid": "0000-0003-4722-5840"
+   }
+  ],
+  "official_line": 307,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/PanMAMZCC25",
+  "title": "Tag-augmented Dual-target Cross-domain Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Mingfan Pan",
+    "orcid": "0009-0008-1443-6880"
+   },
+   {
+    "name": "Qingyang Mao",
+    "orcid": "0000-0002-6922-856X"
+   },
+   {
+    "name": "Xu An",
+    "orcid": "0000-0003-4676-9512"
+   },
+   {
+    "name": "Jianhui Ma",
+    "orcid": "0000-0001-5322-0638"
+   },
+   {
+    "name": "Gang Zhou",
+    "orcid": "0000-0001-8609-3954"
+   },
+   {
+    "name": "Mingyue Cheng",
+    "orcid": "0000-0001-9873-7681"
+   },
+   {
+    "name": "Enhong Chen",
+    "orcid": "0000-0002-4835-4102"
+   }
+  ],
+  "official_line": 313,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ZhangZSXW25",
+  "title": "Test-Time Alignment with State Space Model for Tracking User Interest Shifts in Sequential Recommendation.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Changshuo Zhang",
+    "orcid": "0009-0001-8481-9421"
+   },
+   {
+    "name": "Xiao Zhang",
+    "orcid": "0000-0001-7397-5632"
+   },
+   {
+    "name": "Teng Shi",
+    "orcid": "0009-0004-6148-742X"
+   },
+   {
+    "name": "Jun Xu",
+    "orcid": "0000-0001-7170-111X"
+   },
+   {
+    "name": "Ji-Rong Wen",
+    "orcid": "0000-0002-9777-9676"
+   }
+  ],
+  "official_line": 319,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/WenWYCJZ25",
+  "title": "USB-Rec: An Effective Framework for Improving Conversational Recommendation Capability of Large Language Model.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Jianyu Wen",
+    "orcid": "0000-0002-5423-3761"
+   },
+   {
+    "name": "Jingyun Wang",
+    "orcid": "0009-0009-4276-2779"
+   },
+   {
+    "name": "Cilin Yan",
+    "orcid": "0000-0001-9754-129X"
+   },
+   {
+    "name": "Jiayin Cai",
+    "orcid": "0000-0002-0886-0465"
+   },
+   {
+    "name": "Xiaolong Jiang",
+    "orcid": "0000-0002-5732-8133"
+   },
+   {
+    "name": "Ying Zhang",
+    "orcid": "0000-0003-1212-6519"
+   }
+  ],
+  "official_line": 326,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/GiahiYKZMXBKA25",
+  "title": "VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Ramin Giahi",
+    "orcid": "0000-0002-5261-4069"
+   },
+   {
+    "name": "Kehui Yao",
+    "orcid": "0000-0002-7459-795X"
+   },
+   {
+    "name": "Sriram Kollipara",
+    "orcid": "0009-0004-6268-4265"
+   },
+   {
+    "name": "Kai Zhao",
+    "orcid": "0000-0003-1040-0211"
+   },
+   {
+    "name": "Vahid Mirjalili",
+    "orcid": ""
+   },
+   {
+    "name": "Jianpeng Xu",
+    "orcid": "0000-0003-3702-528X"
+   },
+   {
+    "name": "Topojoy Biswas",
+    "orcid": "0009-0006-0239-0606"
+   },
+   {
+    "name": "Evren Körpeoglu",
+    "orcid": "0009-0003-7754-3652"
+   },
+   {
+    "name": "Kannan Achan",
+    "orcid": "0009-0000-9186-3175"
+   }
+  ],
+  "official_line": 329,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ToniPGPLC25",
+  "title": "You Don't Bring Me Flowers: Mitigating Unwanted Recommendations Through Conformal Risk Control.",
+  "section": "Full papers",
+  "authors": [
+   {
+    "name": "Giovanni De Toni",
+    "orcid": "0000-0002-8387-9983"
+   },
+   {
+    "name": "Erasmo Purificato",
+    "orcid": "0000-0002-5506-3020"
+   },
+   {
+    "name": "Emilia Gómez",
+    "orcid": "0000-0003-4983-3989"
+   },
+   {
+    "name": "Andrea Passerini",
+    "orcid": "0000-0002-2765-5395"
+   },
+   {
+    "name": "Bruno Lepri",
+    "orcid": "0000-0003-1275-2333"
+   },
+   {
+    "name": "Cristian Consonni",
+    "orcid": "0000-0002-2490-8967"
+   }
+  ],
+  "official_line": 336,
+  "track": "full"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Atzenhofer-Baumgartner25",
+  "title": "A Multistakeholder Approach to Value-Driven Co-Design of Recommender Systems Evaluation Metrics in Digital Archives.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Florian Atzenhofer-Baumgartner",
+    "orcid": "0000-0001-8157-8629"
+   },
+   {
+    "name": "Georg Vogeler",
+    "orcid": "0000-0002-1726-1712"
+   },
+   {
+    "name": "Dominik Kowald",
+    "orcid": "0000-0003-3230-6234"
+   }
+  ],
+  "official_line": 343,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/TranSMBM25",
+  "title": "\"Beyond the past\": Leveraging Audio and Human Memory for Sequential Music Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Viet-Anh Tran",
+    "orcid": "0009-0002-9023-6772"
+   },
+   {
+    "name": "Bruno Massoni Sguerra",
+    "orcid": "0000-0003-1158-9095"
+   },
+   {
+    "name": "Gabriel Meseguer-Brocal",
+    "orcid": "0000-0002-5232-8628"
+   },
+   {
+    "name": "Léa Briand",
+    "orcid": "0009-0003-4725-2766"
+   },
+   {
+    "name": "Manuel Moussallam",
+    "orcid": "0000-0003-0886-5423"
+   }
+  ],
+  "official_line": 349,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/MohammadiPMZ25",
+  "title": "Beyond Top-1: Addressing Inconsistencies in Evaluating Counterfactual Explanations for Recommender Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Amir Reza Mohammadi",
+    "orcid": "0000-0003-3934-6941"
+   },
+   {
+    "name": "Andreas Peintner",
+    "orcid": "0000-0001-7337-524X"
+   },
+   {
+    "name": "Michael Müller",
+    "orcid": "0009-0005-0918-8833"
+   },
+   {
+    "name": "Eva Zangerle",
+    "orcid": "0000-0003-3195-8273"
+   }
+  ],
+  "official_line": 354,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/WangHJ25",
+  "title": "Beyond Visit Trajectories: Enhancing POI Recommendation via LLM-Augmented Text and Image Representations.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Zehui Wang",
+    "orcid": "0000-0001-5401-8773"
+   },
+   {
+    "name": "Wolfram Höpken",
+    "orcid": "0000-0002-4175-1295"
+   },
+   {
+    "name": "Dietmar Jannach",
+    "orcid": "0000-0002-4698-8507"
+   }
+  ],
+  "official_line": 359,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/SguerraELM25",
+  "title": "Biases in LLM-Generated Musical Taste Profiles for Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Bruno Massoni Sguerra",
+    "orcid": "0000-0003-1158-9095"
+   },
+   {
+    "name": "Elena V. Epure",
+    "orcid": "0000-0002-6930-9482"
+   },
+   {
+    "name": "Harin Lee",
+    "orcid": "0000-0001-5579-4547"
+   },
+   {
+    "name": "Manuel Moussallam",
+    "orcid": "0000-0003-0886-5423"
+   }
+  ],
+  "official_line": 364,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ChengHJ25",
+  "title": "Collaborative Interest Modeling in Recommender Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Yu-Ting Cheng",
+    "orcid": "0009-0003-7513-592X"
+   },
+   {
+    "name": "Yu-Yen Ho",
+    "orcid": "0009-0001-6323-8337"
+   },
+   {
+    "name": "Jyun-Yu Jiang",
+    "orcid": "0000-0002-1753-8099"
+   }
+  ],
+  "official_line": 369,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/WaterschootTB25",
+  "title": "Consistent Explainers or Unreliable Narrators? Understanding LLM-generated Group Recommendations.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Cedric Waterschoot",
+    "orcid": "0000-0003-4903-2604"
+   },
+   {
+    "name": "Nava Tintarev",
+    "orcid": "0000-0003-1663-1627"
+   },
+   {
+    "name": "Francesco Barile",
+    "orcid": "0000-0003-4083-8222"
+   }
+  ],
+  "official_line": 373,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/KhrylchenkoBMML25",
+  "title": "Correcting the LogQ Correction: Revisiting Sampled Softmax for Large-Scale Retrieval.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Kirill Khrylchenko",
+    "orcid": "0009-0007-3640-8795"
+   },
+   {
+    "name": "Vladimir Baikalov",
+    "orcid": ""
+   },
+   {
+    "name": "Sergei S. Makeev",
+    "orcid": ""
+   },
+   {
+    "name": "Artem Matveev",
+    "orcid": ""
+   },
+   {
+    "name": "Sergei Liamaev",
+    "orcid": ""
+   }
+  ],
+  "official_line": 378,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Jeunen25",
+  "title": "Counterfactual Inference under Thompson Sampling.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Olivier Jeunen",
+    "orcid": "0000-0001-6256-5814"
+   }
+  ],
+  "official_line": 384,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LiHIB25",
+  "title": "D-RDW: Diversity-Driven Random Walks for News Recommender Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Runze Li",
+    "orcid": "0009-0001-7284-753X"
+   },
+   {
+    "name": "Lucien Heitz",
+    "orcid": "0000-0001-7987-8446"
+   },
+   {
+    "name": "Oana Inel",
+    "orcid": "0000-0003-4691-6586"
+   },
+   {
+    "name": "Abraham Bernstein",
+    "orcid": "0000-0002-0128-4602"
+   }
+  ],
+  "official_line": 389,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/NinomiyaSMSNMSO25",
+  "title": "Determinants of Users' Chance-Seeking Behavior in Search-Based Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Yuki Ninomiya",
+    "orcid": "0000-0002-6032-8003"
+   },
+   {
+    "name": "Yutaro Sone",
+    "orcid": "0009-0002-5888-0779"
+   },
+   {
+    "name": "Kazuhisa Miwa",
+    "orcid": "0000-0001-9604-569X"
+   },
+   {
+    "name": "Yuichiro Sumi",
+    "orcid": "0009-0007-7215-9650"
+   },
+   {
+    "name": "Ryosuke Nakanishi",
+    "orcid": "0009-0006-3659-2425"
+   },
+   {
+    "name": "Eiji Mitsuda",
+    "orcid": "0009-0008-3796-0095"
+   },
+   {
+    "name": "Koji Sato",
+    "orcid": "0009-0004-1218-8132"
+   },
+   {
+    "name": "Tadashi Odashima",
+    "orcid": "0009-0000-4292-2554"
+   }
+  ],
+  "official_line": 393,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Liu0MG25",
+  "title": "Disentangling User and Item Sequence Patterns in Sequential Recommendation Data Sets.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Kaiyue Liu",
+    "orcid": "0009-0009-2843-1375"
+   },
+   {
+    "name": "Yang Liu",
+    "orcid": "0000-0002-1454-9585"
+   },
+   {
+    "name": "Alan Medlar",
+    "orcid": "0000-0002-5139-9483"
+   },
+   {
+    "name": "Dorota Glowacka",
+    "orcid": "0000-0001-7008-3380"
+   }
+  ],
+  "official_line": 398,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/AttimonelliBPJS25",
+  "title": "Do We Really Need Specialization? Evaluating Generalist Text Embeddings for Zero-Shot Recommendation and Search.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Matteo Attimonelli",
+    "orcid": "0009-0003-6600-1938"
+   },
+   {
+    "name": "Alessandro De Bellis",
+    "orcid": "0000-0002-1220-9878"
+   },
+   {
+    "name": "Claudio Pomo",
+    "orcid": "0000-0001-5206-3909"
+   },
+   {
+    "name": "Dietmar Jannach",
+    "orcid": "0000-0002-4698-8507"
+   },
+   {
+    "name": "Eugenio Di Sciascio",
+    "orcid": "0000-0002-5484-9945"
+   },
+   {
+    "name": "Tommaso Di Noia",
+    "orcid": "0000-0002-0939-5462"
+   }
+  ],
+  "official_line": 404,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/HillNS25",
+  "title": "Emotion Vector-Based Fine-Tuning of Large Language Models for Age-Aware Teenage Book Recommendations.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Kate Hill",
+    "orcid": "0009-0008-0356-238X"
+   },
+   {
+    "name": "Yiu-Kai Ng",
+    "orcid": "0000-0002-5680-2796"
+   },
+   {
+    "name": "Joey Sherrill",
+    "orcid": "0009-0002-2741-0475"
+   }
+  ],
+  "official_line": 409,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/NiuZ0DSR25",
+  "title": "Estimating Quantum Execution Requirements for Feature Selection in Recommender Systems Using Extreme Value Theory.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Jiayang Niu",
+    "orcid": "0009-0003-7432-8156"
+   },
+   {
+    "name": "Qihan Zou",
+    "orcid": "0009-0004-7629-4137"
+   },
+   {
+    "name": "Jie Li",
+    "orcid": "0000-0001-6898-5086"
+   },
+   {
+    "name": "Ke Deng",
+    "orcid": "0000-0002-1008-2498"
+   },
+   {
+    "name": "Mark Sanderson",
+    "orcid": "0000-0003-0487-9609"
+   },
+   {
+    "name": "Yongli Ren",
+    "orcid": "0000-0002-3137-9653"
+   }
+  ],
+  "official_line": 415,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ForsterKHTK25",
+  "title": "Exploring the Effect of Context-Awareness and Popularity Calibration on Popularity Bias in POI Recommendations.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Andrea Forster",
+    "orcid": "0009-0008-6818-1916"
+   },
+   {
+    "name": "Simone Kopeinik",
+    "orcid": "0000-0002-6440-7286"
+   },
+   {
+    "name": "Denis Helic",
+    "orcid": "0000-0003-0725-7450"
+   },
+   {
+    "name": "Stefan Thalmann",
+    "orcid": "0000-0001-6529-7958"
+   },
+   {
+    "name": "Dominik Kowald",
+    "orcid": "0000-0003-3230-6234"
+   }
+  ],
+  "official_line": 420,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/Vlachou25",
+  "title": "Failure Prediction in Conversational Recommendation Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Maria Vlachou",
+    "orcid": "0009-0008-8685-693X"
+   }
+  ],
+  "official_line": 425,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/NonnemakerISL25",
+  "title": "Feedback-Driven Gradual Discovery for Expanding Musical Preferences.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Alec Nonnemaker",
+    "orcid": "0009-0006-6355-9583"
+   },
+   {
+    "name": "Ralvi Isufaj",
+    "orcid": "0000-0003-0839-3235"
+   },
+   {
+    "name": "Zoltán Szlávik",
+    "orcid": "0000-0002-2781-3795"
+   },
+   {
+    "name": "Cynthia C. S. Liem",
+    "orcid": "0000-0002-5385-7695"
+   }
+  ],
+  "official_line": 432,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/JhaTP25",
+  "title": "HiDePCC: A Novel Dual-Pronged Untargeted Attack on Federated Recommendation via Gradient Perturbation and Cluster Crafting.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Yamini Jha",
+    "orcid": "0009-0000-2330-163X"
+   },
+   {
+    "name": "Krishna Tewari",
+    "orcid": "0009-0005-6599-9956"
+   },
+   {
+    "name": "Sukomal Pal",
+    "orcid": "0000-0001-8743-9830"
+   }
+  ],
+  "official_line": 437,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/MelchiorreEMEHM25",
+  "title": "Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Alessandro B. Melchiorre",
+    "orcid": "0000-0003-1643-1166"
+   },
+   {
+    "name": "Elena V. Epure",
+    "orcid": "0000-0002-6930-9482"
+   },
+   {
+    "name": "Shahed Masoudian",
+    "orcid": "0009-0007-2747-0386"
+   },
+   {
+    "name": "Gustavo Escobedo",
+    "orcid": "0000-0002-4360-6921"
+   },
+   {
+    "name": "Anna Hausberger",
+    "orcid": "0009-0003-5562-681X"
+   },
+   {
+    "name": "Manuel Moussallam",
+    "orcid": "0000-0003-0886-5423"
+   },
+   {
+    "name": "Markus Schedl",
+    "orcid": "0000-0003-1706-3406"
+   }
+  ],
+  "official_line": 443,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/HadarEFSHF25",
+  "title": "Large Scale E-Commerce Model for Learning and Analyzing Long-Term User Preferences.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Yonatan Hadar",
+    "orcid": "0009-0007-9923-5529"
+   },
+   {
+    "name": "Yotam Eshel",
+    "orcid": "0009-0008-0222-6771"
+   },
+   {
+    "name": "Tal Franji",
+    "orcid": "0009-0001-6659-154X"
+   },
+   {
+    "name": "Bracha Shapira",
+    "orcid": "0000-0003-4943-9324"
+   },
+   {
+    "name": "Michelle Hwang",
+    "orcid": "0009-0002-7607-1676"
+   },
+   {
+    "name": "Guy Feigenblat",
+    "orcid": "0009-0005-2731-5920"
+   }
+  ],
+  "official_line": 449,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/PembekFKV25",
+  "title": "Let It Go? Not Quite: Addressing Item Cold Start in Sequential Recommendations with Content-Based Initialization.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Anton Pembek",
+    "orcid": "0009-0005-1757-3379"
+   },
+   {
+    "name": "Artem Fatkulin",
+    "orcid": "0009-0006-7105-6003"
+   },
+   {
+    "name": "Anton Klenitskiy",
+    "orcid": "0009-0005-8961-6921"
+   },
+   {
+    "name": "Alexey Vasilev",
+    "orcid": "0009-0007-1415-2004"
+   }
+  ],
+  "official_line": 454,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/PenzTS25",
+  "title": "Mitigating Latent User Biases in Pre-trained VAE Recommendation Models via On-demand Input Space Transformation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "David Penz",
+    "orcid": "0000-0002-7168-8098"
+   },
+   {
+    "name": "Gustavo Junior Escobedo Ticona",
+    "orcid": "0000-0002-4360-6921"
+   },
+   {
+    "name": "Markus Schedl",
+    "orcid": "0000-0003-1706-3406"
+   }
+  ],
+  "official_line": 459,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/DuUT25",
+  "title": "Not Just What, But When: Integrating Irregular Intervals to LLM for Sequential Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Wei-Wei Du",
+    "orcid": "0000-0002-0627-0314"
+   },
+   {
+    "name": "Takuma Udagawa",
+    "orcid": "0009-0001-7441-5773"
+   },
+   {
+    "name": "Kei Tateno",
+    "orcid": "0009-0000-8249-2659"
+   }
+  ],
+  "official_line": 465,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/VandenbrouckeMM25",
+  "title": "Not One News Recommender To Fit Them All: How Different Recommender Strategies Serve Various User Segments.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Hanne Vandenbroucke",
+    "orcid": "0009-0004-0407-2025"
+   },
+   {
+    "name": "Ulysse Maes",
+    "orcid": "0009-0005-6823-0237"
+   },
+   {
+    "name": "Lien Michiels",
+    "orcid": "0000-0003-0152-2460"
+   },
+   {
+    "name": "Annelien Smets",
+    "orcid": "0000-0003-4771-7159"
+   }
+  ],
+  "official_line": 471,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/MeehanP25",
+  "title": "On Inherited Popularity Bias in Cold-Start Item Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Gregor Meehan",
+    "orcid": "0009-0007-2619-9299"
+   },
+   {
+    "name": "Johan Pauwels",
+    "orcid": "0000-0002-5805-7144"
+   }
+  ],
+  "official_line": 476,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/NoughabiBZK25",
+  "title": "Personalized Persuasion-Aware Explanations in Recommender Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Havva Alizadeh Noughabi",
+    "orcid": "0000-0002-9801-427X"
+   },
+   {
+    "name": "Behshid Behkamal",
+    "orcid": "0000-0003-3151-1885"
+   },
+   {
+    "name": "Fattane Zarrinkalam",
+    "orcid": "0000-0002-2102-9190"
+   },
+   {
+    "name": "Mohsen Kahani",
+    "orcid": "0000-0002-2603-6066"
+   }
+  ],
+  "official_line": 482,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ShinodaSF25",
+  "title": "Popularity‑Bias Vulnerability: Semi‑Supervised Label Inference Attack on Federated Recommender Systems.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Kenji Shinoda",
+    "orcid": "0009-0004-5909-4707"
+   },
+   {
+    "name": "Takeyuki Sasai",
+    "orcid": "0009-0001-3230-416X"
+   },
+   {
+    "name": "Shintaro Fukushima",
+    "orcid": "0000-0002-8788-5555"
+   }
+  ],
+  "official_line": 487,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/YunCC25",
+  "title": "Rethinking Overconfidence in VAEs: Can Label Smoothing Help?",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Woo-Seong Yun",
+    "orcid": "0009-0002-2015-6566"
+   },
+   {
+    "name": "Yeojun Choi",
+    "orcid": "0009-0006-1465-7208"
+   },
+   {
+    "name": "Yoon-Sik Cho",
+    "orcid": "0000-0002-9110-7414"
+   }
+  ],
+  "official_line": 492,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/ZhangY0ZXZY25",
+  "title": "SGCL: Unifying Self-Supervised and Supervised Learning for Graph Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Weizhi Zhang",
+    "orcid": "0000-0003-4067-7588"
+   },
+   {
+    "name": "Liangwei Yang",
+    "orcid": "0000-0001-5660-766X"
+   },
+   {
+    "name": "Zihe Song",
+    "orcid": "0009-0008-9717-3587"
+   },
+   {
+    "name": "Henry Peng Zou",
+    "orcid": "0009-0003-5259-4998"
+   },
+   {
+    "name": "Ke Xu",
+    "orcid": "0009-0001-2311-8090"
+   },
+   {
+    "name": "Yuanjie Zhu",
+    "orcid": "0009-0004-9852-3770"
+   },
+   {
+    "name": "Philip S. Yu",
+    "orcid": "0000-0002-3491-5968"
+   }
+  ],
+  "official_line": 497,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/RampiselaMRSL25",
+  "title": "Stairway to Fairness: Connecting Group and Individual Fairness.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Theresia Veronika Rampisela",
+    "orcid": "0000-0003-1233-7690"
+   },
+   {
+    "name": "Maria Maistro",
+    "orcid": "0000-0002-7001-4817"
+   },
+   {
+    "name": "Tuukka Ruotsalo",
+    "orcid": "0000-0002-2203-4928"
+   },
+   {
+    "name": "Falk Scholer",
+    "orcid": "0000-0001-9094-0810"
+   },
+   {
+    "name": "Christina Lioma",
+    "orcid": "0000-0003-2600-2701"
+   }
+  ],
+  "official_line": 502,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/AlvesJSM25",
+  "title": "Towards Personality-Aware Explanations for Music Recommendations Using Generative AI.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Gabrielle Alves",
+    "orcid": "0000-0002-9080-0030"
+   },
+   {
+    "name": "Dietmar Jannach",
+    "orcid": "0000-0002-4698-8507"
+   },
+   {
+    "name": "Luan Soares de Souza",
+    "orcid": "0000-0002-1976-1526"
+   },
+   {
+    "name": "Marcelo Garcia Manzato",
+    "orcid": "0000-0003-3215-6918"
+   }
+  ],
+  "official_line": 506,
+  "track": "short"
+ },
+ {
+  "year": 2025,
+  "key": "conf/recsys/LiuYCF25",
+  "title": "TreatRAG: A Framework for Personalized Treatment Recommendation.",
+  "section": "Short Papers",
+  "authors": [
+   {
+    "name": "Chao-Chin Liu",
+    "orcid": "0009-0002-0960-2211"
+   },
+   {
+    "name": "Hao-Ren Yao",
+    "orcid": "0000-0002-7043-685X"
+   },
+   {
+    "name": "Der-Chen Chang",
+    "orcid": "0000-0003-1581-1589"
+   },
+   {
+    "name": "Ophir Frieder",
+    "orcid": "0000-0001-5076-8171"
+   }
+  ],
+  "official_line": 511,
+  "track": "short"
+ }
+]

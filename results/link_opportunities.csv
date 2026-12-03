@@ -1,0 +1,7 @@
+year,all_new_edges,old_old_targets,involves_new_author,candidates,has_shared_neighbor,cross_component,nonedges_with_shared_neighbor
+2020,485,7,478,336674,0,7,1204
+2021,401,18,383,498436,0,18,1886
+2022,307,6,301,646765,0,6,2652
+2023,972,29,943,787881,7,22,3285
+2024,1281,51,1230,1249992,15,33,4962
+2025,1153,40,1113,1844901,12,26,8809

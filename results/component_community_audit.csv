@@ -1,0 +1,191 @@
+﻿year,uid,n_communities,n_components,returned,reach
+2020,name:hanze li,1,1,0,one_community
+2020,orcid:0000-0002-3990-4774,1,1,0,one_community
+2020,name:yun he,1,1,0,one_community
+2020,name:jing lin,1,1,0,one_community
+2020,name:xiquan cui,1,1,0,one_community
+2020,name:edo liberty,1,1,0,one_community
+2020,name:shayan jawed,1,1,0,one_community
+2020,name:andre hintsches,1,1,0,one_community
+2020,name:maofei que,1,1,0,one_community
+2020,name:zhichao jiang,1,1,0,one_community
+2020,orcid:0009-0006-1274-7111,1,1,0,one_community
+2020,name:andrea janes,2,2,0,different_components
+2020,orcid:0000-0002-1053-1783,2,2,0,different_components
+2020,name:philip giuliani,2,2,0,different_components
+2020,name:daniel morandini,2,2,0,different_components
+2020,name:andreas unterhuber,2,2,0,different_components
+2020,orcid:0000-0003-1905-7472,2,2,0,different_components
+2020,orcid:0000-0002-6617-4842,1,1,0,one_community
+2020,name:diarmuid o'reilly-morgan,1,1,0,one_community
+2020,name:madeleine traverse,2,2,0,different_components
+2020,name:trevor potter,2,2,0,different_components
+2020,name:emma marriott,2,2,0,different_components
+2020,name:daniel li,2,2,0,different_components
+2020,name:chris haulk,2,2,0,different_components
+2020,name:dalin guo,1,1,0,one_community
+2020,name:ferenc huszar,1,1,0,one_community
+2020,name:michael kneier,1,1,0,one_community
+2020,name:sourav das,1,1,0,one_community
+2020,name:yonatan fuchs,1,1,0,one_community
+2020,name:avi caciularu,1,1,0,one_community
+2020,name:andrés villa,1,1,0,one_community
+2020,name:francisca cattan,1,1,0,one_community
+2020,name:caojin zhang,1,1,0,one_community
+2020,name:yicun liu,1,1,0,one_community
+2020,name:yuanpu xie,1,1,0,one_community
+2020,name:akshay gupta,1,1,0,one_community
+2020,name:suvadip paul,1,1,0,one_community
+2020,name:ikuhiro ihara,1,1,0,one_community
+2020,name:prasang upadhyaya,1,1,0,one_community
+2020,orcid:0009-0000-5798-8492,2,2,0,different_components
+2020,name:valentin khrulkov,2,2,0,different_components
+2020,orcid:0009-0001-6645-8802,1,1,0,one_community
+2020,orcid:0000-0003-0290-9587,1,1,0,one_community
+2021,name:yves raimond,3,3,0,different_components
+2021,name:matús tomlein,1,1,0,one_community
+2021,orcid:0000-0003-0344-8620,1,1,0,one_community
+2021,orcid:0000-0003-0239-4237,1,1,0,one_community
+2021,orcid:0000-0002-3052-8290,1,1,0,one_community
+2021,orcid:0000-0001-8683-939X,1,1,0,one_community
+2021,name:michal kompan,1,1,0,one_community
+2021,name:andrea hrckova,1,1,0,one_community
+2021,orcid:0000-0002-9691-0310,1,1,0,one_community
+2021,name:benjamin chapus,2,2,0,different_components
+2021,orcid:0009-0002-9023-6772,2,2,1,different_components
+2021,orcid:0000-0001-5923-4440,2,2,1,different_components
+2021,name:khalil damak,1,1,0,one_community
+2021,name:yikun xian,2,2,0,different_components
+2021,name:tong zhao,2,2,0,different_components
+2021,name:jin li,2,2,0,different_components
+2021,name:jim chan,2,2,0,different_components
+2021,name:andrey kan,2,2,0,different_components
+2021,orcid:0000-0003-4679-9500,2,2,0,different_components
+2021,name:xin luna dong,2,2,0,different_components
+2021,name:christos faloutsos,2,2,0,different_components
+2021,name:s. muthukrishnan,2,2,0,different_components
+2021,orcid:0000-0003-0886-5423,2,2,0,different_components
+2021,name:susan t. dumais,2,2,0,different_components
+2021,orcid:0000-0003-3612-709X,3,3,1,different_components
+2021,name:pengxiang cheng,3,3,0,different_components
+2021,orcid:0000-0003-2943-7997,3,3,0,different_components
+2021,name:edis asotic,2,2,0,different_components
+2021,orcid:0000-0002-1921-8304,1,1,1,one_community
+2021,orcid:0000-0001-8027-9475,1,1,1,one_community
+2021,name:marco polignano,1,1,0,one_community
+2021,name:yusan lin,2,2,1,different_components
+2021,orcid:0000-0001-8265-0602,2,2,1,different_components
+2021,name:yuyan wang,1,1,0,one_community
+2021,name:can xu,1,1,1,one_community
+2021,name:ya le,1,1,0,one_community
+2021,name:mohit sharma,1,1,0,one_community
+2021,name:lee richardson,1,1,0,one_community
+2021,name:su-lin wu,1,1,0,one_community
+2022,name:tzoof avny brosh,2,2,0,different_components
+2022,name:amit livne,2,2,0,different_components
+2022,name:mark last,2,2,0,different_components
+2022,name:handong zhao,1,1,0,one_community
+2022,name:tong yu,1,1,0,one_community
+2022,name:sungchul kim,1,1,0,one_community
+2022,name:fan du,1,1,0,one_community
+2022,orcid:0009-0006-9030-5597,1,1,1,one_community
+2022,orcid:0000-0002-6404-1392,2,2,0,different_components
+2022,name:ziyi kou,2,2,0,different_components
+2022,orcid:0000-0002-7480-6889,2,2,0,different_components
+2022,name:menghai pan,1,1,0,one_community
+2022,name:lan wang,1,1,0,one_community
+2022,orcid:0000-0002-9807-2963,1,1,1,one_community
+2022,orcid:0000-0002-1538-3644,1,1,1,one_community
+2022,orcid:0000-0003-4422-9889,1,1,1,one_community
+2022,name:david zhao,1,1,0,one_community
+2022,orcid:0000-0002-4435-4017,2,2,0,different_components
+2022,name:mingkai he,2,2,0,different_components
+2022,name:yongxin ni,2,2,0,different_components
+2022,name:nir zabari,1,1,0,one_community
+2022,name:vince gatto,1,1,0,one_community
+2022,name:devanshu jain,1,1,0,one_community
+2022,name:aviral kumar,1,1,0,one_community
+2022,name:navid rekabsaz,1,1,0,one_community
+2022,orcid:0000-0003-1850-2626,1,1,1,one_community
+2022,name:kohei hirata,1,1,0,one_community
+2022,name:sumio fujita,1,1,0,one_community
+2022,orcid:0000-0001-5226-8736,1,1,1,one_community
+2022,orcid:0000-0003-2234-3226,1,1,1,one_community
+2023,orcid:0009-0009-4922-2011,1,1,0,one_community
+2023,orcid:0000-0003-3165-6136,1,1,0,one_community
+2023,orcid:0000-0002-2635-9420,1,1,0,one_community
+2023,orcid:0000-0003-1714-1996,1,1,0,one_community
+2023,orcid:0000-0002-1701-0286,1,1,0,one_community
+2023,orcid:0000-0003-0650-9521,1,1,0,one_community
+2023,orcid:0000-0003-3685-3606,1,1,0,one_community
+2023,orcid:0009-0005-6194-3939,1,1,0,one_community
+2023,orcid:0000-0002-4214-7858,1,1,0,one_community
+2023,orcid:0000-0002-8492-3069,1,1,0,one_community
+2023,orcid:0009-0009-3560-6444,1,1,0,one_community
+2023,orcid:0009-0004-9328-7019,1,1,0,one_community
+2023,orcid:0000-0001-6164-5361,1,1,0,one_community
+2023,orcid:0000-0002-1104-395X,1,1,0,one_community
+2023,orcid:0000-0002-4480-169X,1,1,1,one_community
+2023,orcid:0000-0001-8673-1477,2,2,0,different_components
+2023,orcid:0000-0003-4200-0423,2,2,0,different_components
+2023,orcid:0000-0003-3170-5647,2,2,1,different_components
+2023,orcid:0000-0003-4570-643X,1,1,0,one_community
+2023,orcid:0000-0001-6371-4906,1,1,0,one_community
+2023,orcid:0009-0006-2440-0596,1,1,0,one_community
+2023,orcid:0000-0003-4356-4183,1,1,0,one_community
+2023,orcid:0009-0001-6979-1715,1,1,0,one_community
+2023,orcid:0000-0003-2228-0333,1,1,0,one_community
+2023,orcid:0009-0000-7959-9914,2,2,0,different_components
+2023,orcid:0009-0001-8076-2958,2,2,0,different_components
+2023,orcid:0009-0008-4663-8866,2,2,0,different_components
+2023,orcid:0000-0003-2165-7303,1,1,0,one_community
+2023,orcid:0009-0006-9449-2596,1,1,1,one_community
+2023,orcid:0000-0002-9641-2848,1,1,0,one_community
+2023,orcid:0009-0005-3370-9424,1,1,0,one_community
+2023,orcid:0000-0002-3621-5965,1,1,0,one_community
+2023,orcid:0009-0002-3010-7899,1,1,1,one_community
+2023,name:chengxi li,1,1,0,one_community
+2023,orcid:0000-0003-2852-9910,1,1,0,one_community
+2023,orcid:0000-0002-0751-2602,1,1,0,one_community
+2023,orcid:0000-0001-5976-0707,1,1,0,one_community
+2023,name:yiqi wang,1,1,0,one_community
+2023,orcid:0000-0001-6755-871X,1,1,0,one_community
+2023,orcid:0000-0001-9932-2971,2,2,0,different_components
+2023,orcid:0009-0005-7643-458X,2,2,0,different_components
+2023,orcid:0000-0002-0970-9214,2,2,0,different_components
+2023,orcid:0009-0002-9397-4180,2,2,0,different_components
+2023,orcid:0009-0004-3922-0948,2,2,0,different_components
+2023,orcid:0009-0000-3140-0021,2,2,0,different_components
+2023,orcid:0009-0007-4566-8767,2,2,0,different_components
+2023,orcid:0000-0002-7308-938X,2,2,0,different_components
+2023,orcid:0000-0001-7159-4975,2,2,0,different_components
+2023,orcid:0000-0002-2942-1576,2,2,0,different_components
+2023,orcid:0000-0001-5604-7527,2,2,1,different_components
+2023,orcid:0000-0003-2728-9724,2,2,0,different_components
+2023,orcid:0000-0001-5292-2945,2,2,0,different_components
+2023,orcid:0000-0003-4449-5247,2,2,0,different_components
+2023,orcid:0000-0003-1134-2877,2,2,0,different_components
+2023,orcid:0000-0003-1603-4996,2,2,0,different_components
+2023,orcid:0000-0001-7170-111X,2,2,1,different_components
+2023,orcid:0000-0002-9000-857X,2,2,0,different_components
+2023,orcid:0000-0003-2230-4219,2,2,0,different_components
+2023,orcid:0009-0008-8864-915X,2,2,0,different_components
+2023,orcid:0000-0001-8933-7117,1,1,0,one_community
+2023,orcid:0000-0001-6453-3242,2,2,0,different_components
+2023,orcid:0009-0003-0752-1132,2,2,0,different_components
+2023,orcid:0009-0002-7746-2468,1,1,0,one_community
+2023,orcid:0009-0002-3532-4323,1,1,0,one_community
+2023,orcid:0009-0008-7088-0337,2,2,0,different_components
+2023,orcid:0009-0001-0627-9722,1,1,0,one_community
+2023,orcid:0000-0003-4669-9374,1,1,0,one_community
+2023,orcid:0000-0002-5541-4919,2,2,1,different_components
+2023,orcid:0009-0006-0612-5877,2,2,0,different_components
+2023,orcid:0000-0001-8345-4232,1,1,1,one_community
+2023,orcid:0000-0002-1954-7271,1,1,1,one_community
+2023,orcid:0000-0001-7379-1411,1,1,1,one_community
+2023,orcid:0009-0000-7085-3306,1,1,0,one_community
+2023,orcid:0000-0002-8262-7207,1,1,0,one_community
+2023,orcid:0000-0003-2762-721X,2,2,0,different_components
+2023,orcid:0009-0003-5389-1230,2,2,0,different_components
+2023,orcid:0000-0003-1094-1675,2,2,0,different_components
+2023,orcid:0000-0003-1158-9095,1,1,1,one_community

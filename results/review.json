@@ -1,0 +1,40 @@
+{
+  "verified_rows": 761,
+  "A_returners": 55,
+  "A_returner_types": {
+    "previous_authors_only": 21,
+    "both_types": 18,
+    "other_newcomers_only": 12,
+    "no_entry_peer": 4
+  },
+  "A_returners_with_both_types_available": {
+    "both_types": 18,
+    "previous_authors_only": 17,
+    "other_newcomers_only": 12,
+    "no_entry_peer": 4
+  },
+  "five_year_reclassified": 22,
+  "five_year_rates": {
+    "A": {
+      "sum": 52,
+      "size": 356,
+      "mean": 0.14606741573033707
+    },
+    "B": {
+      "sum": 39,
+      "size": 405,
+      "mean": 0.0962962962962963
+    }
+  },
+  "five_year_gap_pp": 4.977111943404077,
+  "community_component_counts": {
+    "different_components": {
+      "sum": 9,
+      "size": 77
+    },
+    "one_community": {
+      "sum": 17,
+      "size": 113
+    }
+  }
+}

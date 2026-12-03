@@ -1,0 +1,152 @@
+year,author1,author2,uid1,uid2,same_component,shared_neighbors,paper_keys
+2020,Derek G. Bridge,Nava Tintarev,name:derek g. bridge,orcid:0000-0003-1663-1627,0,0,conf/recsys/KayaBT20
+2020,Konstantina Christakopoulou,Minmin Chen,name:konstantina christakopoulou,orcid:0000-0002-7342-9022,0,0,conf/recsys/Christakopoulou20
+2020,Konstantina Christakopoulou,Ed H. Chi,name:konstantina christakopoulou,orcid:0000-0003-3230-5338,0,0,conf/recsys/Christakopoulou20
+2020,Markus Zanker,Panagiotis Symeonidis,name:markus zanker,name:panagiotis symeonidis,0,0,conf/recsys/SymeonidisJCGMU20
+2020,Nava Tintarev,Mesut Kaya,orcid:0000-0003-1663-1627,orcid:0000-0003-2305-6683,0,0,conf/recsys/KayaBT20
+2020,Ivan V. Oseledets,Alexander Tuzhilin,orcid:0000-0003-2071-2163,orcid:0000-0003-3354-8462,0,0,conf/recsys/MirvakhabovaFKO20
+2020,Alexander Tuzhilin,Evgeny Frolov,orcid:0000-0003-3354-8462,orcid:0000-0003-3679-5311,0,0,conf/recsys/MirvakhabovaFKO20
+2021,Xiuqiang He,Zhong Ming,dblp:11/5357-1,dblp:84/2082,0,0,conf/recsys/LiuCZDHP021
+2021,Xiuqiang He,Weike Pan,dblp:11/5357-1,orcid:0000-0001-6326-9531,0,0,conf/recsys/LiuCZDHP021
+2021,Xiuqiang He,Zhenhua Dong,dblp:11/5357-1,orcid:0000-0002-2231-4663,0,0,conf/recsys/LiuCZDHP021
+2021,Hao Yang,Huiyuan Chen,dblp:54/4089-7,orcid:0000-0002-6360-558X,0,0,conf/recsys/ChenLWY21
+2021,Zhong Ming,Zhenhua Dong,dblp:84/2082,orcid:0000-0002-2231-4663,0,0,conf/recsys/LiuCZDHP021
+2021,Ehtsham Elahi,James McInerney,name:ehtsham elahi,name:james mcinerney,0,0,conf/recsys/McInerneyEBRJ21
+2021,Ehtsham Elahi,Justin Basilico,name:ehtsham elahi,name:justin basilico,0,0,conf/recsys/McInerneyEBRJ21
+2021,James McInerney,Justin Basilico,name:james mcinerney,name:justin basilico,0,0,conf/recsys/McInerneyEBRJ21
+2021,James McInerney,Tony Jebara,name:james mcinerney,name:tony jebara,0,0,conf/recsys/McInerneyEBRJ21
+2021,Justin Basilico,Tony Jebara,name:justin basilico,name:tony jebara,0,0,conf/recsys/McInerneyEBRJ21
+2021,Longqi Yang,Paul N. Bennett,name:longqi yang,name:paul n. bennett,0,0,conf/recsys/YangSBD21
+2021,Longqi Yang,Tobias Schnabel,name:longqi yang,name:tobias schnabel,0,0,conf/recsys/YangSBD21
+2021,Yongfeng Zhang,George Karypis,name:yongfeng zhang,orcid:0000-0003-2753-1437,0,0,conf/recsys/XianZ0CKMDFK0Z21
+2021,Weike Pan,Zhenhua Dong,orcid:0000-0001-6326-9531,orcid:0000-0002-2231-4663,0,0,conf/recsys/LiuCZDHP021
+2021,Romain Hennequin,Guillaume Salha-Galvan,orcid:0000-0001-8158-5562,orcid:0000-0002-2452-1041,0,0,conf/recsys/Salha-GalvanHCT21|conf/recsys/TranSHM21
+2021,Christoph Trattner,Alain Starke,orcid:0000-0002-1193-0508,orcid:0000-0002-9873-8016,0,0,conf/recsys/StarkeAT21
+2021,Filip Radlinski,Javier Parapar,orcid:0000-0002-1386-9288,orcid:0000-0002-5997-8252,0,0,conf/recsys/ParaparR21
+2021,Dawen Liang,Harald Steck,orcid:0009-0002-9701-6473,orcid:0009-0007-7448-8335,0,0,conf/recsys/SteckL21
+2022,Zhong Ming,Li Chen,dblp:84/2082,orcid:0000-0002-5842-838X,0,0,conf/recsys/ChenHNPC022
+2022,Bongwon Suh,Sung Min Cho,name:bongwon suh,name:sung min cho,0,0,conf/recsys/RheeCS22
+2022,Huimin Zeng,Dong Wang,name:huimin zeng,orcid:0000-0002-1964-3984,0,0,conf/recsys/YueZKSW22
+2022,Oren Sar Shalom,Bracha Shapira,name:oren sar shalom,orcid:0000-0003-4943-9324,0,0,conf/recsys/BroshLSSL22
+2022,Zhenrui Yue,Dong Wang,name:zhenrui yue,orcid:0000-0002-1964-3984,0,0,conf/recsys/YueZKSW22
+2022,Weike Pan,Li Chen,orcid:0000-0001-6326-9531,orcid:0000-0002-5842-838X,0,0,conf/recsys/ChenHNPC022
+2023,Xinyang Yi,Minmin Chen,dblp:139/1029,orcid:0000-0002-7342-9022,1,2,conf/recsys/YiWHCWHHCC23
+2023,Xinyang Yi,Ruining He,dblp:139/1029,orcid:0009-0008-2346-6088,0,0,conf/recsys/YiWHCWHHCC23
+2023,Elisabeth Lex,Markus Schedl,orcid:0000-0001-5293-2967,orcid:0000-0003-1706-3406,0,0,conf/recsys/MoscatiWRKLS23
+2023,Leyu Lin,Wayne Xin Zhao,orcid:0000-0001-5471-500X,orcid:0000-0002-8333-6196,0,0,conf/recsys/SunXZZLW23
+2023,Leyu Lin,Ji-Rong Wen,orcid:0000-0001-5471-500X,orcid:0000-0002-9777-9676,0,0,conf/recsys/SunXZZLW23
+2023,Michalis Vazirgiannis,Baptiste Barreau,orcid:0000-0001-5923-4440,orcid:0000-0001-9045-0141,0,0,conf/recsys/GhiyeBCV23
+2023,Michalis Vazirgiannis,Laurent Carlier,orcid:0000-0001-5923-4440,orcid:0009-0000-0631-6100,0,0,conf/recsys/GhiyeBCV23
+2023,Scott Sanner,Filip Radlinski,orcid:0000-0001-7984-8394,orcid:0000-0002-1386-9288,0,0,conf/recsys/SannerBRWD23
+2023,Romain Hennequin,Vincent Guigue,orcid:0000-0001-8158-5562,orcid:0000-0002-1450-5566,0,0,conf/recsys/AfcharHG23
+2023,Romain Hennequin,Walid Bendada,orcid:0000-0001-8158-5562,orcid:0009-0001-7510-650X,1,1,conf/recsys/BendadaSHBC23
+2023,Fei Wang,James Caverlee,orcid:0000-0001-8265-0602,orcid:0000-0001-8350-8528,0,0,conf/recsys/RahmaniCW23
+2023,Fei Wang,Branislav Kveton,orcid:0000-0001-8265-0602,orcid:0000-0002-3965-1367,0,0,conf/recsys/DingKMPKGDWDW23
+2023,Markus Reiter-Haas,Markus Schedl,orcid:0000-0001-9852-8206,orcid:0000-0003-1706-3406,0,0,conf/recsys/MoscatiWRKLS23
+2023,Markus Reiter-Haas,Dominik Kowald,orcid:0000-0001-9852-8206,orcid:0000-0003-3230-6234,1,3,conf/recsys/MoscatiWRKLS23
+2023,Yiqun Liu,Chenyang Wang,orcid:0000-0002-0140-4512,orcid:0000-0002-8918-260X,0,0,conf/recsys/0003LYMZ0ZFD23
+2023,Hamed Zamani,Andrew McCallum,orcid:0000-0002-0800-3340,orcid:0000-0003-2843-6992,0,0,conf/recsys/MysoreMZ23
+2023,Vincent Guigue,Darius Afchar,orcid:0000-0002-1450-5566,orcid:0000-0002-4315-1461,0,0,conf/recsys/AfcharHG23
+2023,Zhenhua Dong,Ji-Rong Wen,orcid:0000-0002-2231-4663,orcid:0000-0002-9777-9676,0,0,conf/recsys/ZhaoZXCDW23
+2023,Zhu Sun,Yan Wang,orcid:0000-0002-3350-7022,orcid:0000-0002-5344-1884,0,0,conf/recsys/ZhuW0S23
+2023,Wenqi Fan,Xiangyu Zhao,orcid:0000-0002-4049-1233,orcid:0000-0003-2926-4416,1,2,conf/recsys/LiWLZWWZFL23
+2023,Minmin Chen,Lukasz Heldt,orcid:0000-0002-7342-9022,orcid:0009-0003-0593-7345,1,1,conf/recsys/YiWHCWHHCC23
+2023,Minmin Chen,Lichan Hong,orcid:0000-0002-7342-9022,orcid:0009-0004-9563-554X,1,2,conf/recsys/YiWHCWHHCC23
+2023,Minmin Chen,Ruining He,orcid:0000-0002-7342-9022,orcid:0009-0008-2346-6088,0,0,conf/recsys/YiWHCWHHCC23
+2023,Chenyang Wang,Min Zhang,orcid:0000-0002-8918-260X,orcid:0000-0003-3158-1920,0,0,conf/recsys/0003LYMZ0ZFD23
+2023,Markus Schedl,Dominik Kowald,orcid:0000-0003-1706-3406,orcid:0000-0003-3230-6234,0,0,conf/recsys/MoscatiWRKLS23
+2023,Xiangyu Zhao,Qing Li,orcid:0000-0003-2926-4416,orcid:0000-0003-3370-471X,1,2,conf/recsys/LiWLZWWZFL23
+2023,Ed H. Chi,Ruining He,orcid:0000-0003-3230-5338,orcid:0009-0008-2346-6088,0,0,conf/recsys/YiWHCWHHCC23
+2023,Lukasz Heldt,Ruining He,orcid:0009-0003-0593-7345,orcid:0009-0008-2346-6088,0,0,conf/recsys/YiWHCWHHCC23
+2023,Lichan Hong,Ruining He,orcid:0009-0004-9563-554X,orcid:0009-0008-2346-6088,0,0,conf/recsys/YiWHCWHHCC23
+2024,Xiuqiang He,Hao Yang,dblp:11/5357-1,dblp:54/4089-45,0,0,conf/recsys/SunYLW0024
+2024,Xiuqiang He,Xing Tang,dblp:11/5357-1,orcid:0000-0003-4360-0754,1,1,conf/recsys/0007QLL024|conf/recsys/SunYLW0024
+2024,Hao Yang,Dugang Liu,dblp:54/4089-45,orcid:0000-0003-3612-709X,0,0,conf/recsys/SunYLW0024
+2024,Hao Yang,Xing Tang,dblp:54/4089-45,orcid:0000-0003-4360-0754,0,0,conf/recsys/SunYLW0024
+2024,Olivier Jeunen,Harrie Oosterhuis,orcid:0000-0001-6256-5814,orcid:0000-0002-0458-9233,0,0,conf/recsys/0001JOR24
+2024,Olivier Jeunen,Maarten de Rijke,orcid:0000-0001-6256-5814,orcid:0000-0002-1086-0202,0,0,conf/recsys/0001JOR24
+2024,Olivier Jeunen,Wenzhe Shi,orcid:0000-0001-6256-5814,orcid:0000-0002-9750-6379,0,0,conf/recsys/JeunenMPAVSU24
+2024,Weike Pan,Weixin Li,orcid:0000-0001-6326-9531,orcid:0009-0006-9449-2596,1,2,conf/recsys/LiLP024
+2024,Weinan Zhang,Jieming Zhu,orcid:0000-0002-0127-2425,orcid:0000-0002-5666-8320,0,0,conf/recsys/XiLLCZZCT0024
+2024,Weinan Zhang,Weiwen Liu,orcid:0000-0002-0127-2425,orcid:0000-0002-9148-3997,0,0,conf/recsys/XiLLCZZCT0024
+2024,Weinan Zhang,Ruiming Tang,orcid:0000-0002-0127-2425,orcid:0000-0002-9224-2431,0,0,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024
+2024,Weinan Zhang,Yong Yu,orcid:0000-0002-0127-2425,orcid:0000-0003-0281-8271,0,0,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024
+2024,Weinan Zhang,Hong Zhu,orcid:0000-0002-0127-2425,orcid:0000-0003-2943-7997,0,0,conf/recsys/XiLLCZZCT0024
+2024,Weinan Zhang,Bo Chen,orcid:0000-0002-0127-2425,orcid:0000-0003-3750-2533,0,0,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024
+2024,Maarten de Rijke,Ruobing Xie,orcid:0000-0002-1086-0202,orcid:0000-0003-3170-5647,0,0,conf/recsys/ZhangXL0RL0KRR24
+2024,Zhenhua Dong,Huifeng Guo,orcid:0000-0002-2231-4663,orcid:0000-0002-7393-8994,1,1,conf/recsys/YangCZZDGZDT24
+2024,Zhenhua Dong,Ruiming Tang,orcid:0000-0002-2231-4663,orcid:0000-0002-9224-2431,1,2,conf/recsys/YangCZZDGZDT24
+2024,Zhenhua Dong,Bo Chen,orcid:0000-0002-2231-4663,orcid:0000-0003-3750-2533,1,1,conf/recsys/YangCZZDGZDT24
+2024,Guillaume Salha-Galvan,Bruno Massoni Sguerra,orcid:0000-0002-2452-1041,orcid:0000-0003-1158-9095,1,2,conf/recsys/TranSSH24
+2024,Daniel Kluver,Duarte Gonçalves,orcid:0000-0002-2810-7243,orcid:0000-0002-8586-6078,0,0,conf/recsys/AridorGKKK24
+2024,Daniel Kluver,Guy Aridor,orcid:0000-0002-2810-7243,orcid:0000-0003-3109-4241,0,0,conf/recsys/AridorGKKK24
+2024,Marta Moscati,Christian Ganhör,orcid:0000-0002-5541-4919,orcid:0000-0003-1850-2626,1,1,conf/recsys/GanhorMHNS24
+2024,Jieming Zhu,Weiwen Liu,orcid:0000-0002-5666-8320,orcid:0000-0002-9148-3997,1,0,conf/recsys/XiLLCZZCT0024
+2024,Jieming Zhu,Ruiming Tang,orcid:0000-0002-5666-8320,orcid:0000-0002-9224-2431,1,1,conf/recsys/XiLLCZZCT0024
+2024,Jieming Zhu,Yong Yu,orcid:0000-0002-5666-8320,orcid:0000-0003-0281-8271,0,0,conf/recsys/XiLLCZZCT0024
+2024,Jieming Zhu,Hong Zhu,orcid:0000-0002-5666-8320,orcid:0000-0003-2943-7997,1,1,conf/recsys/XiLLCZZCT0024
+2024,Jieming Zhu,Bo Chen,orcid:0000-0002-5666-8320,orcid:0000-0003-3750-2533,1,1,conf/recsys/XiLLCZZCT0024
+2024,Minmin Chen,Haokai Lu,orcid:0000-0002-7342-9022,orcid:0009-0008-7696-7732,0,0,conf/recsys/WangLLMWGZHBBCC24
+2024,Gustavo Penha,Hugues Bouchard,orcid:0000-0002-7373-0800,orcid:0000-0003-2315-8268,0,0,conf/recsys/PenhaVPNB24
+2024,Gustavo Penha,Enrico Palumbo,orcid:0000-0002-7373-0800,orcid:0000-0003-3898-7480,0,0,conf/recsys/PenhaVPNB24
+2024,Huifeng Guo,Bo Chen,orcid:0000-0002-7393-8994,orcid:0000-0003-3750-2533,1,1,conf/recsys/YangCZZDGZDT24
+2024,Joseph A. Konstan,Duarte Gonçalves,orcid:0000-0002-7788-2748,orcid:0000-0002-8586-6078,0,0,conf/recsys/AridorGKKK24
+2024,Joseph A. Konstan,Guy Aridor,orcid:0000-0002-7788-2748,orcid:0000-0003-3109-4241,0,0,conf/recsys/AridorGKKK24
+2024,Zhankui He,Dawen Liang,orcid:0000-0002-9139-8004,orcid:0009-0002-9701-6473,0,0,conf/recsys/XieWJHSJLKM24
+2024,Zhankui He,Harald Steck,orcid:0000-0002-9139-8004,orcid:0009-0007-7448-8335,0,0,conf/recsys/XieWJHSJLKM24
+2024,Weiwen Liu,Yong Yu,orcid:0000-0002-9148-3997,orcid:0000-0003-0281-8271,0,0,conf/recsys/XiLLCZZCT0024
+2024,Weiwen Liu,Hong Zhu,orcid:0000-0002-9148-3997,orcid:0000-0003-2943-7997,1,1,conf/recsys/XiLLCZZCT0024
+2024,Weiwen Liu,Bo Chen,orcid:0000-0002-9148-3997,orcid:0000-0003-3750-2533,1,1,conf/recsys/XiLLCZZCT0024
+2024,Ruiming Tang,Yong Yu,orcid:0000-0002-9224-2431,orcid:0000-0003-0281-8271,0,0,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024
+2024,Ruiming Tang,Hong Zhu,orcid:0000-0002-9224-2431,orcid:0000-0003-2943-7997,1,1,conf/recsys/XiLLCZZCT0024
+2024,Yong Yu,Hong Zhu,orcid:0000-0003-0281-8271,orcid:0000-0003-2943-7997,0,0,conf/recsys/XiLLCZZCT0024
+2024,Yong Yu,Bo Chen,orcid:0000-0003-0281-8271,orcid:0000-0003-3750-2533,0,0,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024
+2024,Julian J. McAuley,Dawen Liang,orcid:0000-0003-0955-7588,orcid:0009-0002-9701-6473,0,0,conf/recsys/XieWJHSJLKM24
+2024,Julian J. McAuley,Harald Steck,orcid:0000-0003-0955-7588,orcid:0009-0007-7448-8335,0,0,conf/recsys/XieWJHSJLKM24
+2024,Andres Ferraro,Michael D. Ekstrand,orcid:0000-0003-1236-2503,orcid:0000-0003-2467-0108,0,0,conf/recsys/FerraroE024
+2024,Chenyi Zhuang,Xiangyu Zhao,orcid:0000-0003-1891-5666,orcid:0000-0003-2926-4416,0,0,conf/recsys/Zhang00GZZG0Y24
+2024,Hugues Bouchard,Enrico Palumbo,orcid:0000-0003-2315-8268,orcid:0000-0003-3898-7480,0,0,conf/recsys/PenhaVPNB24
+2024,Hong Zhu,Bo Chen,orcid:0000-0003-2943-7997,orcid:0000-0003-3750-2533,1,0,conf/recsys/XiLLCZZCT0024
+2024,Ed H. Chi,Haokai Lu,orcid:0000-0003-3230-5338,orcid:0009-0008-7696-7732,0,0,conf/recsys/WangLLMWGZHBBCC24
+2024,Dugang Liu,Xing Tang,orcid:0000-0003-3612-709X,orcid:0000-0003-4360-0754,1,0,conf/recsys/0007QLL024|conf/recsys/SunYLW0024
+2024,Lukasz Heldt,Maheswaran Sathiamoorthy,orcid:0009-0003-0593-7345,orcid:0009-0005-2192-3423,1,6,conf/recsys/SinghV0KSZHHWTC24
+2025,Yang Song,Jun Xu,dblp:24/4470-8,orcid:0000-0001-7170-111X,0,0,conf/recsys/ShiX0Z00Y25
+2025,Yang Song,Xiao Zhang,dblp:24/4470-8,orcid:0000-0001-7397-5632,0,0,conf/recsys/ShiX0Z00Y25
+2025,Chen Yang,Zihan Lin,name:chen yang,orcid:0000-0002-6877-4470,1,2,conf/recsys/0005L0YBLLZW25
+2025,Chen Yang,Han Li,name:chen yang,orcid:0009-0000-9801-9292,0,0,conf/recsys/0005L0YBLLZW25
+2025,Chen Yang,Bowen Zheng,name:chen yang,orcid:0009-0002-3010-7899,1,3,conf/recsys/0005L0YBLLZW25
+2025,Claudio Pomo,Dietmar Jannach,orcid:0000-0001-5206-3909,orcid:0000-0002-4698-8507,0,0,conf/recsys/AttimonelliBPJS25
+2025,Robin Burke,Elena Stefancova,orcid:0000-0001-5766-6434,orcid:0000-0001-8683-939X,0,0,conf/recsys/AirdSBAHMB25
+2025,Tat-Seng Chua,Wenjie Wang,orcid:0000-0001-6097-7807,orcid:0000-0002-5199-1428,0,0,conf/recsys/Bao0LZSFC25
+2025,Tat-Seng Chua,Fuli Feng,orcid:0000-0001-6097-7807,orcid:0000-0002-5828-9842,0,0,conf/recsys/Bao0LZSFC25
+2025,Weike Pan,Yuhan Zhao,orcid:0000-0001-6326-9531,orcid:0000-0002-1427-4139,1,1,conf/recsys/Chen00P25
+2025,Xiao Zhang,Ji-Rong Wen,orcid:0000-0001-7397-5632,orcid:0000-0002-9777-9676,1,1,conf/recsys/ZhangZSXW25
+2025,Jin Huang,Shuchang Liu,orcid:0000-0001-9273-9037,orcid:0000-0002-1440-911X,0,0,conf/recsys/Zhao0LW0R25
+2025,Tommaso Di Noia,Dietmar Jannach,orcid:0000-0002-0939-5462,orcid:0000-0002-4698-8507,0,0,conf/recsys/AttimonelliBPJS25
+2025,Maarten de Rijke,Shuchang Liu,orcid:0000-0002-1086-0202,orcid:0000-0002-1440-911X,0,0,conf/recsys/Zhao0LW0R25
+2025,Yuhan Zhao,Weixin Chen,orcid:0000-0002-1427-4139,orcid:0000-0002-4435-4017,1,1,conf/recsys/Chen00P25
+2025,Shuchang Liu,Kun Gai,orcid:0000-0002-1440-911X,orcid:0000-0002-3636-3618,1,0,conf/recsys/MengZW0FH00G25
+2025,Shuchang Liu,Xiu Li,orcid:0000-0002-1440-911X,orcid:0000-0003-0403-1923,0,0,conf/recsys/MengZW0FH00G25
+2025,Shuchang Liu,Lantao Hu,orcid:0000-0002-1440-911X,orcid:0000-0003-0697-8985,0,0,conf/recsys/MengZW0FH00G25
+2025,Shuchang Liu,Han Li,orcid:0000-0002-1440-911X,orcid:0009-0000-9801-9292,1,0,conf/recsys/MengZW0FH00G25
+2025,Kun Gai,Peng Jiang,orcid:0000-0002-3636-3618,orcid:0000-0002-9266-0780,1,4,conf/recsys/GuZX0L0G25
+2025,Kun Gai,Xiu Li,orcid:0000-0002-3636-3618,orcid:0000-0003-0403-1923,0,0,conf/recsys/MengZW0FH00G25
+2025,Kun Gai,Lantao Hu,orcid:0000-0002-3636-3618,orcid:0000-0003-0697-8985,0,0,conf/recsys/MengZW0FH00G25
+2025,Dietmar Jannach,Eugenio Di Sciascio,orcid:0000-0002-4698-8507,orcid:0000-0002-5484-9945,0,0,conf/recsys/AttimonelliBPJS25
+2025,Zihan Lin,Han Li,orcid:0000-0002-6877-4470,orcid:0009-0000-9801-9292,0,0,conf/recsys/0005L0YBLLZW25
+2025,Zihan Lin,Bowen Zheng,orcid:0000-0002-6877-4470,orcid:0009-0002-3010-7899,1,1,conf/recsys/0005L0YBLLZW25
+2025,Wayne Xin Zhao,Han Li,orcid:0000-0002-8333-6196,orcid:0009-0000-9801-9292,0,0,conf/recsys/0005L0YBLLZW25
+2025,Ji-Rong Wen,Han Li,orcid:0000-0002-9777-9676,orcid:0009-0000-9801-9292,0,0,conf/recsys/0005L0YBLLZW25
+2025,Ji-Rong Wen,Changshuo Zhang,orcid:0000-0002-9777-9676,orcid:0009-0001-8481-9421,1,1,conf/recsys/ZhangZSXW25
+2025,Ji-Rong Wen,Bowen Zheng,orcid:0000-0002-9777-9676,orcid:0009-0002-3010-7899,1,3,conf/recsys/0005L0YBLLZW25
+2025,Lien Michiels,Hanne Vandenbroucke,orcid:0000-0003-0152-2460,orcid:0009-0004-0407-2025,1,1,conf/recsys/VandenbrouckeMM25
+2025,Xiu Li,Lantao Hu,orcid:0000-0003-0403-1923,orcid:0000-0003-0697-8985,0,0,conf/recsys/MengZW0FH00G25
+2025,Xiu Li,Han Li,orcid:0000-0003-0403-1923,orcid:0009-0000-9801-9292,0,0,conf/recsys/MengZW0FH00G25
+2025,Lantao Hu,Han Li,orcid:0000-0003-0697-8985,orcid:0009-0000-9801-9292,0,0,conf/recsys/MengZW0FH00G25
+2025,Toine Bogers,Mesut Kaya,orcid:0000-0003-0716-676X,orcid:0000-0003-2305-6683,0,0,conf/recsys/KayaB25
+2025,Manuel Moussallam,Bruno Massoni Sguerra,orcid:0000-0003-0886-5423,orcid:0000-0003-1158-9095,1,3,conf/recsys/SguerraELM25|conf/recsys/TranSMBM25
+2025,Manuel Moussallam,Alessandro B. Melchiorre,orcid:0000-0003-0886-5423,orcid:0000-0003-1643-1166,0,0,conf/recsys/MelchiorreEMEHM25
+2025,Manuel Moussallam,Markus Schedl,orcid:0000-0003-0886-5423,orcid:0000-0003-1706-3406,0,0,conf/recsys/MelchiorreEMEHM25
+2025,Manuel Moussallam,Anna Hausberger,orcid:0000-0003-0886-5423,orcid:0009-0003-5562-681X,0,0,conf/recsys/MelchiorreEMEHM25
+2025,Alessandro B. Melchiorre,Anna Hausberger,orcid:0000-0003-1643-1166,orcid:0009-0003-5562-681X,1,2,conf/recsys/MelchiorreEMEHM25
+2025,Han Li,Bowen Zheng,orcid:0009-0000-9801-9292,orcid:0009-0002-3010-7899,0,0,conf/recsys/0005L0YBLLZW25

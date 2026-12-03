@@ -1,0 +1,5 @@
+author,author_id,papers,degree,strength,component_size,surviving_sizes,disconnected_pairs,paper_keys
+Qian Zhao,name:qian zhao,7,22,29,94,51|33|6|3,2457,conf/recsys/KotkovZLN20|conf/recsys/WangZWCKW20|conf/recsys/ZhaoCCJBBC18|conf/recsys/ZhaoCHK16|conf/recsys/ZhaoWAHK18|conf/recsys/ZhaoWAHK19|conf/recsys/ZhongMKZH18
+Yongfeng Zhang,name:yongfeng zhang,6,32,41,43,21|15|6,531,conf/recsys/0001GXZM22|conf/recsys/Geng0FGZ22|conf/recsys/LinCPSXSZOJ19|conf/recsys/LinZZGLM17|conf/recsys/PeiZZSLSWJGOP19|conf/recsys/XianZ0CKMDFK0Z21
+Julian J. McAuley,orcid:0000-0003-0955-7588,12,23,27,32,11|7|4|2|2|2|2|1,379,conf/recsys/HeFWM16|conf/recsys/HeKM17|conf/recsys/HeZ0KDM22|conf/recsys/HuLHM18|conf/recsys/KangM18|conf/recsys/LiMM22|conf/recsys/LimML15|conf/recsys/MisraWM18|conf/recsys/PasrichaM18|conf/recsys/RappazMA21|conf/recsys/WanM18|conf/recsys/YueHZM21
+Ed H. Chi,orcid:0000-0003-3230-5338,6,32,42,94,93,0,conf/recsys/ChenWXLSRWC21|conf/recsys/ChenXGJKC22|conf/recsys/Christakopoulou20|conf/recsys/YiYHCHKZWC19|conf/recsys/ZhaoCCJBBC18|conf/recsys/ZhaoHWCNAKSYC19

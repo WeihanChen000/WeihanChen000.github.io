@@ -1,0 +1,5 @@
+population,tie_type,authors,edges,repeated
+all_year1_edges,entry_peer,43,107,13
+all_year1_edges,new_peer,42,203,5
+author_publishes_year2,entry_peer,11,25,13
+author_publishes_year2,new_peer,10,61,5

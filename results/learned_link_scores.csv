@@ -1,0 +1,13 @@
+year,scope,method,candidates,targets,average_precision,expected_hits50,expected_hits500
+2023,all,structural_logit,787881,29,8.758524338627821e-05,0.0,0.0
+2023,cross_component,structural_logit,778645,22,0.00010481756755010801,0.0,0.0
+2023,all,structural_title_logit,787881,29,6.937942147180879e-05,0.0,0.0
+2023,cross_component,structural_title_logit,778645,22,8.081955596423056e-05,0.0,0.0
+2024,all,structural_logit,1249992,51,0.002847483220670878,1.0,3.0
+2024,cross_component,structural_logit,1227701,33,0.0005286125727981456,0.0,1.0
+2024,all,structural_title_logit,1249992,51,0.002872336992331541,1.0,3.0
+2024,cross_component,structural_title_logit,1227701,33,0.0004871425921670044,0.0,1.0
+2025,all,structural_logit,1844901,40,0.0023700057237502946,1.0,3.0
+2025,cross_component,structural_logit,1663845,26,0.00012303524527351587,0.0,0.0
+2025,all,structural_title_logit,1844901,40,0.0022110463821569935,1.0,2.0
+2025,cross_component,structural_title_logit,1663845,26,0.0001146704858832295,0.0,0.0

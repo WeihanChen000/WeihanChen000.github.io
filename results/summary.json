@@ -1,0 +1,19 @@
+{
+  "papers": 720,
+  "newcomers": 761,
+  "returns": 91,
+  "raw_gap_pp": 5.150786743476038,
+  "cluster_bootstrap_95_pp": [
+    -1.8064524704189424,
+    11.710878772293077
+  ],
+  "team_clusters": 208,
+  "matched_strata_newcomers": 759,
+  "standardised_gap_pp": 8.226015103271294,
+  "name_only_gap_pp": 7.936486000939719,
+  "unresolved_occurrences": 0,
+  "loo_range_pp": [
+    4.077611141998549,
+    6.5073691079053
+  ]
+}

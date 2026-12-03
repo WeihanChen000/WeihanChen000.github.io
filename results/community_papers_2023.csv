@@ -1,0 +1,39 @@
+year,paper_key,title,team_size,composition,majority_community,community_size,dblp_url
+2015,conf/recsys/EkstrandKHK15,Letting Users Choose Recommender Algorithms: An Experimental Study.,4,5:4,5,36,https://dblp.org/rec/conf/recsys/EkstrandKHK15
+2015,conf/recsys/GrausW15,Improving the User Experience during Cold Start through Choice-Based Preference Elicitation.,2,5:2,5,36,https://dblp.org/rec/conf/recsys/GrausW15
+2015,conf/recsys/HarperXKCCT15,Putting Users in Control of their Recommendations.,6,5:6,5,36,https://dblp.org/rec/conf/recsys/HarperXKCCT15
+2015,conf/recsys/KapoorKTKS15,"""I like to explore sometimes"": Adapting to Dynamic User Novelty Preferences.",5,5:5,5,36,https://dblp.org/rec/conf/recsys/KapoorKTKS15
+2015,conf/recsys/LarrainTPGN15,Good Times Bad Times: A Study on Recency Effects in Collaborative Filtering for Social Tagging.,5,122:5,122,25,https://dblp.org/rec/conf/recsys/LarrainTPGN15
+2015,conf/recsys/MacedoMS15,Context-Aware Event Recommendation in Event-based Social Networks.,3,122:3,122,25,https://dblp.org/rec/conf/recsys/MacedoMS15
+2015,conf/recsys/MarinhoTP15,Are Real-World Place Recommender Algorithms Useful in Virtual World Environments?,3,122:3,122,25,https://dblp.org/rec/conf/recsys/MarinhoTP15
+2016,conf/recsys/ChangHT16,Crowd-Based Personalized Natural Language Explanations for Recommendations.,3,5:3,5,36,https://dblp.org/rec/conf/recsys/ChangHT16
+2016,conf/recsys/KarumurNK16,Exploring the Value of Personality in Predicting Rating Behaviors: A Study of Category Preferences on MovieLens.,3,5:3,5,36,https://dblp.org/rec/conf/recsys/KarumurNK16
+2016,conf/recsys/LopesAS16,Efficient Bayesian Methods for Graph-based Recommendation.,3,122:3,122,25,https://dblp.org/rec/conf/recsys/LopesAS16
+2016,conf/recsys/ZhaoCHK16,Gaze Prediction for Recommender Systems.,4,5:4,5,36,https://dblp.org/rec/conf/recsys/ZhaoCHK16
+2017,conf/recsys/KangCCKTH17,Understanding How People Use Natural Language to Ask for Recommendations.,6,5:6,5,36,https://dblp.org/rec/conf/recsys/KangCCKTH17
+2017,conf/recsys/Sanchez-Vazquez17,Exploiting Socio-Economic Models for Lodging Recommendation in the Sharing Economy.,3,122:3,122,25,https://dblp.org/rec/conf/recsys/Sanchez-Vazquez17
+2017,conf/recsys/StarkeWS17,Effective User Interface Designs to Increase Energy-efficient Behavior in a Rasch-based Energy Recommender System.,3,5:1|122:2,122,25,https://dblp.org/rec/conf/recsys/StarkeWS17
+2018,conf/recsys/EkstrandTKMK18,Exploring author gender in book rating and recommendation.,5,5:5,5,36,https://dblp.org/rec/conf/recsys/EkstrandTKMK18
+2018,conf/recsys/YaoH18,Judging similarity: a user-centric study of related item recommendations.,2,5:2,5,36,https://dblp.org/rec/conf/recsys/YaoH18
+2018,conf/recsys/ZhaoCCJBBC18,Categorical-attributes-based item classification for recommender systems.,7,5:1|125:6,125,33,https://dblp.org/rec/conf/recsys/ZhaoCCJBBC18
+2018,conf/recsys/ZhaoWAHK18,Interpreting user inaction in recommender systems.,5,5:5,5,36,https://dblp.org/rec/conf/recsys/ZhaoWAHK18
+2018,conf/recsys/ZhongMKZH18,"A field study of related video recommendations: newest, most similar, or most relevant?",5,5:5,5,36,https://dblp.org/rec/conf/recsys/ZhongMKZH18
+2019,conf/recsys/AraujoRP19,Data mining for item recommendation in MOBA games.,3,122:3,122,25,https://dblp.org/rec/conf/recsys/AraujoRP19
+2019,conf/recsys/CamaraS19,Traversing semantically annotated queries for task-oriented query recommendation.,2,122:2,122,25,https://dblp.org/rec/conf/recsys/CamaraS19
+2019,conf/recsys/Christakopoulou19,Adversarial attacks on an oblivious recommender.,2,125:2,125,33,https://dblp.org/rec/conf/recsys/Christakopoulou19
+2019,conf/recsys/PereiraUPSZ19,Online learning to rank for sequential music recommendation.,5,122:5,122,25,https://dblp.org/rec/conf/recsys/PereiraUPSZ19
+2019,conf/recsys/YiYHCHKZWC19,Sampling-bias-corrected neural modeling for large corpus item recommendations.,9,125:9,125,33,https://dblp.org/rec/conf/recsys/YiYHCHKZWC19
+2019,conf/recsys/ZhaoHWCNAKSYC19,Recommending what video to watch next: a multitask ranking system.,10,125:10,125,33,https://dblp.org/rec/conf/recsys/ZhaoHWCNAKSYC19
+2019,conf/recsys/ZhaoWAHK19,From preference into decision making: modeling user interactions in recommender systems.,5,5:5,5,36,https://dblp.org/rec/conf/recsys/ZhaoWAHK19
+2020,conf/recsys/Christakopoulou20,Deconfounding User Satisfaction Estimation from Response Rate Bias.,8,125:8,125,33,https://dblp.org/rec/conf/recsys/Christakopoulou20
+2020,conf/recsys/KotkovZLN20,ClusterExplorer: Enable User Control over Related Recommendations via Collaborative Filtering and Clustering.,4,5:4,5,36,https://dblp.org/rec/conf/recsys/KotkovZLN20
+2020,conf/recsys/PenhaH20,"What does BERT know about books, movies and music? Probing BERT for Conversational Recommendation.",2,122:2,122,25,https://dblp.org/rec/conf/recsys/PenhaH20
+2020,conf/recsys/PenhaS20,Exploiting Performance Estimates for Augmenting Recommendation Ensembles.,2,122:2,122,25,https://dblp.org/rec/conf/recsys/PenhaS20
+2020,conf/recsys/VillaACP20,Interpretable Contextual Team-aware Item Recommendation: Application in Multiplayer Online Battle Arena Games.,4,122:4,122,25,https://dblp.org/rec/conf/recsys/VillaACP20
+2020,conf/recsys/WangZWCKW20,Global and Local Differential Privacy for Collaborative Bandits.,6,5:6,5,36,https://dblp.org/rec/conf/recsys/WangZWCKW20
+2021,conf/recsys/ChenWXLSRWC21,Values of User Exploration in Recommender Systems.,8,125:8,125,33,https://dblp.org/rec/conf/recsys/ChenWXLSRWC21
+2021,conf/recsys/LiangW21,"The role of preference consistency, defaults and musical expertise in users' exploration behavior in a genre exploration recommender.",2,5:2,5,36,https://dblp.org/rec/conf/recsys/LiangW21
+2021,conf/recsys/StarkeAT21,"""Serving Each User"": Supporting Different Eating Goals Through a Multi-List Recommender Interface.",3,122:3,122,25,https://dblp.org/rec/conf/recsys/StarkeAT21
+2022,conf/recsys/ChenXGJKC22,Off-Policy Actor-critic for Recommender Systems.,6,125:6,125,33,https://dblp.org/rec/conf/recsys/ChenXGJKC22
+2022,conf/recsys/LiangW22,Exploring the longitudinal effects of nudging on users' music genre exploration behavior and listening preferences.,2,5:2,5,36,https://dblp.org/rec/conf/recsys/LiangW22
+2022,conf/recsys/WangZW22,Dynamic Global Sensitivity for Differentially Private Contextual Bandits.,3,5:3,5,36,https://dblp.org/rec/conf/recsys/WangZW22

@@ -1,0 +1,7 @@
+year,previous_largest,largest,old_components,prior_authors,new_authors,includes_previous_largest
+2020,45,60,2,47,13,True
+2021,60,90,2,82,8,True
+2022,90,94,1,90,4,True
+2023,94,140,2,126,14,True
+2024,140,591,14,472,119,True
+2025,591,856,6,760,96,True

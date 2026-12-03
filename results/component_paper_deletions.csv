@@ -1,0 +1,428 @@
+year,key,title,team_size,sole_edges,largest_after,loss
+2020,conf/recsys/SekiM20,A Method to Anonymize Business Metrics to Publishing Implicit Feedback Datasets.,2,1,60,0
+2020,conf/recsys/LiSLW20,A Ranking Optimization Approach to Latent Linear Critiquing for Conversational Recommender Systems.,4,3,60,0
+2020,conf/recsys/0003FR20,Cascading Hybrid Bandits: Online Learning to Rank for Relevance and Diversity.,3,3,60,0
+2020,conf/recsys/ZhangZHC20,Content-Collaborative Disentanglement Representation Learning for Enhanced Recommendation.,4,0,60,0
+2020,conf/recsys/Hansen0MMBTL20,Contextual and Sequential User Embeddings for Large-Scale Music Recommendation.,7,21,60,0
+2020,conf/recsys/He0LCGLW20,Contextual User Browsing Bandits for Large-Scale Online Mobile Recommendation.,7,6,60,0
+2020,conf/recsys/SchnabelB20,Debiasing Item-to-Item Recommendations With Small Annotated Datasets.,2,1,60,0
+2020,conf/recsys/AridorGS20,Deconstructing the Filter Bubble: User Decision-Making and Recommender Systems.,3,3,60,0
+2020,conf/recsys/Saito20,Doubly Robust Estimator for Ranking Metrics with Post-Click Conversions.,1,0,60,0
+2020,conf/recsys/KayaBT20,Ensuring Fairness in Group Recommendations by Rank-Sensitive Balancing of Relevance.,3,2,60,0
+2020,conf/recsys/PenhaS20,Exploiting Performance Estimates for Augmenting Recommendation Ensembles.,2,0,60,0
+2020,conf/recsys/YangLL00Y20,Exploring Clustering of Bandits for Online Recommendation System.,6,15,60,0
+2020,conf/recsys/0008P020,FISSA: Fusing Item Similarity Models with Self-Attention Networks for Sequential Recommendation.,3,2,60,0
+2020,conf/recsys/KoukiFVCLJ20,From the lab to production: A case study of session-based recommendations in the home-improvement domain.,6,9,60,0
+2020,conf/recsys/WangZWCKW20,Global and Local Differential Privacy for Collaborative Bandits.,6,15,55,5
+2020,conf/recsys/AggarwalGSGB20,Goal-driven Command Recommendations for Analysts.,5,10,60,0
+2020,conf/recsys/NeveM20,ImRec: Learning Reciprocal Preferences Using Images.,2,1,60,0
+2020,conf/recsys/Marquez020,In-Store Augmented Reality-Enabled Product Comparison and Recommendation.,2,1,60,0
+2020,conf/recsys/HuangORH20,Keeping Dataset Biases out of the Simulation: A Debiased Simulator for Reinforcement Learning based Recommender Systems.,4,6,60,0
+2020,conf/recsys/LiuLWQCS020,KRED: Knowledge-Aware Document Representation for News Recommendations.,7,21,60,0
+2020,conf/recsys/He0LCWWYLW20,Learning to Collaborate in Multi-Module Recommendation via Multi-Agent Reinforcement Learning without Communication.,9,21,60,0
+2020,conf/recsys/AfcharH20,Making Neural Networks Interpretable with Attribution: Application to Implicit Signals Prediction.,2,1,60,0
+2020,conf/recsys/RashedJSH20,MultiRec: A Multi-Relational Approach for Unique Item Recommendation in Auction Systems.,4,5,60,0
+2020,conf/recsys/AmekoBCBTB20,Offline Contextual Multi-armed Bandits for Mobile Health Interventions: A Case Study on Emotion Regulation.,6,15,60,0
+2020,conf/recsys/CanamaresC20,On Target Item Sampling in Offline Recommender System Evaluation.,2,0,60,0
+2020,conf/recsys/TangLZG20,Progressive Layered Extraction (PLE): A Novel Multi-Task Learning (MTL) Model for Personalized Recommendations.,4,6,60,0
+2020,conf/recsys/LiQJHT20,PURS: Personalized Unexpected Recommender System for Improving User Satisfaction.,5,9,60,0
+2020,conf/recsys/KyriakidiKI20,Recommendations as Graph Explorations.,3,3,60,0
+2020,conf/recsys/SymeonidisJCGMU20,Recommending the Video to Watch Next: An Offline and Online Evaluation at YOUTV.de.,8,28,60,0
+2020,conf/recsys/MoinsAB20,RecSeats: A Hybrid Convolutional Neural Network Choice Model for Seat Recommendations at Reserved Seating Venues.,3,3,60,0
+2020,conf/recsys/TangWW20,Revisiting Adversarially Learned Injection Attacks Against Recommender Systems.,3,3,60,0
+2020,conf/recsys/WuLHS20,SSE-PT: Sequential Recommendation Via Personalized Transformer.,4,6,60,0
+2020,conf/recsys/ZhouCPV20,TAFA: Two-headed Attention Fused Autoencoder for Context-Aware Recommendations.,4,6,60,0
+2020,conf/recsys/KhenissiBN20,Theoretical Modeling of the Iterative Properties of User Discovery in a Collaborative Filtering Recommender System.,3,3,60,0
+2020,conf/recsys/PatroCBG20,Towards Safety and Sustainability: Designing Local Recommendations for Post-pandemic World.,4,6,60,0
+2020,conf/recsys/YuanLHDL20,Unbiased Ad Click Prediction for Position-aware Advertising Systems.,5,10,60,0
+2020,conf/recsys/SatoTSO20,Unbiased Learning for the Causal Effect of Recommendation.,4,0,60,0
+2020,conf/recsys/PenhaH20,"What does BERT know about books, movies and music? Probing BERT for Conversational Recommendation.",2,1,60,0
+2020,conf/recsys/SchnabelRA20,"""Who doesn't like dinosaurs?"" Finding and Eliciting Richer Preferences for Recommendation.",3,3,60,0
+2020,conf/recsys/CinarR20,Adaptive Pointwise-Pairwise Learning-to-Rank for Content-based Personalized Recommendation.,2,1,60,0
+2020,conf/recsys/MiLF20,ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation.,3,3,60,0
+2020,conf/recsys/BendadaSB20,Carousel Personalization in Music Streaming Apps with Contextual Bandits.,3,3,60,0
+2020,conf/recsys/WangLCB20,Causal Inference for Recommender Systems.,4,3,60,0
+2020,conf/recsys/KotkovZLN20,ClusterExplorer: Enable User Control over Related Recommendations via Collaborative Filtering and Clustering.,4,6,57,3
+2020,conf/recsys/PenaOTHDSL20,Combining Rating and Review Data by Initializing Latent Factor Models with Topic Models for Top-N Recommendation.,7,6,60,0
+2020,conf/recsys/SantanaMCBSOC20,Contextual Meta-Bandit for Recommender Systems Selection.,7,21,60,0
+2020,conf/recsys/Christakopoulou20,Deconfounding User Satisfaction Estimation from Response Rate Bias.,8,27,53,7
+2020,conf/recsys/GuoKMHSTKD20,Deep Bayesian Bandits: Exploring in Online Personalized Recommendations.,8,18,60,0
+2020,conf/recsys/TsukudaG20,Explainable Recommendation for Repeat Consumption.,2,0,60,0
+2020,conf/recsys/BarkanFCK20,Explainable Recommendations via Attentive Multi-Persona Collaborative Filtering.,4,5,60,0
+2020,conf/recsys/FerraroJS20,Exploring Longitudinal Effects of Session-based Recommendations.,3,3,60,0
+2020,conf/recsys/BerndsenSL20,Fit to Run: Personalised Recommendations for Marathon Training.,3,0,60,0
+2020,conf/recsys/GoldenbergABE20,Free Lunch! Retrospective Uplift Modeling for Dynamic Promotions Recommendation within ROI Constraints.,4,6,60,0
+2020,conf/recsys/BarreauC20,History-Augmented Collaborative Filtering for Financial Recommendations.,2,1,60,0
+2020,conf/recsys/ShaoFC20,Improving One-class Recommendation with Multi-tasking on Various Preference Intensities.,3,3,60,0
+2020,conf/recsys/VillaACP20,Interpretable Contextual Team-aware Item Recommendation: Application in Multiplayer Online Battle Arena Games.,4,5,60,0
+2020,conf/recsys/LiuZ20,Long-tail Session-based Recommendation.,2,1,60,0
+2020,conf/recsys/ChoPY20,MEANTIME: Mixture of Attention Mechanisms with Multi-temporal Embeddings for Sequential Recommendation.,3,3,60,0
+2020,conf/recsys/ZhangLXKTGMDPIU20,Model Size Reduction Using Frequency Based Double Hashing for Recommender Systems.,13,64,60,0
+2020,conf/recsys/MirvakhabovaFKO20,Performance of Hyperbolic Geometry Models on Top-N Recommendation Tasks.,5,9,60,0
+2020,conf/recsys/MelchiorreZS20,Personality Bias of Music Recommendation Algorithms.,3,3,60,0
+2020,conf/recsys/Feely0LS20,Providing Explainable Race-Time Predictions and Training Plan Recommendations to Marathon Runners.,4,5,60,0
+2020,conf/recsys/DahihandeJPTEV20,Reducing energy waste in households through real-time recommendations.,6,15,60,0
+2020,conf/recsys/ZhuHZC20,Unbiased Implicit Recommendation and Propensity Estimation via Combinational Joint Learning.,4,0,60,0
+2020,conf/recsys/ShandhilyaS20,Using conceptual incongruity as a basis for making recommendations.,2,1,60,0
+2021,conf/recsys/KhanFTAA21,A Payload Optimization Method for Federated Recommender Systems.,5,10,90,0
+2021,conf/recsys/McInerneyEBRJ21,Accordion: A Trainable Simulator forLong-Term Interactive Systems.,5,9,90,0
+2021,conf/recsys/TomleinPSSMSKHP21,An Audit of Misinformation Filter Bubbles on YouTube: Bubble Bursting and Recent Behavior Changes.,10,44,90,0
+2021,conf/recsys/YueHZM21,Black-Box Attacks on Sequential Recommenders via Data-Free Model Extraction.,4,6,90,0
+2021,conf/recsys/AlvesLK21,Burst-induced Multi-Armed Bandit for Learning Recommendation.,3,3,90,0
+2021,conf/recsys/Balasubramanian21,cDLRM: Look Ahead Caching for Scalable Training of Recommendation Models.,4,6,90,0
+2021,conf/recsys/Salha-GalvanHCT21,Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders.,5,7,90,0
+2021,conf/recsys/DamakKN21,Debiased Explainable Pairwise Ranking from Implicit Feedback.,3,2,90,0
+2021,conf/recsys/BianZFYSTLLL21,Denoising User-aware Memory Network for Recommendation.,9,36,90,0
+2021,conf/recsys/NaritaYY21,Debiased Off-Policy Evaluation for Recommendation Systems.,3,3,90,0
+2021,conf/recsys/SaitoUKMNT21,Evaluating the Robustness of Off-Policy Evaluation.,6,15,90,0
+2021,conf/recsys/XianZ0CKMDFK0Z21,EX3: Explainable Attribute-aware Item-set Recommendations.,11,55,90,0
+2021,conf/recsys/AntogniniF21,Fast Multi-Step Critiquing for VAE-based Recommender Systems.,2,1,90,0
+2021,conf/recsys/VillermetPMLR21,Follow the guides: disentangling human and algorithmic curation in online music consumption.,5,10,90,0
+2021,conf/recsys/TranSHM21,Hierarchical Latent Relation Modeling for Collaborative Metric Learning.,4,3,90,0
+2021,conf/recsys/TommaselRG21,I Want to Break Free! Recommending Friends from Outside the Echo Chamber.,3,3,90,0
+2021,conf/recsys/Poux-MedardVL21,Information Interactions in Outcome Prediction: Quantification and Interpretation using Stochastic Block Models.,3,3,90,0
+2021,conf/recsys/Montazeralghaem21,Large-scale Interactive Conversational Recommendation System using Actor-Critic Framework.,3,3,90,0
+2021,conf/recsys/ZhouL21,Large-Scale Modeling of Mobile User Click Behaviors Using Deep Learning.,2,1,90,0
+2021,conf/recsys/PengPZZ21,Learning an Adaptive Meta Model-Generator for Incrementally Updating Recommender Systems.,4,6,90,0
+2021,conf/recsys/JiangLYSHT21,Learning to Represent Human Motives for Goal-directed Web Browsing.,6,15,90,0
+2021,conf/recsys/YangSBD21,Local Factor Models for Large-Scale Inductive Recommendation.,4,5,90,0
+2021,conf/recsys/Wilhelm21,Matrix Factorization for Collaborative Filtering Is Just Solving an Adjoint Latent Dirichlet Allocation Model After All.,1,0,90,0
+2021,conf/recsys/LiuCZDHP021,Mitigating Confounding Bias in Recommendation via Information Bottleneck.,7,20,90,0
+2021,conf/recsys/SteckL21,"Negative Interactions for Improved Collaborative Filtering: Don't go Deeper, go Higher.",2,1,90,0
+2021,conf/recsys/SongWWW21,Next-item Recommendations in Short Sessions.,4,6,90,0
+2021,conf/recsys/Sato21,Online Evaluation Methods for the Causal Effect of Recommendations.,1,0,90,0
+2021,conf/recsys/LoYYSHHPIM21,Page-level Optimization of e-Commerce Item Recommendations.,9,36,90,0
+2021,conf/recsys/WuMO21,Partially Observable Reinforcement Learning for Dialog-based Interactive Recommendation.,3,3,90,0
+2021,conf/recsys/JeunenG21,Pessimistic Reward Models for Off-Policy Learning in Recommendation.,2,0,90,0
+2021,conf/recsys/HorinT21,Privacy Preserving Collaborative Filtering by Distributed Mediation.,2,1,90,0
+2021,conf/recsys/SankarWKS21,ProtoCF: Prototypical Collaborative Filtering for Few-shot Recommendation.,4,6,90,0
+2021,conf/recsys/RappazMA21,Recommendation on Live-Streaming Platforms: Dynamic Availability and Repeat Consumption.,3,3,90,0
+2021,conf/recsys/AmagataH21,Reverse Maximum Inner Product Search: How to efficiently find users who would like to buy my item?,2,1,90,0
+2021,conf/recsys/RevanurKS21,Semi-Supervised Visual Representation Learning for Fashion Compatibility.,3,3,90,0
+2021,conf/recsys/StarkeAT21,"""Serving Each User"": Supporting Different Eating Goals Through a Multi-List Recommender Interface.",3,3,67,23
+2021,conf/recsys/Raziperchikolaei21,Shared Neural Item Representations for Completely Cold Start Problem.,3,3,90,0
+2021,conf/recsys/AnelliNSFM21,Sparse Feature Factorization for Recommender Systems with Knowledge Graphs.,5,7,90,0
+2021,conf/recsys/MintoHLH21,Stronger Privacy for Federated Collaborative Filtering With Implicit Feedback.,4,6,90,0
+2021,conf/recsys/Donkers021,The Dual Echo Chamber: Modeling Social Media Polarization for Interventional Recommending.,2,0,90,0
+2021,conf/recsys/LiangW21,"The role of preference consistency, defaults and musical expertise in users' exploration behavior in a genre exploration recommender.",2,1,89,1
+2021,conf/recsys/PolignanoMGLS21,Together is Better: Hybrid Recommendations Combining Graph Embeddings and Contextualized Word Representations.,5,4,90,0
+2021,conf/recsys/JeunenG21a,Top-K Contextual Bandits with Equity of Exposure.,2,0,90,0
+2021,conf/recsys/ChenLWY21,"Tops, Bottoms, and Shoes: Building Capsule Wardrobes via Cross-Attention Tensor Network.",4,6,90,0
+2021,conf/recsys/SalahTL21,Towards Source-Aligned Variational Models for Cross-Domain Recommendation.,3,3,90,0
+2021,conf/recsys/ParaparR21,Towards Unified Metrics for Accuracy and Diversity for Recommender Systems.,2,1,90,0
+2021,conf/recsys/MoreiraRLAO21,Transformers4Rec: Bridging the Gap between NLP and Sequential / Session-Based Recommendation.,5,10,90,0
+2021,conf/recsys/Wang021,User Bias in Beyond-Accuracy Measurement of Recommendation Algorithms.,2,1,90,0
+2021,conf/recsys/ChenWXLSRWC21,Values of User Exploration in Recommender Systems.,8,27,84,6
+2022,conf/recsys/WeiLYLLSW22,A GPU-specialized Inference Parameter Server for Large-Scale Deep Recommendation Models.,7,21,94,0
+2022,conf/recsys/GabboliniB22,A User-Centered Investigation of Personal Music Tours.,2,1,94,0
+2022,conf/recsys/ShivaswamyG22,Adversary or Friend? An adversarial Approach to Improving Recommender Systems.,2,1,94,0
+2022,conf/recsys/CaiPMYX22,Aspect Re-distribution for Learning Better Item Embeddings in Sequential Recommendation.,5,10,94,0
+2022,conf/recsys/BroshLSSL22,BRUCE: Bundle Recommendation Using Contextualized item Embeddings.,5,10,94,0
+2022,conf/recsys/HeZ0KDM22,Bundle MCR: Towards Conversational Bundle Recommendation.,6,14,94,0
+2022,conf/recsys/MaLYYZ22,CAEN: A Hierarchically Attentive Evolution Network for Item-Attribute-Change-Aware Recommendation in the Growing E-commerce Environment.,5,10,94,0
+2022,conf/recsys/RashedES22,Context and Attribute-Aware Sequential Recommendation via Cross-Attention.,3,2,94,0
+2022,conf/recsys/RheeCS22,Countering Popularity Bias by Regularizing Score Differences.,3,3,94,0
+2022,conf/recsys/YueZKSW22,Defending Substitution-Based Profile Pollution Attacks on Sequential Recommenders.,5,9,94,0
+2022,conf/recsys/ChenLPWYLZWY22,Denoising Self-Attentive Sequential Recommendation.,9,21,94,0
+2022,conf/recsys/PellegriniZM22,Don't recommend the obvious: estimate probability ratios.,3,3,94,0
+2022,conf/recsys/SarkarDSC22,Dual Attentional Higher Order Factorization Machines.,4,6,94,0
+2022,conf/recsys/WangZW22,Dynamic Global Sensitivity for Differentially Private Contextual Bandits.,3,2,93,1
+2022,conf/recsys/NingC0CXB22,EANA: Reducing Privacy Risk on Large-scale Recommendation Models.,6,15,94,0
+2022,conf/recsys/PetrovM22,Effective and Efficient Training for Sequential Recommendation using Recency Sampling.,2,1,94,0
+2022,conf/recsys/ParkL22,Exploiting Negative Preference in Content-based Music Recommendation with Contrastive Learning.,2,1,94,0
+2022,conf/recsys/LiangW22,Exploring the longitudinal effects of nudging on users' music genre exploration behavior and listening preferences.,2,0,94,0
+2022,conf/recsys/0001GXZM22,Fairness-aware Federated Matrix Factorization.,5,7,94,0
+2022,conf/recsys/RajapakseL22,Fast and Accurate User Cold-Start Learning Using Monte Carlo Tree Search.,2,1,94,0
+2022,conf/recsys/ChenHNPC022,Global and Personalized Graphs for Heterogeneous Sequential Recommendation by Learning Behavior Transitions and User Intentions.,6,14,94,0
+2022,conf/recsys/AzizAJWBA22,Identifying New Podcasts with High General Appeal Using a Pure Exploration Infinitely-Armed Bandit Strategy.,6,15,94,0
+2022,conf/recsys/BruunML22,Learning Recommendations from User Actions in the Item-poor Insurance Domain.,3,3,94,0
+2022,conf/recsys/KatzBKZ22,Learning to Ride a Buy-Cycle: A Hyper-Convolutional Model for Next Basket Repurchase Recommendation.,4,3,94,0
+2022,conf/recsys/Bhumika022,MARRS: A Framework for multi-objective risk-aware route recommendation using Multitask-Transformer.,2,1,94,0
+2022,conf/recsys/YangHSZWZ22,Modeling Two-Way Selection Preference for Person-Job Fit.,6,15,94,0
+2022,conf/recsys/LiYHXClZ22,Modeling User Repeat Consumption Behavior for Online Novel Recommendation.,7,21,94,0
+2022,conf/recsys/0001MO22,Multi-Modal Dialog State Tracking for Interactive Fashion Recommendation.,3,0,94,0
+2022,conf/recsys/ChenXGJKC22,Off-Policy Actor-critic for Recommender Systems.,6,12,91,3
+2022,conf/recsys/MelchiorreRGS22,ProtoMF: Prototype-based Matrix Factorization for Effective and Explainable Recommendations.,4,5,94,0
+2022,conf/recsys/VrijenhoekBGOR22,RADio - Rank-Aware Divergence Metrics to Measure Normative Diversity in News Recommendations.,5,10,94,0
+2022,conf/recsys/Geng0FGZ22,"Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt & Predict Paradigm (P5).",5,7,94,0
+2022,conf/recsys/Shivaram0S0C22,Reducing Cross-Topic Political Homogenization in Content-Based News Recommendation.,5,10,94,0
+2022,conf/recsys/LiMM22,Self-Supervised Bot Play for Transcript-Free Conversational Recommendation with Rationales.,3,3,94,0
+2022,conf/recsys/HirataAFH22,Solving Diversity-Aware Maximum Inner Product Search Efficiently and Effectively.,4,5,94,0
+2022,conf/recsys/ChenLZHYZY22,TinyKG: Memory-Efficient Training Framework for Knowledge Graph Neural Recommender Systems.,7,11,94,0
+2022,conf/recsys/MaengLMNRW22,Towards Fair Federated Recommendation Learning: Characterizing the Inter-Dependence of System and Data Heterogeneity.,6,15,94,0
+2022,conf/recsys/CurmeiHRH22,Towards Psychologically-Grounded Dynamic Preference Models.,4,6,94,0
+2022,conf/recsys/AlmagorH22,"You Say Factorization Machine, I Say Neural Network - It's All in the Activation.",2,1,94,0
+2023,conf/recsys/KnyazevO23,A Lightweight Method for Modeling Confidence in Recommendations with Learned Beta Distributions.,2,1,140,0
+2023,conf/recsys/XuPM23,A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation.,3,2,140,0
+2023,conf/recsys/Chen0LYF0D023,Adversarial Collaborative Filtering for Free.,8,15,140,0
+2023,conf/recsys/ZhaoZWZPCW23,Alleviating the Long-Tail Problem in Conversational Recommender Systems.,7,20,140,0
+2023,conf/recsys/ZhaoCLHS023,Augmented Negative Sampling for Collaborative Filtering.,6,15,140,0
+2023,conf/recsys/Li00HTL23,AutoOpt: Automatic Hyperparameter Scheduling and Optimization for Deep Click-through Rate Prediction.,6,15,140,0
+2023,conf/recsys/RaoLP023,BVAE: Behavior-aware Variational Autoencoder for Multi-Behavior Multi-Task Recommendation.,4,5,140,0
+2023,conf/recsys/ZhangYD23,Contrastive Learning with Frequency-Domain Interest Trends for Sequential Recommendation.,3,3,140,0
+2023,conf/recsys/FariasLPRZZ23,Correcting for Interference in Experiments: A Case Study at Douyin.,6,15,140,0
+2023,conf/recsys/WangSDZLLZ23,Data-free Knowledge Distillation for Reusing Recommendation Models.,7,11,140,0
+2023,conf/recsys/LvWJYZD0W023,Deep Situation-Aware Interaction Network for Click-Through Rate Prediction.,9,36,132,8
+2023,conf/recsys/SunSSZO23,Disentangling Motives behind Item Consumption and Social Connection for Mutually-enhanced Joint Prediction.,5,9,140,0
+2023,conf/recsys/LiuD0P023,Distribution-based Learnable Filters with Side Information for Sequential Recommendation.,5,10,140,0
+2023,conf/recsys/ZhuW0S23,Domain Disentanglement with Interpolative Data Augmentation for Dual-Target Cross-Domain Recommendation.,4,6,140,0
+2023,conf/recsys/YeL023,DREAM: Decoupled Representation via Extraction Attention Module and Supervised Contrastive Learning for Cross-Domain Sequential Recommender.,3,3,140,0
+2023,conf/recsys/ZhouGXYHKW023,Equivariant Contrastive Learning for Sequential Recommendation.,8,7,140,0
+2023,conf/recsys/MaXMCZLZ23,Exploring False Hard Negative Sample in Cross-Domain Recommendation.,7,15,140,0
+2023,conf/recsys/TomitaTHO23,Fast and Examination-agnostic Reciprocal Recommendation in Matching Markets.,4,6,140,0
+2023,conf/recsys/GongWCZWXW023,Full Index Deep Retrieval: End-to-End User and Item Structures for Cold-start and Long-tail Item Recommendation.,8,28,140,0
+2023,conf/recsys/ZhengSSZ023,Generative Learning Plan Recommendation for Employees: A Performance-aware Reinforcement Learning Approach.,5,10,140,0
+2023,conf/recsys/0001MO23,Goal-Oriented Multi-Modal Interactive Recommendation with Verbal and Non-Verbal Relevance Feedback.,3,0,140,0
+2023,conf/recsys/YangLSDL23,✨ Going Beyond Local: Global Graph-Enhanced Personalized News Recommendations.,5,10,140,0
+2023,conf/recsys/WangSD0Z23,Gradient Matching for Categorical Data Distillation in CTR Prediction.,5,0,140,0
+2023,conf/recsys/PetrovM23,gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling.,2,0,140,0
+2023,conf/recsys/MichielsVLVSG23,How Should We Measure Filter Bubbles? A Regression Model and Evidence for Online News.,6,15,140,0
+2023,conf/recsys/WangXL0W23,Incentivizing Exploration in Linear Contextual Bandits under Information Gap.,5,9,137,3
+2023,conf/recsys/NagrechaLDP23,InTune: Reinforcement Learning-based Data Pipeline Optimization for Deep Recommendation Models.,4,6,140,0
+2023,conf/recsys/MancinoFBMNS23,KGTORe: Tailored Recommendations through Knowledge-aware GNN Models.,6,9,140,0
+2023,conf/recsys/YuanZZWD23,Knowledge-based Multiple Adaptive Spaces Fusion for Recommendation.,5,10,140,0
+2023,conf/recsys/LiAYR23,Masked and Swapped Sequence Modeling for Next Novel Basket Recommendation in Grocery Shopping.,4,6,140,0
+2023,conf/recsys/WeiXH23,Multi-Relational Contrastive Learning for Recommendation.,3,3,140,0
+2023,conf/recsys/CaoYWLPYY23,Multi-task Item-attribute Graph Pre-training for Strict Cold-start Item Recommendation.,7,21,140,0
+2023,conf/recsys/YiWHCWHHCC23,Online Matching: A Real-time Bandit System for Large-scale Recommendations.,9,29,108,32
+2023,conf/recsys/LiuWLZWY023,Pairwise Intent Graph Embedding Learning for Context-Aware Recommendation.,7,20,140,0
+2023,conf/recsys/ZhengHZSZ23,Reciprocal Sequential Recommendation.,5,7,140,0
+2023,conf/recsys/XieGZYHKWK23,Rethinking Multi-Interest Learning for Candidate Matching in Recommender Systems.,8,7,140,0
+2023,conf/recsys/PeintnerMZ23,SPARE: Shortest Path Global Item Relations for Efficient Session-based Recommendation.,3,3,140,0
+2023,conf/recsys/LiZXW23,STAN: Stage-Adaptive Network for Multi-Task Recommendation by Learning User Lifecycle-Based Representation.,4,6,140,0
+2023,conf/recsys/LiWLZWWZFL23,STRec: Sparse Transformer for Sequential Recommendations.,9,35,140,0
+2023,conf/recsys/TaoHMCLGCH23,Task Aware Feature Extraction Framework for Sequential Dependence Multi-Task Learning.,8,28,140,0
+2023,conf/recsys/YangLZZC23,Towards Robust Fairness-aware Recommendation.,5,10,140,0
+2023,conf/recsys/DingKMPKGDWDW23,Trending Now: Modeling Trend Recommendations.,10,45,140,0
+2023,conf/recsys/0003LYMZ0ZFD23,Two-sided Calibration for Quality-aware Responsible Recommendation.,9,35,140,0
+2023,conf/recsys/ZhaoZXCDW23,Uncovering User Interest from Biased and Noised Watch Time in Video Recommendation.,6,15,140,0
+2023,conf/recsys/PanGCNSGJL23,Understanding and Modeling Passive-Negative Feedback for Short-video Sequential Recommendation.,8,28,140,0
+2023,conf/recsys/LiuMG23,What We Evaluate When We Evaluate Recommender Systems: Understanding Recommender Systems' Performance using Item Response Theory.,3,3,140,0
+2023,conf/recsys/TangSWGZ023,When Fairness meets Bias: a Debiased Framework for Fairness aware Top-N Recommendation.,6,15,140,0
+2023,conf/recsys/Jeunen23a,A Probabilistic Position Bias Model for Short-Video Recommendation Feeds.,1,0,140,0
+2023,conf/recsys/LiHXZF0Z23,ADRNet: A Generalized Collaborative Filtering Framework Combining Clinical and Non-Clinical Data for Adverse Drug Reaction Prediction.,7,20,140,0
+2023,conf/recsys/JaiswalCS23,Using Learnable Physics for Real-Time Exercise Form Recommendations.,3,3,140,0
+2023,conf/recsys/MashayekhiKLB23,ReCon: Reducing Congestion in Job Recommendation using Optimal Transport.,4,6,140,0
+2023,conf/recsys/XuBKLHNZ23,Optimizing Long-term Value for Auction-Based Recommender Systems via On-Policy Reinforcement Learning.,7,21,140,0
+2023,conf/recsys/LubosLFT23,Analysis Operations for Constraint-based Recommender Systems.,4,6,140,0
+2023,conf/recsys/ChaimalasWGCT23,Bootstrapped Personalized Popularity for Cold Start Recommender Systems.,5,10,140,0
+2023,conf/recsys/WangLXZ23,Beyond the Sequence: Statistics-Driven Pre-training for Stabilizing Sequential Recommendation Model.,4,6,140,0
+2023,conf/recsys/PandeGP23,Personalized Category Frequency prediction for Buy It Again recommendations.,3,3,140,0
+2023,conf/recsys/SunXZZLW23,Generative Next-Basket Recommendation.,6,13,140,0
+2023,conf/recsys/YuanWC23,Adversarial Sleeping Bandit Problems with Multiple Plays: Algorithm and Ranking Application.,3,3,140,0
+2023,conf/recsys/AnalytisH23,Collaborative filtering algorithms are prone to mainstream-taste bias.,2,1,140,0
+2023,conf/recsys/ChenZLYZH023,Hessian-aware Quantized Node Embeddings for Recommendation.,7,6,140,0
+2023,conf/recsys/SpisakBHPT23,Scalable Approximate NonSymmetric Autoencoder for Collaborative Filtering.,5,10,140,0
+2023,conf/recsys/LanZL23,M3REC: A Meta-based Multi-scenario Multi-task Recommendation Framework.,3,3,140,0
+2023,conf/recsys/MysoreMZ23,Large Language Model Augmented Narrative Driven Recommendations.,3,3,140,0
+2023,conf/recsys/RahmaniCW23,Incorporating Time in Sequential Recommendation Models.,3,3,140,0
+2023,conf/recsys/LaiCY0C023,Enhancing Transformers without Self-supervised Learning: A Loss Landscape Perspective in Sequential Recommendation.,6,9,140,0
+2023,conf/recsys/GhiyeBCV23,Adaptive Collaborative Filtering with Personalized Time Decay Functions for Financial Product Recommendation.,4,5,140,0
+2023,conf/recsys/CurmeiK0S23,Private Matrix Factorization with Public Item Features.,4,6,140,0
+2023,conf/recsys/HeitzLALMB23,Deliberative Diversity for News Recommendations: Operationalization and Experimental User Study.,6,15,140,0
+2023,conf/recsys/LiuZZ023,Co-occurrence Embedding Enhancement for Long-tail Problem in Multi-Interest Recommendation.,4,6,140,0
+2023,conf/recsys/HaramatyKLLM23,Extended Conversion: Capturing Successful Interactions in Voice Shopping.,5,10,140,0
+2023,conf/recsys/BendadaSHBC23,On the Consistency of Average Embeddings for Item Recommendation.,5,8,140,0
+2023,conf/recsys/MoscatiWRKLS23,Integrating the ACT-R Framework with Collaborative Filtering for Explainable Sequential Music Recommendation.,6,13,140,0
+2023,conf/recsys/HidasiC23a,Widespread Flaws in Offline Evaluation of Recommender Systems.,2,1,140,0
+2023,conf/recsys/SpilloFMMS23,Towards Sustainability-aware Recommender Systems: Analyzing the Trade-off Between Algorithms Performance and Carbon Footprint.,5,9,140,0
+2023,conf/recsys/IonescuHP23,Group Fairness for Content Creators: the Role of Human and Algorithmic Biases under Popularity-based Recommendations.,3,3,140,0
+2023,conf/recsys/VassoyLK23,Providing Previously Unseen Users Fair Recommendations Using Variational Autoencoders.,3,3,140,0
+2023,conf/recsys/RoyDTLH23,Scalable Deep Q-Learning for Session-Based Slate Recommendation.,5,7,140,0
+2023,conf/recsys/PrakashJSO23,CR-SoRec: BERT driven Consistency Regularization for Social Recommendation.,4,6,140,0
+2023,conf/recsys/SannerBRWD23,Large Language Models are Competitive Near Cold-start Recommenders for Language- and Item-based Preferences.,5,10,140,0
+2023,conf/recsys/ShahoutPSG23,Interface Design to Mitigate Inflation in Recommender Systems.,4,6,140,0
+2023,conf/recsys/Ariza-CasabonaS23,Towards Self-Explaining Sequence-Aware Recommendation.,4,6,140,0
+2023,conf/recsys/DokoupilPB23,Looks Can Be Deceiving: Linking User-Item Interactions and User's Propensity Towards Multi-Objective Recommendations.,3,3,140,0
+2023,conf/recsys/SeverinSKIKM23,Ti-DC-GNN: Incorporating Time-Interval Dual Graphs for Recommender Systems.,6,15,140,0
+2023,conf/recsys/AfcharHG23,Of Spiky SVDs and Music Recommendation.,3,2,140,0
+2023,conf/recsys/HasanB23,Topic-Level Bayesian Surprise and Serendipity for Recommender Systems.,2,1,140,0
+2023,conf/recsys/YiZNC23,Progressive Horizon Learning: Adaptive Long Term Optimization for Personalized Recommendation.,4,6,140,0
+2023,conf/recsys/VijayaraghavanM23,Stability of Explainable Recommendation.,2,1,140,0
+2023,conf/recsys/DingXHYGZZL23,Interpretable User Retention Modeling in Recommendation.,8,22,140,0
+2023,conf/recsys/ZhuR23,Deep Exploration for Recommendation Systems.,2,1,140,0
+2023,conf/recsys/SguerraTH23,Ex2Vec: Characterizing Users and Items from the Mere Exposure Effect.,3,2,140,0
+2023,conf/recsys/BaoZZWF023,TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation.,6,0,140,0
+2023,conf/recsys/Ma023,Initiative transfer in conversational recommender systems.,2,1,140,0
+2023,conf/recsys/RomanovLAK23,Time-Aware Item Weighting for the Next Basket Recommendations.,4,6,140,0
+2023,conf/recsys/ZhangBZWF023,Is ChatGPT Fair for Recommendation? Evaluating Fairness in Large Language Model Recommendation.,6,0,140,0
+2023,conf/recsys/0001ZWMT23,Multiple Connectivity Views for Session-based Recommendation.,5,10,140,0
+2024,conf/recsys/ChenSJCZLLG024,A Multi-modal Modeling Framework for Cold-start Short-video Recommendation.,9,30,591,0
+2024,conf/recsys/GanhorMHNS24,A Multimodal Single-Branch Embedding Network for Recommendation in Cold-Start and Missing Modality Scenarios.,5,8,589,2
+2024,conf/recsys/WangRS24,A Pre-trained Zero-shot Sequential Recommendation Framework via Popularity Dynamics.,3,2,591,0
+2024,conf/recsys/YiO24,A Unified Graph Transformer for Overcoming Isolations in Multi-modal Recommendation.,2,0,591,0
+2024,conf/recsys/WuCTZ0S24,Accelerating the Surrogate Retraining for Poisoning Attacks against Recommender Systems.,6,5,591,0
+2024,conf/recsys/YangYZXPLW0Y24,Adaptive Fusion of Multi-View for Graph Contrastive Recommendation.,9,36,591,0
+2024,conf/recsys/YangCZZDGZDT24,AIE: Auction Information Enhanced Framework for CTR Prediction in Online Advertising.,9,31,588,3
+2024,conf/recsys/AustinKTS24,Bayesian Optimization with LLM-Based Acquisition Functions for Natural Language Preference Elicitation.,4,6,588,3
+2024,conf/recsys/Balasubramanian24,Biased User History Synthesis for Personalized Long-Tail Item Recommendation.,5,7,591,0
+2024,conf/recsys/PenhaVPNB24,Bridging Search and Recommendation in Generative Retrieval: Does One Task Help the Other?,5,10,586,5
+2024,conf/recsys/LiZAYVKH24,CALRec: Contrastive Alignment of Generative LLMs for Sequential Recommendation.,7,21,591,0
+2024,conf/recsys/YuZY24,ConFit: Improving Resume-Job Matching using Data Augmentation and Contrastive Learning.,3,3,591,0
+2024,conf/recsys/SamraFVGV24,Cross-Domain Latent Factors Sharing via Implicit Matrix Factorization.,5,10,591,0
+2024,conf/recsys/ZhaoS24,Discerning Canonical User Representation for Cross-Domain Recommendation.,2,1,591,0
+2024,conf/recsys/CuiLWWTWWC24,Distillation Matters: Empowering Sequential Recommenders to Match the Performance of Large Language Models.,8,28,312,279
+2024,conf/recsys/Zhang00GZZG0Y24,DNS-Rec: Data-aware Neural Architecture Search for Recommender Systems.,9,36,568,23
+2024,conf/recsys/LiLP024,Dynamic Stage-aware User Interest Learning for Heterogeneous Sequential Recommendation.,4,4,590,1
+2024,conf/recsys/ShimizuTKKNS24,Effective Off-Policy Evaluation and Learning in Contextual Combinatorial Bandits.,6,14,591,0
+2024,conf/recsys/LiuZKSZLZLW24,Embedding Optimization for Training Large-scale Deep Learning Recommendation Systems with EMBark.,9,33,591,0
+2024,conf/recsys/SunYLW0024,End-to-End Cost-Effective Incentive Recommendation under Budget Constraint with Uplift Modeling.,6,12,556,35
+2024,conf/recsys/TomitaY24,Fair Reciprocal Recommendation in Matching Markets.,2,1,591,0
+2024,conf/recsys/LiuFGL24,FairCRS: Towards User-oriented Fairness in Conversational Recommendation Systems.,4,6,591,0
+2024,conf/recsys/DingZFSLZ24,FedLoCA: Low-Rank Coordinated Adaptation with Knowledge Decoupling for Federated Recommendations.,6,15,591,0
+2024,conf/recsys/WangLLCZT0024,FLIP: Fine-grained Alignment between ID-based Models and Pretrained Language Models for CTR Prediction.,8,16,589,2
+2024,conf/recsys/ChenZY24,Improving Adversarial Robustness for Recommendation Model via Cross-Domain Distributional Adversarial Training.,3,3,591,0
+2024,conf/recsys/ZhangCW0SC24,Improving the Shortest Plank: Vulnerability-Aware Adversarial Training for Robust Recommender System.,6,5,591,0
+2024,conf/recsys/GuoYWLYPC24,Information-Controllable Graph Contrastive Learning for Recommendation.,7,21,591,0
+2024,conf/recsys/PetruzzelliMLRG24,Instructing and Prompting Large Language Models for Explainable Cross-domain Recommendations.,7,13,591,0
+2024,conf/recsys/WanYXJL024,LARR: Large Language Model Aided Real-time Scene Recommendation with Semantic Understanding.,6,15,591,0
+2024,conf/recsys/ShtoffVHSRB24,Low Rank Field-Weighted Factorization Machines for Low Latency Item Recommendation.,6,15,591,0
+2024,conf/recsys/MonteilVLMH24,MARec: Metadata Alignment for cold-start Recommendation.,5,10,591,0
+2024,conf/recsys/YangGGYYCNZ24,MLoRA: Multi-Domain Low-Rank Adaptive Network for CTR Prediction.,8,28,591,0
+2024,conf/recsys/JiangLC0ZLJ0Z24,MMGCL: Meta Knowledge-Enhanced Multi-view Graph Contrastive Learning for Recommendations.,9,25,591,0
+2024,conf/recsys/JeunenMPAVSU24,Multi-Objective Recommendation via Multivariate Policy Learning.,7,20,568,23
+2024,conf/recsys/DongHS24,Not All Videos Become Outdated: Short-Video Recommendation by Learning to Deconfound Release Interval Bias.,3,3,591,0
+2024,conf/recsys/0001JOR24,Optimal Baseline Corrections for Off-Policy Contextual Bandits.,4,5,556,35
+2024,conf/recsys/JiangC0WJZLJB24,Prompt Tuning for Item Cold-start Recommendation.,9,26,591,0
+2024,conf/recsys/UngruhDVPH24,Putting Popularity Bias Mitigation to the Test: A User-Centric Evaluation in Music Recommenders.,5,10,591,0
+2024,conf/recsys/LiuJSWDXTZL24,Ranking-Aware Unbiased Post-Click Conversion Rate Estimation via AUC Optimization on Entire Exposure Space.,9,35,584,7
+2024,conf/recsys/TianHGCZYL0ZC24,ReLand: Integrating Large Language Models' Insights into Industrial Recommenders via a Controllable Reasoning Pool.,10,45,303,288
+2024,conf/recsys/DangLYGJ0Z24,Repeated Padding for Sequential Recommendation.,7,21,591,0
+2024,conf/recsys/LiSMSZ24,"Right Tool, Right Job: Recommendation for Repeat and Exploration Consumption in Food Delivery.",5,9,591,0
+2024,conf/recsys/SuCWWZZWG24,RPAF: A Reinforcement Prediction-Allocation Framework for Cache Allocation in Large-Scale Recommender Systems.,8,28,591,0
+2024,conf/recsys/MezentsevGOF24,Scalable Cross-Entropy Loss for Sequential Recommendations with Large Item Catalogs.,4,5,591,0
+2024,conf/recsys/ZhangHLCZW24,Scaling Law of Large Sequential Recommendation Models.,6,12,588,3
+2024,conf/recsys/LiZLTZZ24,Scene-wise Adaptive Network for Dynamic Cold-start Scenes Optimization in CTR Prediction.,6,15,591,0
+2024,conf/recsys/WangX0GCX24,SeCor: Aligning Semantic and Collaborative Representations by Large Language Models for Next-Point-of-Interest Recommendations.,6,15,591,0
+2024,conf/recsys/QuXXKS24,The Elephant in the Room: Rethinking the Usage of Pre-trained Language Model in Sequential Recommendation.,5,9,588,3
+2024,conf/recsys/BesbesKK24,The Fault in Our Recommendations: On the Perils of Optimizing the Measurable.,3,3,591,0
+2024,conf/recsys/PauwG24,The Role of Unknown Interactions in Implicit Matrix Factorization - A Probabilistic View.,2,1,590,1
+2024,conf/recsys/0007QLL024,Touch the Core: Exploring Task Dependence Among Hybrid Targets for Recommendation.,5,7,589,2
+2024,conf/recsys/ZhangXL0RL0KRR24,Towards Empathetic Conversational Recommender Systems.,10,44,509,82
+2024,conf/recsys/XiLLCZZCT0024,Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models.,10,34,589,2
+2024,conf/recsys/TranSSH24,Transformers Meet ACT-R: Repeat-Aware and Sequential Listening Session Recommendation.,4,1,591,0
+2024,conf/recsys/ChuaD0WZO24,Unified Denoising Training for Recommendation.,6,12,591,0
+2024,conf/recsys/YangC24,Unleashing the Retrieval Potential of Large Language Models in Conversational Recommender Systems.,2,1,590,1
+2024,conf/recsys/ZhaoCHS024,Unlocking the Hidden Treasures: Enhancing Recommendations with Unlabeled Data.,5,0,591,0
+2024,conf/recsys/Huang0WJHDX24,Utilizing Non-click Samples via Semi-supervised Learning for Conversion Rate Prediction.,7,21,591,0
+2024,conf/recsys/BorgersenGGS24,A Dataset for Adapting Recommender Systems to the Fashion Rental Economy.,4,6,591,0
+2024,conf/recsys/SinghV0KSZHHWTC24,Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations.,12,52,585,6
+2024,conf/recsys/Sato24,Calibrating the Predictions for Top-N Recommendations.,1,0,591,0
+2024,conf/recsys/EntrupEH24,Can Editorial Decisions Impair Journal Recommendations? Analysing the Impact of Journal Characteristics on Recommendation Systems.,3,3,591,0
+2024,conf/recsys/CruzSKC24,CAPRI-FAIR: Integration of Multi-sided Fairness in Contextual POI Recommendation Framework.,4,6,591,0
+2024,conf/recsys/TammA24,Comparative Analysis of Pretrained Audio Representations in Music Recommender Systems.,2,1,591,0
+2024,conf/recsys/ZhuJLQD024,CoST: Contrastive Quantization based Semantic Tokenization for Generative Recommendation.,6,14,587,4
+2024,conf/recsys/Kusano24,Data Augmentation using Reverse Prompt for Cost-Efficient Cold-Start Recommendation.,1,0,591,0
+2024,conf/recsys/WangLZCZ0L24,Do Not Wait: Learning Re-Ranking Model Without User Feedback At Serving Time in E-Commerce.,7,21,585,6
+2024,conf/recsys/KlenitskiyVPV24,Does It Look Sequential? An Analysis of Datasets for Evaluation of Sequential Recommendations.,4,6,591,0
+2024,conf/recsys/PetrovMT24,Efficient Inference of Sub-Item Id-based Sequential Recommendation Models with Millions of Items.,3,2,591,0
+2024,conf/recsys/ZhangSWCLAJLZPY24,EmbSum: Leveraging the Summarization Capabilities of Large Language Models for Content-Based Recommendations.,12,66,591,0
+2024,conf/recsys/SeshadriSK24,Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning.,3,3,591,0
+2024,conf/recsys/JametMSV24,Evaluation and simplification of text difficulty using LLMs in the context of recommending texts in French to facilitate language learning.,4,6,591,0
+2024,conf/recsys/Tommasel24,Fairness Matters: A look at LLM-generated group recommendations.,1,0,591,0
+2024,conf/recsys/AliQ0MK024,GLAMOR: Graph-based LAnguage MOdel embedding for citation Recommendation.,6,15,591,0
+2024,conf/recsys/VandenbrouckeS24,It's (not) all about that CTR: A Multi-Stakeholder Perspective on News Recommender Metrics.,2,1,590,1
+2024,conf/recsys/FerraroE024,"It's Not You, It's Me: The Impact of Choice Models and Ranking Strategies on Gender Imbalance in Music Recommendation.",3,3,544,47
+2024,conf/recsys/MengYO24,Knowledge-Enhanced Multi-Behaviour Contrastive Learning for Effective Recommendation.,3,2,591,0
+2024,conf/recsys/WuCS0WH24,Learned Ranking Function: From Short-term Behavior Predictions to Long-term User Satisfaction.,6,12,588,3
+2024,conf/recsys/WangLLMWGZHBBCC24,LLMs for User Interest Exploration in Large-scale Recommendation Systems.,12,65,542,49
+2024,conf/recsys/DuncanKBM24,MAWI Rec: Leveraging Severe Weather Data in Recommendation.,4,6,588,3
+2024,conf/recsys/LiZFLLH24,MODEM: Decoupling User Behavior for Shared-Account Video Recommendations on Large Screen Devices.,6,15,591,0
+2024,conf/recsys/ElsayedRS24,Multi-Behavioral Sequential Recommendation.,3,0,591,0
+2024,conf/recsys/XieWJHSJLKM24,Neighborhood-Based Collaborative Filtering for Conversational Recommendation.,9,34,586,5
+2024,conf/recsys/LesotaGWKS24,"Oh, Behave! Country Representation Dynamics Created by Feedback Loops in Music Recommender Systems.",5,9,588,3
+2024,conf/recsys/SpisakBHP24,On Interpretability of Linear Autoencoders.,4,0,591,0
+2024,conf/recsys/Raziperchikolaei24,One-class recommendation systems with the hinge pairwise distance loss and orthogonal representations.,2,0,591,0
+2024,conf/recsys/LiuLL24,Pay Attention to Attention for Sequential Recommendation.,3,3,591,0
+2024,conf/recsys/Merinov024,Positive-Sum Impact of Multistakeholder Recommender Systems for Urban Tourism Promotion and User Utility.,2,1,591,0
+2024,conf/recsys/XuLWCZW24,Promoting Two-sided Fairness with Adaptive Weights for Providers and Customers in Recommendation.,6,14,587,4
+2024,conf/recsys/PetruzzelliMCTS24,Recommending Healthy and Sustainable Meals exploiting Food Retrieval and Large Language Models.,5,7,591,0
+2024,conf/recsys/Feely0LS24,Recommending Personalised Targeted Training Adjustments for Marathon Runners.,4,0,591,0
+2024,conf/recsys/LeeKS24,"Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation.",3,3,591,0
+2024,conf/recsys/FrolovMMO24,Self-Attentive Sequential Recommendations with Hyperbolic Representations.,4,3,591,0
+2024,conf/recsys/ThorburnPV24,Societal Sorting as a Systemic Risk of Recommenders.,3,3,591,0
+2024,conf/recsys/AridorGKKK24,The MovieLens Beliefs Dataset: Collecting Pre-Choice Data for Online Recommender Systems.,5,8,587,4
+2024,conf/recsys/SpilloFMMS24,Towards Green Recommender Systems: Investigating the Impact of Data Reduction on Carbon Footprint and Algorithm Performances.,5,0,591,0
+2024,conf/recsys/JeunenU24,Δ-OPE: Off-Policy Estimation with Pairs of Policies.,2,0,591,0
+2025,conf/recsys/Charolois-Pasqua25,A Language Model-Based Playlist Generation Recommender System.,5,10,852,4
+2025,conf/recsys/Liu0YYT025,A Multi-Factor Collaborative Prediction for Review-based Recommendation.,6,15,856,0
+2025,conf/recsys/KrauseO25,A Non-Parametric Choice Model That Learns How Users Choose Between Recommended Options.,2,1,855,1
+2025,conf/recsys/YilmaL25,Affect-aware Cross-Domain Recommendation for Art Therapy via Music Preference Elicitation.,2,1,856,0
+2025,conf/recsys/KiyoharaCSJ25,An Off-Policy Learning Approach for Steering Sentence Generation towards Personalization.,4,5,856,0
+2025,conf/recsys/FabbriB25,Auditing Recommender Systems for User Empowerment in Very Large Online Platforms under the Digital Services Act.,2,1,856,0
+2025,conf/recsys/JiangPZC25,Beyond Immediate Click: Engagement-Aware and MoE-Enhanced Transformers for Sequential Movie Recommendation.,4,6,856,0
+2025,conf/recsys/LiZLC0B25,Breaking Knowledge Boundaries: Cognitive Distillation-enhanced Cross-Behavior Course Recommendation Model.,6,15,856,0
+2025,conf/recsys/MengZW0FH00G25,Enhancing Online Video Recommendation via a Coarse-to-fine Dynamic Uplift Modeling Framework.,9,35,846,10
+2025,conf/recsys/0005L0YBLLZW25,Enhancing Sequential Recommender with Large Language Models for Joint Video and Comment Recommendation.,9,30,853,3
+2025,conf/recsys/WangXBTLL25,Enhancing Transferability and Consistency in Cross-Domain Recommendations via Supervised Disentanglement.,6,15,856,0
+2025,conf/recsys/LaiJZZDCLW25,Exploring Scaling Laws of CTR Model for Online Performance Improvement.,8,13,854,2
+2025,conf/recsys/MaZZKMGRPXCKNDM25,GRACE: Generative Recommendation via Journey-Aware Sparse Attention on Chain-of-Thought Tokenization.,18,147,856,0
+2025,conf/recsys/ShiX0Z00Y25,GenSAR: Unifying Balanced Search and Recommendation with Generative Retrieval.,7,18,853,3
+2025,conf/recsys/Bao0LZSFC25,Heterogeneous User Modeling for LLM-based Recommendation.,7,20,856,0
+2025,conf/recsys/0001SS0T00Y25,Hierarchical Graph Information Bottleneck for Multi-Behavior Recommendation.,8,28,856,0
+2025,conf/recsys/DokoupilBP25,How Do Users Perceive Recommender Systems' Objectives?,3,0,856,0
+2025,conf/recsys/Wu00ZX0L25,IP2: Entity-Guided Interest Probing for Personalized News Recommendation.,7,21,856,0
+2025,conf/recsys/AirdSBAHMB25,Integrating Individual and Group Fairness for Recommender Systems through Social Choice.,7,21,839,17
+2025,conf/recsys/Zhao0LW0R25,LANCE: Exploration and Reflection for LLM-based Textual Attacks on News Recommender Systems.,6,14,853,3
+2025,conf/recsys/JiangAA25,"LEAF: Lightweight, Efficient, Adaptive and Flexible Embedding for Large-Scale Recommendation Models.",3,2,856,0
+2025,conf/recsys/Li0S025,LLM-RecG: A Semantic Bias-Aware Framework for Zero-Shot Sequential Recommendation.,4,5,856,0
+2025,conf/recsys/ChaiRXYHZCLZYXR25,LONGER: Scaling Up Long Sequence Modeling in Industrial Recommenders.,17,136,856,0
+2025,conf/recsys/ChenYZWCLL25,Lasso: Large Language Model-based User Simulator for Cross-Domain Recommendation.,7,21,844,12
+2025,conf/recsys/Chen00P25,Leave No One Behind: Fairness-Aware Cross-Domain Recommender Systems for Non-Overlapping Users.,4,2,856,0
+2025,conf/recsys/LiZ25,MDSBR: Multimodal Denoising for Session-based Recommendation.,2,1,856,0
+2025,conf/recsys/KayaB25,Mapping Stakeholder Needs to Multi-Sided Fairness in Candidate Recommendation for Algorithmic Hiring.,2,1,856,0
+2025,conf/recsys/DouLX25,Measuring Interaction-Level Unlearning Difficulty for Collaborative Filtering.,3,3,854,2
+2025,conf/recsys/Qin00SZH0025,MoRE: A Mixture of Reflectors Framework for Large Language Model-Based Sequential Recommendation.,8,17,854,2
+2025,conf/recsys/LaiJZZZDLW25,Modeling Long-term User Behaviors with Diffusion-driven Multi-interest Network for CTR Prediction.,8,10,855,1
+2025,conf/recsys/ZhaoMCZY025,Multi-Granularity Distribution Modeling for Video Watch Time Prediction via Exponential-Gaussian Mixture Network.,6,15,856,0
+2025,conf/recsys/000300000HN25,NLGCL: Naturally Existing Neighbor Layers Graph Contrastive Learning for Recommendation.,8,28,849,7
+2025,conf/recsys/OuyangJV025,Non-parametric Graph Convolution for Re-ranking in Recommendation Systems.,4,6,856,0
+2025,conf/recsys/HayashiGS25,Off-Policy Evaluation and Learning for Matching Markets.,3,3,856,0
+2025,conf/recsys/WangSS025,Off-Policy Evaluation of Candidate Generators in Two-Stage Recommender Systems.,4,6,856,0
+2025,conf/recsys/PereiraSS25,On the Reliability of Sampling Strategies in Offline Recommender Evaluation.,3,2,855,1
+2025,conf/recsys/ShenZZ0H025,Paragon: Parameter Generation for Controllable Multi-Task Recommendation.,6,5,855,1
+2025,conf/recsys/ChenRLWLLJEYHX025,PinFM: Foundation Model for User Activity Sequences at a Billion-scale Visual Discovery Platform.,12,66,856,0
+2025,conf/recsys/Chen0JWFWL25,Privacy-Preserving Social Recommendation: Privacy Leakage and Countermeasure.,7,21,856,0
+2025,conf/recsys/TomasiFCKLD25,Prompt-to-Slate: Diffusion Models for Prompt-Conditioned Slate Generation.,6,14,852,4
+2025,conf/recsys/0003GC25,RecPS: Privacy Risk Scoring for Recommender Systems.,3,3,856,0
+2025,conf/recsys/AnwarDS25,Recommendation and Temptation.,3,3,856,0
+2025,conf/recsys/GuZX0L0G25,"R^{4}ec: A Reasoning, Reflection, and Refinement Framework for Recommendation Systems.",7,21,851,5
+2025,conf/recsys/KersbergenSKRS25,Scalable Data Debugging for Neighborhood-based Recommendation with Data Shapley Values.,5,10,852,4
+2025,conf/recsys/PanMAMZCC25,Tag-augmented Dual-target Cross-domain Recommendation.,7,21,850,6
+2025,conf/recsys/ZhangZSXW25,Test-Time Alignment with State Space Model for Tracking User Interest Shifts in Sequential Recommendation.,5,4,856,0
+2025,conf/recsys/WenWYCJZ25,USB-Rec: An Effective Framework for Improving Conversational Recommendation Capability of Large Language Model.,6,15,856,0
+2025,conf/recsys/GiahiYKZMXBKA25,VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings.,9,30,856,0
+2025,conf/recsys/ToniPGPLC25,You Don't Bring Me Flowers: Mitigating Unwanted Recommendations Through Conformal Risk Control.,6,15,856,0
+2025,conf/recsys/Atzenhofer-Baumgartner25,A Multistakeholder Approach to Value-Driven Co-Design of Recommender Systems Evaluation Metrics in Digital Archives.,3,3,854,2
+2025,conf/recsys/TranSMBM25,"""Beyond the past"": Leveraging Audio and Human Memory for Sequential Music Recommendation.",5,7,854,2
+2025,conf/recsys/MohammadiPMZ25,Beyond Top-1: Addressing Inconsistencies in Evaluating Counterfactual Explanations for Recommender Systems.,4,3,855,1
+2025,conf/recsys/WangHJ25,Beyond Visit Trajectories: Enhancing POI Recommendation via LLM-Augmented Text and Image Representations.,3,3,854,2
+2025,conf/recsys/SguerraELM25,Biases in LLM-Generated Musical Taste Profiles for Recommendation.,4,4,855,1
+2025,conf/recsys/ChengHJ25,Collaborative Interest Modeling in Recommender Systems.,3,3,854,2
+2025,conf/recsys/WaterschootTB25,Consistent Explainers or Unreliable Narrators? Understanding LLM-generated Group Recommendations.,3,3,856,0
+2025,conf/recsys/KhrylchenkoBMML25,Correcting the LogQ Correction: Revisiting Sampled Softmax for Large-Scale Retrieval.,5,10,856,0
+2025,conf/recsys/Jeunen25,Counterfactual Inference under Thompson Sampling.,1,0,856,0
+2025,conf/recsys/LiHIB25,D-RDW: Diversity-Driven Random Walks for News Recommender Systems.,4,5,856,0
+2025,conf/recsys/NinomiyaSMSNMSO25,Determinants of Users' Chance-Seeking Behavior in Search-Based Recommendation.,8,28,856,0
+2025,conf/recsys/Liu0MG25,Disentangling User and Item Sequence Patterns in Sequential Recommendation Data Sets.,4,3,856,0
+2025,conf/recsys/AttimonelliBPJS25,Do We Really Need Specialization? Evaluating Generalist Text Embeddings for Zero-Shot Recommendation and Search.,6,12,839,17
+2025,conf/recsys/HillNS25,Emotion Vector-Based Fine-Tuning of Large Language Models for Age-Aware Teenage Book Recommendations.,3,3,856,0
+2025,conf/recsys/NiuZ0DSR25,Estimating Quantum Execution Requirements for Feature Selection in Recommender Systems Using Extreme Value Theory.,6,15,856,0
+2025,conf/recsys/ForsterKHTK25,Exploring the Effect of Context-Awareness and Popularity Calibration on Popularity Bias in POI Recommendations.,5,10,852,4
+2025,conf/recsys/Vlachou25,Failure Prediction in Conversational Recommendation Systems.,1,0,856,0
+2025,conf/recsys/NonnemakerISL25,Feedback-Driven Gradual Discovery for Expanding Musical Preferences.,4,6,856,0
+2025,conf/recsys/JhaTP25,HiDePCC: A Novel Dual-Pronged Untargeted Attack on Federated Recommendation via Gradient Perturbation and Cluster Crafting.,3,3,856,0
+2025,conf/recsys/MelchiorreEMEHM25,Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation.,7,17,829,27
+2025,conf/recsys/HadarEFSHF25,Large Scale E-Commerce Model for Learning and Analyzing Long-Term User Preferences.,6,15,856,0
+2025,conf/recsys/PembekFKV25,Let It Go? Not Quite: Addressing Item Cold Start in Sequential Recommendations with Content-Based Initialization.,4,3,856,0
+2025,conf/recsys/PenzTS25,Mitigating Latent User Biases in Pre-trained VAE Recommendation Models via On-demand Input Space Transformation.,3,2,855,1
+2025,conf/recsys/DuUT25,"Not Just What, But When: Integrating Irregular Intervals to LLM for Sequential Recommendation.",3,2,856,0
+2025,conf/recsys/VandenbrouckeMM25,Not One News Recommender To Fit Them All: How Different Recommender Strategies Serve Various User Segments.,4,4,855,1
+2025,conf/recsys/MeehanP25,On Inherited Popularity Bias in Cold-Start Item Recommendation.,2,1,856,0
+2025,conf/recsys/NoughabiBZK25,Personalized Persuasion-Aware Explanations in Recommender Systems.,4,6,856,0
+2025,conf/recsys/ShinodaSF25,Popularity‑Bias Vulnerability: Semi‑Supervised Label Inference Attack on Federated Recommender Systems.,3,3,856,0
+2025,conf/recsys/YunCC25,Rethinking Overconfidence in VAEs: Can Label Smoothing Help?,3,3,856,0
+2025,conf/recsys/ZhangY0ZXZY25,SGCL: Unifying Self-Supervised and Supervised Learning for Graph Recommendation.,7,20,856,0
+2025,conf/recsys/RampiselaMRSL25,Stairway to Fairness: Connecting Group and Individual Fairness.,5,9,856,0
+2025,conf/recsys/AlvesJSM25,Towards Personality-Aware Explanations for Music Recommendations Using Generative AI.,4,6,853,3
+2025,conf/recsys/LiuYCF25,TreatRAG: A Framework for Personalized Treatment Recommendation.,4,6,856,0

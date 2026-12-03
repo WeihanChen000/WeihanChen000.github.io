@@ -1,0 +1,527 @@
+entry_year,uid,author,paper_year,key,title,complete,after_omission,loss
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SekiM20,A Method to Anonymize Business Metrics to Publishing Implicit Feedback Datasets.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/LiSLW20,A Ranking Optimization Approach to Latent Linear Critiquing for Conversational Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/0003FR20,Cascading Hybrid Bandits: Online Learning to Rank for Relevance and Diversity.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ZhangZHC20,Content-Collaborative Disentanglement Representation Learning for Enhanced Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/Hansen0MMBTL20,Contextual and Sequential User Embeddings for Large-Scale Music Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/He0LCGLW20,Contextual User Browsing Bandits for Large-Scale Online Mobile Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SchnabelB20,Debiasing Item-to-Item Recommendations With Small Annotated Datasets.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/AridorGS20,Deconstructing the Filter Bubble: User Decision-Making and Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/Saito20,Doubly Robust Estimator for Ranking Metrics with Post-Click Conversions.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/KayaBT20,Ensuring Fairness in Group Recommendations by Rank-Sensitive Balancing of Relevance.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/PenhaS20,Exploiting Performance Estimates for Augmenting Recommendation Ensembles.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/YangLL00Y20,Exploring Clustering of Bandits for Online Recommendation System.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/0008P020,FISSA: Fusing Item Similarity Models with Self-Attention Networks for Sequential Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/KoukiFVCLJ20,From the lab to production: A case study of session-based recommendations in the home-improvement domain.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/AggarwalGSGB20,Goal-driven Command Recommendations for Analysts.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/NeveM20,ImRec: Learning Reciprocal Preferences Using Images.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/Marquez020,In-Store Augmented Reality-Enabled Product Comparison and Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/HuangORH20,Keeping Dataset Biases out of the Simulation: A Debiased Simulator for Reinforcement Learning based Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/LiuLWQCS020,KRED: Knowledge-Aware Document Representation for News Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/He0LCWWYLW20,Learning to Collaborate in Multi-Module Recommendation via Multi-Agent Reinforcement Learning without Communication.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/AfcharH20,Making Neural Networks Interpretable with Attribution: Application to Implicit Signals Prediction.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/RashedJSH20,MultiRec: A Multi-Relational Approach for Unique Item Recommendation in Auction Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/AmekoBCBTB20,Offline Contextual Multi-armed Bandits for Mobile Health Interventions: A Case Study on Emotion Regulation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/CanamaresC20,On Target Item Sampling in Offline Recommender System Evaluation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/TangLZG20,Progressive Layered Extraction (PLE): A Novel Multi-Task Learning (MTL) Model for Personalized Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/LiQJHT20,PURS: Personalized Unexpected Recommender System for Improving User Satisfaction.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/KyriakidiKI20,Recommendations as Graph Explorations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SymeonidisJCGMU20,Recommending the Video to Watch Next: An Offline and Online Evaluation at YOUTV.de.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/MoinsAB20,RecSeats: A Hybrid Convolutional Neural Network Choice Model for Seat Recommendations at Reserved Seating Venues.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/TangWW20,Revisiting Adversarially Learned Injection Attacks Against Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/WuLHS20,SSE-PT: Sequential Recommendation Via Personalized Transformer.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ZhouCPV20,TAFA: Two-headed Attention Fused Autoencoder for Context-Aware Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/KhenissiBN20,Theoretical Modeling of the Iterative Properties of User Discovery in a Collaborative Filtering Recommender System.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/PatroCBG20,Towards Safety and Sustainability: Designing Local Recommendations for Post-pandemic World.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/YuanLHDL20,Unbiased Ad Click Prediction for Position-aware Advertising Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SatoTSO20,Unbiased Learning for the Causal Effect of Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/PenhaH20,"What does BERT know about books, movies and music? Probing BERT for Conversational Recommendation.",0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SchnabelRA20,"""Who doesn't like dinosaurs?"" Finding and Eliciting Richer Preferences for Recommendation.",0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/CinarR20,Adaptive Pointwise-Pairwise Learning-to-Rank for Content-based Personalized Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/MiLF20,ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/BendadaSB20,Carousel Personalization in Music Streaming Apps with Contextual Bandits.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/WangLCB20,Causal Inference for Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/PenaOTHDSL20,Combining Rating and Review Data by Initializing Latent Factor Models with Topic Models for Top-N Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/SantanaMCBSOC20,Contextual Meta-Bandit for Recommender Systems Selection.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/Christakopoulou20,Deconfounding User Satisfaction Estimation from Response Rate Bias.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/GuoKMHSTKD20,Deep Bayesian Bandits: Exploring in Online Personalized Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/TsukudaG20,Explainable Recommendation for Repeat Consumption.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/BarkanFCK20,Explainable Recommendations via Attentive Multi-Persona Collaborative Filtering.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/FerraroJS20,Exploring Longitudinal Effects of Session-based Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/BerndsenSL20,Fit to Run: Personalised Recommendations for Marathon Training.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/GoldenbergABE20,Free Lunch! Retrospective Uplift Modeling for Dynamic Promotions Recommendation within ROI Constraints.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/BarreauC20,History-Augmented Collaborative Filtering for Financial Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ShaoFC20,Improving One-class Recommendation with Multi-tasking on Various Preference Intensities.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/VillaACP20,Interpretable Contextual Team-aware Item Recommendation: Application in Multiplayer Online Battle Arena Games.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/LiuZ20,Long-tail Session-based Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ChoPY20,MEANTIME: Mixture of Attention Mechanisms with Multi-temporal Embeddings for Sequential Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ZhangLXKTGMDPIU20,Model Size Reduction Using Frequency Based Double Hashing for Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/MirvakhabovaFKO20,Performance of Hyperbolic Geometry Models on Top-N Recommendation Tasks.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/MelchiorreZS20,Personality Bias of Music Recommendation Algorithms.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/Feely0LS20,Providing Explainable Race-Time Predictions and Training Plan Recommendations to Marathon Runners.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/DahihandeJPTEV20,Reducing energy waste in households through real-time recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ZhuHZC20,Unbiased Implicit Recommendation and Propensity Estimation via Combinational Joint Learning.,0,0,0
+2020,name:qian zhao,Qian Zhao,2020,conf/recsys/ShandhilyaS20,Using conceptual incongruity as a basis for making recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/KhanFTAA21,A Payload Optimization Method for Federated Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/McInerneyEBRJ21,Accordion: A Trainable Simulator forLong-Term Interactive Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/TomleinPSSMSKHP21,An Audit of Misinformation Filter Bubbles on YouTube: Bubble Bursting and Recent Behavior Changes.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/YueHZM21,Black-Box Attacks on Sequential Recommenders via Data-Free Model Extraction.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/AlvesLK21,Burst-induced Multi-Armed Bandit for Learning Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Balasubramanian21,cDLRM: Look Ahead Caching for Scalable Training of Recommendation Models.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Salha-GalvanHCT21,Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/DamakKN21,Debiased Explainable Pairwise Ranking from Implicit Feedback.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/BianZFYSTLLL21,Denoising User-aware Memory Network for Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/NaritaYY21,Debiased Off-Policy Evaluation for Recommendation Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/SaitoUKMNT21,Evaluating the Robustness of Off-Policy Evaluation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/XianZ0CKMDFK0Z21,EX3: Explainable Attribute-aware Item-set Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/AntogniniF21,Fast Multi-Step Critiquing for VAE-based Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/VillermetPMLR21,Follow the guides: disentangling human and algorithmic curation in online music consumption.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/TranSHM21,Hierarchical Latent Relation Modeling for Collaborative Metric Learning.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/TommaselRG21,I Want to Break Free! Recommending Friends from Outside the Echo Chamber.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Poux-MedardVL21,Information Interactions in Outcome Prediction: Quantification and Interpretation using Stochastic Block Models.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Montazeralghaem21,Large-scale Interactive Conversational Recommendation System using Actor-Critic Framework.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/ZhouL21,Large-Scale Modeling of Mobile User Click Behaviors Using Deep Learning.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/PengPZZ21,Learning an Adaptive Meta Model-Generator for Incrementally Updating Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/JiangLYSHT21,Learning to Represent Human Motives for Goal-directed Web Browsing.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/YangSBD21,Local Factor Models for Large-Scale Inductive Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Wilhelm21,Matrix Factorization for Collaborative Filtering Is Just Solving an Adjoint Latent Dirichlet Allocation Model After All.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/LiuCZDHP021,Mitigating Confounding Bias in Recommendation via Information Bottleneck.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/SteckL21,"Negative Interactions for Improved Collaborative Filtering: Don't go Deeper, go Higher.",0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/SongWWW21,Next-item Recommendations in Short Sessions.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Sato21,Online Evaluation Methods for the Causal Effect of Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/LoYYSHHPIM21,Page-level Optimization of e-Commerce Item Recommendations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/WuMO21,Partially Observable Reinforcement Learning for Dialog-based Interactive Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/JeunenG21,Pessimistic Reward Models for Off-Policy Learning in Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/HorinT21,Privacy Preserving Collaborative Filtering by Distributed Mediation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/SankarWKS21,ProtoCF: Prototypical Collaborative Filtering for Few-shot Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/RappazMA21,Recommendation on Live-Streaming Platforms: Dynamic Availability and Repeat Consumption.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/AmagataH21,Reverse Maximum Inner Product Search: How to efficiently find users who would like to buy my item?,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/RevanurKS21,Semi-Supervised Visual Representation Learning for Fashion Compatibility.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/StarkeAT21,"""Serving Each User"": Supporting Different Eating Goals Through a Multi-List Recommender Interface.",0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Raziperchikolaei21,Shared Neural Item Representations for Completely Cold Start Problem.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/AnelliNSFM21,Sparse Feature Factorization for Recommender Systems with Knowledge Graphs.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/MintoHLH21,Stronger Privacy for Federated Collaborative Filtering With Implicit Feedback.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Donkers021,The Dual Echo Chamber: Modeling Social Media Polarization for Interventional Recommending.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/LiangW21,"The role of preference consistency, defaults and musical expertise in users' exploration behavior in a genre exploration recommender.",0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/PolignanoMGLS21,Together is Better: Hybrid Recommendations Combining Graph Embeddings and Contextualized Word Representations.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/JeunenG21a,Top-K Contextual Bandits with Equity of Exposure.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/ChenLWY21,"Tops, Bottoms, and Shoes: Building Capsule Wardrobes via Cross-Attention Tensor Network.",0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/SalahTL21,Towards Source-Aligned Variational Models for Cross-Domain Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/ParaparR21,Towards Unified Metrics for Accuracy and Diversity for Recommender Systems.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/MoreiraRLAO21,Transformers4Rec: Bridging the Gap between NLP and Sequential / Session-Based Recommendation.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/Wang021,User Bias in Beyond-Accuracy Measurement of Recommendation Algorithms.,0,0,0
+2020,name:qian zhao,Qian Zhao,2021,conf/recsys/ChenWXLSRWC21,Values of User Exploration in Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/KhanFTAA21,A Payload Optimization Method for Federated Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/McInerneyEBRJ21,Accordion: A Trainable Simulator forLong-Term Interactive Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/TomleinPSSMSKHP21,An Audit of Misinformation Filter Bubbles on YouTube: Bubble Bursting and Recent Behavior Changes.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/YueHZM21,Black-Box Attacks on Sequential Recommenders via Data-Free Model Extraction.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/AlvesLK21,Burst-induced Multi-Armed Bandit for Learning Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Balasubramanian21,cDLRM: Look Ahead Caching for Scalable Training of Recommendation Models.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Salha-GalvanHCT21,Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/DamakKN21,Debiased Explainable Pairwise Ranking from Implicit Feedback.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/BianZFYSTLLL21,Denoising User-aware Memory Network for Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/NaritaYY21,Debiased Off-Policy Evaluation for Recommendation Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/SaitoUKMNT21,Evaluating the Robustness of Off-Policy Evaluation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/XianZ0CKMDFK0Z21,EX3: Explainable Attribute-aware Item-set Recommendations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/AntogniniF21,Fast Multi-Step Critiquing for VAE-based Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/VillermetPMLR21,Follow the guides: disentangling human and algorithmic curation in online music consumption.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/TranSHM21,Hierarchical Latent Relation Modeling for Collaborative Metric Learning.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/TommaselRG21,I Want to Break Free! Recommending Friends from Outside the Echo Chamber.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Poux-MedardVL21,Information Interactions in Outcome Prediction: Quantification and Interpretation using Stochastic Block Models.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Montazeralghaem21,Large-scale Interactive Conversational Recommendation System using Actor-Critic Framework.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/ZhouL21,Large-Scale Modeling of Mobile User Click Behaviors Using Deep Learning.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/PengPZZ21,Learning an Adaptive Meta Model-Generator for Incrementally Updating Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/JiangLYSHT21,Learning to Represent Human Motives for Goal-directed Web Browsing.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/YangSBD21,Local Factor Models for Large-Scale Inductive Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Wilhelm21,Matrix Factorization for Collaborative Filtering Is Just Solving an Adjoint Latent Dirichlet Allocation Model After All.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/LiuCZDHP021,Mitigating Confounding Bias in Recommendation via Information Bottleneck.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/SteckL21,"Negative Interactions for Improved Collaborative Filtering: Don't go Deeper, go Higher.",0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/SongWWW21,Next-item Recommendations in Short Sessions.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Sato21,Online Evaluation Methods for the Causal Effect of Recommendations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/LoYYSHHPIM21,Page-level Optimization of e-Commerce Item Recommendations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/WuMO21,Partially Observable Reinforcement Learning for Dialog-based Interactive Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/JeunenG21,Pessimistic Reward Models for Off-Policy Learning in Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/HorinT21,Privacy Preserving Collaborative Filtering by Distributed Mediation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/SankarWKS21,ProtoCF: Prototypical Collaborative Filtering for Few-shot Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/RappazMA21,Recommendation on Live-Streaming Platforms: Dynamic Availability and Repeat Consumption.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/AmagataH21,Reverse Maximum Inner Product Search: How to efficiently find users who would like to buy my item?,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/RevanurKS21,Semi-Supervised Visual Representation Learning for Fashion Compatibility.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/StarkeAT21,"""Serving Each User"": Supporting Different Eating Goals Through a Multi-List Recommender Interface.",0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Raziperchikolaei21,Shared Neural Item Representations for Completely Cold Start Problem.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/AnelliNSFM21,Sparse Feature Factorization for Recommender Systems with Knowledge Graphs.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/MintoHLH21,Stronger Privacy for Federated Collaborative Filtering With Implicit Feedback.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Donkers021,The Dual Echo Chamber: Modeling Social Media Polarization for Interventional Recommending.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/LiangW21,"The role of preference consistency, defaults and musical expertise in users' exploration behavior in a genre exploration recommender.",0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/PolignanoMGLS21,Together is Better: Hybrid Recommendations Combining Graph Embeddings and Contextualized Word Representations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/JeunenG21a,Top-K Contextual Bandits with Equity of Exposure.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/ChenLWY21,"Tops, Bottoms, and Shoes: Building Capsule Wardrobes via Cross-Attention Tensor Network.",0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/SalahTL21,Towards Source-Aligned Variational Models for Cross-Domain Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/ParaparR21,Towards Unified Metrics for Accuracy and Diversity for Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/MoreiraRLAO21,Transformers4Rec: Bridging the Gap between NLP and Sequential / Session-Based Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/Wang021,User Bias in Beyond-Accuracy Measurement of Recommendation Algorithms.,0,0,0
+2021,name:qian zhao,Qian Zhao,2021,conf/recsys/ChenWXLSRWC21,Values of User Exploration in Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/WeiLYLLSW22,A GPU-specialized Inference Parameter Server for Large-Scale Deep Recommendation Models.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/GabboliniB22,A User-Centered Investigation of Personal Music Tours.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ShivaswamyG22,Adversary or Friend? An adversarial Approach to Improving Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/CaiPMYX22,Aspect Re-distribution for Learning Better Item Embeddings in Sequential Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/BroshLSSL22,BRUCE: Bundle Recommendation Using Contextualized item Embeddings.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/HeZ0KDM22,Bundle MCR: Towards Conversational Bundle Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/MaLYYZ22,CAEN: A Hierarchically Attentive Evolution Network for Item-Attribute-Change-Aware Recommendation in the Growing E-commerce Environment.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/RashedES22,Context and Attribute-Aware Sequential Recommendation via Cross-Attention.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/RheeCS22,Countering Popularity Bias by Regularizing Score Differences.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/YueZKSW22,Defending Substitution-Based Profile Pollution Attacks on Sequential Recommenders.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenLPWYLZWY22,Denoising Self-Attentive Sequential Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/PellegriniZM22,Don't recommend the obvious: estimate probability ratios.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/SarkarDSC22,Dual Attentional Higher Order Factorization Machines.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/WangZW22,Dynamic Global Sensitivity for Differentially Private Contextual Bandits.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/NingC0CXB22,EANA: Reducing Privacy Risk on Large-scale Recommendation Models.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/PetrovM22,Effective and Efficient Training for Sequential Recommendation using Recency Sampling.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ParkL22,Exploiting Negative Preference in Content-based Music Recommendation with Contrastive Learning.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/LiangW22,Exploring the longitudinal effects of nudging on users' music genre exploration behavior and listening preferences.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/0001GXZM22,Fairness-aware Federated Matrix Factorization.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/RajapakseL22,Fast and Accurate User Cold-Start Learning Using Monte Carlo Tree Search.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenHNPC022,Global and Personalized Graphs for Heterogeneous Sequential Recommendation by Learning Behavior Transitions and User Intentions.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/AzizAJWBA22,Identifying New Podcasts with High General Appeal Using a Pure Exploration Infinitely-Armed Bandit Strategy.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/BruunML22,Learning Recommendations from User Actions in the Item-poor Insurance Domain.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/KatzBKZ22,Learning to Ride a Buy-Cycle: A Hyper-Convolutional Model for Next Basket Repurchase Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/Bhumika022,MARRS: A Framework for multi-objective risk-aware route recommendation using Multitask-Transformer.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/YangHSZWZ22,Modeling Two-Way Selection Preference for Person-Job Fit.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/LiYHXClZ22,Modeling User Repeat Consumption Behavior for Online Novel Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/0001MO22,Multi-Modal Dialog State Tracking for Interactive Fashion Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenXGJKC22,Off-Policy Actor-critic for Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/MelchiorreRGS22,ProtoMF: Prototype-based Matrix Factorization for Effective and Explainable Recommendations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/VrijenhoekBGOR22,RADio - Rank-Aware Divergence Metrics to Measure Normative Diversity in News Recommendations.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/Geng0FGZ22,"Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt & Predict Paradigm (P5).",0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/Shivaram0S0C22,Reducing Cross-Topic Political Homogenization in Content-Based News Recommendation.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/LiMM22,Self-Supervised Bot Play for Transcript-Free Conversational Recommendation with Rationales.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/HirataAFH22,Solving Diversity-Aware Maximum Inner Product Search Efficiently and Effectively.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenLZHYZY22,TinyKG: Memory-Efficient Training Framework for Knowledge Graph Neural Recommender Systems.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/MaengLMNRW22,Towards Fair Federated Recommendation Learning: Characterizing the Inter-Dependence of System and Data Heterogeneity.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/CurmeiHRH22,Towards Psychologically-Grounded Dynamic Preference Models.,0,0,0
+2021,name:qian zhao,Qian Zhao,2022,conf/recsys/AlmagorH22,"You Say Factorization Machine, I Say Neural Network - It's All in the Activation.",0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/WeiLYLLSW22,A GPU-specialized Inference Parameter Server for Large-Scale Deep Recommendation Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/GabboliniB22,A User-Centered Investigation of Personal Music Tours.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ShivaswamyG22,Adversary or Friend? An adversarial Approach to Improving Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/CaiPMYX22,Aspect Re-distribution for Learning Better Item Embeddings in Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/BroshLSSL22,BRUCE: Bundle Recommendation Using Contextualized item Embeddings.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/HeZ0KDM22,Bundle MCR: Towards Conversational Bundle Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/MaLYYZ22,CAEN: A Hierarchically Attentive Evolution Network for Item-Attribute-Change-Aware Recommendation in the Growing E-commerce Environment.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/RashedES22,Context and Attribute-Aware Sequential Recommendation via Cross-Attention.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/RheeCS22,Countering Popularity Bias by Regularizing Score Differences.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/YueZKSW22,Defending Substitution-Based Profile Pollution Attacks on Sequential Recommenders.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenLPWYLZWY22,Denoising Self-Attentive Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/PellegriniZM22,Don't recommend the obvious: estimate probability ratios.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/SarkarDSC22,Dual Attentional Higher Order Factorization Machines.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/WangZW22,Dynamic Global Sensitivity for Differentially Private Contextual Bandits.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/NingC0CXB22,EANA: Reducing Privacy Risk on Large-scale Recommendation Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/PetrovM22,Effective and Efficient Training for Sequential Recommendation using Recency Sampling.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ParkL22,Exploiting Negative Preference in Content-based Music Recommendation with Contrastive Learning.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/LiangW22,Exploring the longitudinal effects of nudging on users' music genre exploration behavior and listening preferences.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/0001GXZM22,Fairness-aware Federated Matrix Factorization.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/RajapakseL22,Fast and Accurate User Cold-Start Learning Using Monte Carlo Tree Search.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenHNPC022,Global and Personalized Graphs for Heterogeneous Sequential Recommendation by Learning Behavior Transitions and User Intentions.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/AzizAJWBA22,Identifying New Podcasts with High General Appeal Using a Pure Exploration Infinitely-Armed Bandit Strategy.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/BruunML22,Learning Recommendations from User Actions in the Item-poor Insurance Domain.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/KatzBKZ22,Learning to Ride a Buy-Cycle: A Hyper-Convolutional Model for Next Basket Repurchase Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/Bhumika022,MARRS: A Framework for multi-objective risk-aware route recommendation using Multitask-Transformer.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/YangHSZWZ22,Modeling Two-Way Selection Preference for Person-Job Fit.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/LiYHXClZ22,Modeling User Repeat Consumption Behavior for Online Novel Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/0001MO22,Multi-Modal Dialog State Tracking for Interactive Fashion Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenXGJKC22,Off-Policy Actor-critic for Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/MelchiorreRGS22,ProtoMF: Prototype-based Matrix Factorization for Effective and Explainable Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/VrijenhoekBGOR22,RADio - Rank-Aware Divergence Metrics to Measure Normative Diversity in News Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/Geng0FGZ22,"Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt & Predict Paradigm (P5).",0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/Shivaram0S0C22,Reducing Cross-Topic Political Homogenization in Content-Based News Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/LiMM22,Self-Supervised Bot Play for Transcript-Free Conversational Recommendation with Rationales.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/HirataAFH22,Solving Diversity-Aware Maximum Inner Product Search Efficiently and Effectively.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/ChenLZHYZY22,TinyKG: Memory-Efficient Training Framework for Knowledge Graph Neural Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/MaengLMNRW22,Towards Fair Federated Recommendation Learning: Characterizing the Inter-Dependence of System and Data Heterogeneity.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/CurmeiHRH22,Towards Psychologically-Grounded Dynamic Preference Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2022,conf/recsys/AlmagorH22,"You Say Factorization Machine, I Say Neural Network - It's All in the Activation.",0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/KnyazevO23,A Lightweight Method for Modeling Confidence in Recommendations with Learned Beta Distributions.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/XuPM23,A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/Chen0LYF0D023,Adversarial Collaborative Filtering for Free.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoZWZPCW23,Alleviating the Long-Tail Problem in Conversational Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoCLHS023,Augmented Negative Sampling for Collaborative Filtering.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/Li00HTL23,AutoOpt: Automatic Hyperparameter Scheduling and Optimization for Deep Click-through Rate Prediction.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/RaoLP023,BVAE: Behavior-aware Variational Autoencoder for Multi-Behavior Multi-Task Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhangYD23,Contrastive Learning with Frequency-Domain Interest Trends for Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/FariasLPRZZ23,Correcting for Interference in Experiments: A Case Study at Douyin.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/WangSDZLLZ23,Data-free Knowledge Distillation for Reusing Recommendation Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LvWJYZD0W023,Deep Situation-Aware Interaction Network for Click-Through Rate Prediction.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SunSSZO23,Disentangling Motives behind Item Consumption and Social Connection for Mutually-enhanced Joint Prediction.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuD0P023,Distribution-based Learnable Filters with Side Information for Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhuW0S23,Domain Disentanglement with Interpolative Data Augmentation for Dual-Target Cross-Domain Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YeL023,DREAM: Decoupled Representation via Extraction Attention Module and Supervised Contrastive Learning for Cross-Domain Sequential Recommender.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhouGXYHKW023,Equivariant Contrastive Learning for Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MaXMCZLZ23,Exploring False Hard Negative Sample in Cross-Domain Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/TomitaTHO23,Fast and Examination-agnostic Reciprocal Recommendation in Matching Markets.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/GongWCZWXW023,Full Index Deep Retrieval: End-to-End User and Item Structures for Cold-start and Long-tail Item Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhengSSZ023,Generative Learning Plan Recommendation for Employees: A Performance-aware Reinforcement Learning Approach.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/0001MO23,Goal-Oriented Multi-Modal Interactive Recommendation with Verbal and Non-Verbal Relevance Feedback.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YangLSDL23,✨ Going Beyond Local: Global Graph-Enhanced Personalized News Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/WangSD0Z23,Gradient Matching for Categorical Data Distillation in CTR Prediction.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/PetrovM23,gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MichielsVLVSG23,How Should We Measure Filter Bubbles? A Regression Model and Evidence for Online News.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/WangXL0W23,Incentivizing Exploration in Linear Contextual Bandits under Information Gap.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/NagrechaLDP23,InTune: Reinforcement Learning-based Data Pipeline Optimization for Deep Recommendation Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MancinoFBMNS23,KGTORe: Tailored Recommendations through Knowledge-aware GNN Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YuanZZWD23,Knowledge-based Multiple Adaptive Spaces Fusion for Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiAYR23,Masked and Swapped Sequence Modeling for Next Novel Basket Recommendation in Grocery Shopping.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/WeiXH23,Multi-Relational Contrastive Learning for Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/CaoYWLPYY23,Multi-task Item-attribute Graph Pre-training for Strict Cold-start Item Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YiWHCWHHCC23,Online Matching: A Real-time Bandit System for Large-scale Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuWLZWY023,Pairwise Intent Graph Embedding Learning for Context-Aware Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhengHZSZ23,Reciprocal Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/XieGZYHKWK23,Rethinking Multi-Interest Learning for Candidate Matching in Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/PeintnerMZ23,SPARE: Shortest Path Global Item Relations for Efficient Session-based Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiZXW23,STAN: Stage-Adaptive Network for Multi-Task Recommendation by Learning User Lifecycle-Based Representation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiWLZWWZFL23,STRec: Sparse Transformer for Sequential Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/TaoHMCLGCH23,Task Aware Feature Extraction Framework for Sequential Dependence Multi-Task Learning.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YangLZZC23,Towards Robust Fairness-aware Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/DingKMPKGDWDW23,Trending Now: Modeling Trend Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/0003LYMZ0ZFD23,Two-sided Calibration for Quality-aware Responsible Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoZXCDW23,Uncovering User Interest from Biased and Noised Watch Time in Video Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/PanGCNSGJL23,Understanding and Modeling Passive-Negative Feedback for Short-video Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuMG23,What We Evaluate When We Evaluate Recommender Systems: Understanding Recommender Systems' Performance using Item Response Theory.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/TangSWGZ023,When Fairness meets Bias: a Debiased Framework for Fairness aware Top-N Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/Jeunen23a,A Probabilistic Position Bias Model for Short-Video Recommendation Feeds.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiHXZF0Z23,ADRNet: A Generalized Collaborative Filtering Framework Combining Clinical and Non-Clinical Data for Adverse Drug Reaction Prediction.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/JaiswalCS23,Using Learnable Physics for Real-Time Exercise Form Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MashayekhiKLB23,ReCon: Reducing Congestion in Job Recommendation using Optimal Transport.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/XuBKLHNZ23,Optimizing Long-term Value for Auction-Based Recommender Systems via On-Policy Reinforcement Learning.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LubosLFT23,Analysis Operations for Constraint-based Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ChaimalasWGCT23,Bootstrapped Personalized Popularity for Cold Start Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/WangLXZ23,Beyond the Sequence: Statistics-Driven Pre-training for Stabilizing Sequential Recommendation Model.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/PandeGP23,Personalized Category Frequency prediction for Buy It Again recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SunXZZLW23,Generative Next-Basket Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YuanWC23,Adversarial Sleeping Bandit Problems with Multiple Plays: Algorithm and Ranking Application.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/AnalytisH23,Collaborative filtering algorithms are prone to mainstream-taste bias.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ChenZLYZH023,Hessian-aware Quantized Node Embeddings for Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SpisakBHPT23,Scalable Approximate NonSymmetric Autoencoder for Collaborative Filtering.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LanZL23,M3REC: A Meta-based Multi-scenario Multi-task Recommendation Framework.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MysoreMZ23,Large Language Model Augmented Narrative Driven Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/RahmaniCW23,Incorporating Time in Sequential Recommendation Models.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LaiCY0C023,Enhancing Transformers without Self-supervised Learning: A Loss Landscape Perspective in Sequential Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/GhiyeBCV23,Adaptive Collaborative Filtering with Personalized Time Decay Functions for Financial Product Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/CurmeiK0S23,Private Matrix Factorization with Public Item Features.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/HeitzLALMB23,Deliberative Diversity for News Recommendations: Operationalization and Experimental User Study.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuZZ023,Co-occurrence Embedding Enhancement for Long-tail Problem in Multi-Interest Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/HaramatyKLLM23,Extended Conversion: Capturing Successful Interactions in Voice Shopping.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/BendadaSHBC23,On the Consistency of Average Embeddings for Item Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/MoscatiWRKLS23,Integrating the ACT-R Framework with Collaborative Filtering for Explainable Sequential Music Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/HidasiC23a,Widespread Flaws in Offline Evaluation of Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SpilloFMMS23,Towards Sustainability-aware Recommender Systems: Analyzing the Trade-off Between Algorithms Performance and Carbon Footprint.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/IonescuHP23,Group Fairness for Content Creators: the Role of Human and Algorithmic Biases under Popularity-based Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/VassoyLK23,Providing Previously Unseen Users Fair Recommendations Using Variational Autoencoders.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/RoyDTLH23,Scalable Deep Q-Learning for Session-Based Slate Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/PrakashJSO23,CR-SoRec: BERT driven Consistency Regularization for Social Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SannerBRWD23,Large Language Models are Competitive Near Cold-start Recommenders for Language- and Item-based Preferences.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ShahoutPSG23,Interface Design to Mitigate Inflation in Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/Ariza-CasabonaS23,Towards Self-Explaining Sequence-Aware Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/DokoupilPB23,Looks Can Be Deceiving: Linking User-Item Interactions and User's Propensity Towards Multi-Objective Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SeverinSKIKM23,Ti-DC-GNN: Incorporating Time-Interval Dual Graphs for Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/AfcharHG23,Of Spiky SVDs and Music Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/HasanB23,Topic-Level Bayesian Surprise and Serendipity for Recommender Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/YiZNC23,Progressive Horizon Learning: Adaptive Long Term Optimization for Personalized Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/VijayaraghavanM23,Stability of Explainable Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/DingXHYGZZL23,Interpretable User Retention Modeling in Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhuR23,Deep Exploration for Recommendation Systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/SguerraTH23,Ex2Vec: Characterizing Users and Items from the Mere Exposure Effect.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/BaoZZWF023,TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/Ma023,Initiative transfer in conversational recommender systems.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/RomanovLAK23,Time-Aware Item Weighting for the Next Basket Recommendations.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhangBZWF023,Is ChatGPT Fair for Recommendation? Evaluating Fairness in Large Language Model Recommendation.,0,0,0
+2022,name:qian zhao,Qian Zhao,2023,conf/recsys/0001ZWMT23,Multiple Connectivity Views for Session-based Recommendation.,0,0,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/KnyazevO23,A Lightweight Method for Modeling Confidence in Recommendations with Learned Beta Distributions.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/XuPM23,A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/Chen0LYF0D023,Adversarial Collaborative Filtering for Free.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoZWZPCW23,Alleviating the Long-Tail Problem in Conversational Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoCLHS023,Augmented Negative Sampling for Collaborative Filtering.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/Li00HTL23,AutoOpt: Automatic Hyperparameter Scheduling and Optimization for Deep Click-through Rate Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/RaoLP023,BVAE: Behavior-aware Variational Autoencoder for Multi-Behavior Multi-Task Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhangYD23,Contrastive Learning with Frequency-Domain Interest Trends for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/FariasLPRZZ23,Correcting for Interference in Experiments: A Case Study at Douyin.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/WangSDZLLZ23,Data-free Knowledge Distillation for Reusing Recommendation Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LvWJYZD0W023,Deep Situation-Aware Interaction Network for Click-Through Rate Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SunSSZO23,Disentangling Motives behind Item Consumption and Social Connection for Mutually-enhanced Joint Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuD0P023,Distribution-based Learnable Filters with Side Information for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhuW0S23,Domain Disentanglement with Interpolative Data Augmentation for Dual-Target Cross-Domain Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YeL023,DREAM: Decoupled Representation via Extraction Attention Module and Supervised Contrastive Learning for Cross-Domain Sequential Recommender.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhouGXYHKW023,Equivariant Contrastive Learning for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MaXMCZLZ23,Exploring False Hard Negative Sample in Cross-Domain Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/TomitaTHO23,Fast and Examination-agnostic Reciprocal Recommendation in Matching Markets.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/GongWCZWXW023,Full Index Deep Retrieval: End-to-End User and Item Structures for Cold-start and Long-tail Item Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhengSSZ023,Generative Learning Plan Recommendation for Employees: A Performance-aware Reinforcement Learning Approach.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/0001MO23,Goal-Oriented Multi-Modal Interactive Recommendation with Verbal and Non-Verbal Relevance Feedback.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YangLSDL23,✨ Going Beyond Local: Global Graph-Enhanced Personalized News Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/WangSD0Z23,Gradient Matching for Categorical Data Distillation in CTR Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/PetrovM23,gSASRec: Reducing Overconfidence in Sequential Recommendation Trained with Negative Sampling.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MichielsVLVSG23,How Should We Measure Filter Bubbles? A Regression Model and Evidence for Online News.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/WangXL0W23,Incentivizing Exploration in Linear Contextual Bandits under Information Gap.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/NagrechaLDP23,InTune: Reinforcement Learning-based Data Pipeline Optimization for Deep Recommendation Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MancinoFBMNS23,KGTORe: Tailored Recommendations through Knowledge-aware GNN Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YuanZZWD23,Knowledge-based Multiple Adaptive Spaces Fusion for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiAYR23,Masked and Swapped Sequence Modeling for Next Novel Basket Recommendation in Grocery Shopping.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/WeiXH23,Multi-Relational Contrastive Learning for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/CaoYWLPYY23,Multi-task Item-attribute Graph Pre-training for Strict Cold-start Item Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YiWHCWHHCC23,Online Matching: A Real-time Bandit System for Large-scale Recommendations.,1683,0,1683
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuWLZWY023,Pairwise Intent Graph Embedding Learning for Context-Aware Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhengHZSZ23,Reciprocal Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/XieGZYHKWK23,Rethinking Multi-Interest Learning for Candidate Matching in Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/PeintnerMZ23,SPARE: Shortest Path Global Item Relations for Efficient Session-based Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiZXW23,STAN: Stage-Adaptive Network for Multi-Task Recommendation by Learning User Lifecycle-Based Representation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiWLZWWZFL23,STRec: Sparse Transformer for Sequential Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/TaoHMCLGCH23,Task Aware Feature Extraction Framework for Sequential Dependence Multi-Task Learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YangLZZC23,Towards Robust Fairness-aware Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/DingKMPKGDWDW23,Trending Now: Modeling Trend Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/0003LYMZ0ZFD23,Two-sided Calibration for Quality-aware Responsible Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhaoZXCDW23,Uncovering User Interest from Biased and Noised Watch Time in Video Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/PanGCNSGJL23,Understanding and Modeling Passive-Negative Feedback for Short-video Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuMG23,What We Evaluate When We Evaluate Recommender Systems: Understanding Recommender Systems' Performance using Item Response Theory.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/TangSWGZ023,When Fairness meets Bias: a Debiased Framework for Fairness aware Top-N Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/Jeunen23a,A Probabilistic Position Bias Model for Short-Video Recommendation Feeds.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiHXZF0Z23,ADRNet: A Generalized Collaborative Filtering Framework Combining Clinical and Non-Clinical Data for Adverse Drug Reaction Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/JaiswalCS23,Using Learnable Physics for Real-Time Exercise Form Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MashayekhiKLB23,ReCon: Reducing Congestion in Job Recommendation using Optimal Transport.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/XuBKLHNZ23,Optimizing Long-term Value for Auction-Based Recommender Systems via On-Policy Reinforcement Learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LubosLFT23,Analysis Operations for Constraint-based Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ChaimalasWGCT23,Bootstrapped Personalized Popularity for Cold Start Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/WangLXZ23,Beyond the Sequence: Statistics-Driven Pre-training for Stabilizing Sequential Recommendation Model.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/PandeGP23,Personalized Category Frequency prediction for Buy It Again recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SunXZZLW23,Generative Next-Basket Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YuanWC23,Adversarial Sleeping Bandit Problems with Multiple Plays: Algorithm and Ranking Application.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/AnalytisH23,Collaborative filtering algorithms are prone to mainstream-taste bias.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ChenZLYZH023,Hessian-aware Quantized Node Embeddings for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SpisakBHPT23,Scalable Approximate NonSymmetric Autoencoder for Collaborative Filtering.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LanZL23,M3REC: A Meta-based Multi-scenario Multi-task Recommendation Framework.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MysoreMZ23,Large Language Model Augmented Narrative Driven Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/RahmaniCW23,Incorporating Time in Sequential Recommendation Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LaiCY0C023,Enhancing Transformers without Self-supervised Learning: A Loss Landscape Perspective in Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/GhiyeBCV23,Adaptive Collaborative Filtering with Personalized Time Decay Functions for Financial Product Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/CurmeiK0S23,Private Matrix Factorization with Public Item Features.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/HeitzLALMB23,Deliberative Diversity for News Recommendations: Operationalization and Experimental User Study.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/LiuZZ023,Co-occurrence Embedding Enhancement for Long-tail Problem in Multi-Interest Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/HaramatyKLLM23,Extended Conversion: Capturing Successful Interactions in Voice Shopping.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/BendadaSHBC23,On the Consistency of Average Embeddings for Item Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/MoscatiWRKLS23,Integrating the ACT-R Framework with Collaborative Filtering for Explainable Sequential Music Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/HidasiC23a,Widespread Flaws in Offline Evaluation of Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SpilloFMMS23,Towards Sustainability-aware Recommender Systems: Analyzing the Trade-off Between Algorithms Performance and Carbon Footprint.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/IonescuHP23,Group Fairness for Content Creators: the Role of Human and Algorithmic Biases under Popularity-based Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/VassoyLK23,Providing Previously Unseen Users Fair Recommendations Using Variational Autoencoders.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/RoyDTLH23,Scalable Deep Q-Learning for Session-Based Slate Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/PrakashJSO23,CR-SoRec: BERT driven Consistency Regularization for Social Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SannerBRWD23,Large Language Models are Competitive Near Cold-start Recommenders for Language- and Item-based Preferences.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ShahoutPSG23,Interface Design to Mitigate Inflation in Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/Ariza-CasabonaS23,Towards Self-Explaining Sequence-Aware Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/DokoupilPB23,Looks Can Be Deceiving: Linking User-Item Interactions and User's Propensity Towards Multi-Objective Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SeverinSKIKM23,Ti-DC-GNN: Incorporating Time-Interval Dual Graphs for Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/AfcharHG23,Of Spiky SVDs and Music Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/HasanB23,Topic-Level Bayesian Surprise and Serendipity for Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/YiZNC23,Progressive Horizon Learning: Adaptive Long Term Optimization for Personalized Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/VijayaraghavanM23,Stability of Explainable Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/DingXHYGZZL23,Interpretable User Retention Modeling in Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhuR23,Deep Exploration for Recommendation Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/SguerraTH23,Ex2Vec: Characterizing Users and Items from the Mere Exposure Effect.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/BaoZZWF023,TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/Ma023,Initiative transfer in conversational recommender systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/RomanovLAK23,Time-Aware Item Weighting for the Next Basket Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/ZhangBZWF023,Is ChatGPT Fair for Recommendation? Evaluating Fairness in Large Language Model Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2023,conf/recsys/0001ZWMT23,Multiple Connectivity Views for Session-based Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ChenSJCZLLG024,A Multi-modal Modeling Framework for Cold-start Short-video Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/GanhorMHNS24,A Multimodal Single-Branch Embedding Network for Recommendation in Cold-Start and Missing Modality Scenarios.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WangRS24,A Pre-trained Zero-shot Sequential Recommendation Framework via Popularity Dynamics.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YiO24,A Unified Graph Transformer for Overcoming Isolations in Multi-modal Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WuCTZ0S24,Accelerating the Surrogate Retraining for Poisoning Attacks against Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YangYZXPLW0Y24,Adaptive Fusion of Multi-View for Graph Contrastive Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YangCZZDGZDT24,AIE: Auction Information Enhanced Framework for CTR Prediction in Online Advertising.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/AustinKTS24,Bayesian Optimization with LLM-Based Acquisition Functions for Natural Language Preference Elicitation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Balasubramanian24,Biased User History Synthesis for Personalized Long-Tail Item Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/PenhaVPNB24,Bridging Search and Recommendation in Generative Retrieval: Does One Task Help the Other?,1683,0,1683
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiZAYVKH24,CALRec: Contrastive Alignment of Generative LLMs for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YuZY24,ConFit: Improving Resume-Job Matching using Data Augmentation and Contrastive Learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SamraFVGV24,Cross-Domain Latent Factors Sharing via Implicit Matrix Factorization.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhaoS24,Discerning Canonical User Representation for Cross-Domain Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/CuiLWWTWWC24,Distillation Matters: Empowering Sequential Recommenders to Match the Performance of Large Language Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Zhang00GZZG0Y24,DNS-Rec: Data-aware Neural Architecture Search for Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiLP024,Dynamic Stage-aware User Interest Learning for Heterogeneous Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ShimizuTKKNS24,Effective Off-Policy Evaluation and Learning in Contextual Combinatorial Bandits.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiuZKSZLZLW24,Embedding Optimization for Training Large-scale Deep Learning Recommendation Systems with EMBark.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SunYLW0024,End-to-End Cost-Effective Incentive Recommendation under Budget Constraint with Uplift Modeling.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/TomitaY24,Fair Reciprocal Recommendation in Matching Markets.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiuFGL24,FairCRS: Towards User-oriented Fairness in Conversational Recommendation Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/DingZFSLZ24,FedLoCA: Low-Rank Coordinated Adaptation with Knowledge Decoupling for Federated Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WangLLCZT0024,FLIP: Fine-grained Alignment between ID-based Models and Pretrained Language Models for CTR Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ChenZY24,Improving Adversarial Robustness for Recommendation Model via Cross-Domain Distributional Adversarial Training.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhangCW0SC24,Improving the Shortest Plank: Vulnerability-Aware Adversarial Training for Robust Recommender System.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/GuoYWLYPC24,Information-Controllable Graph Contrastive Learning for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/PetruzzelliMLRG24,Instructing and Prompting Large Language Models for Explainable Cross-domain Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WanYXJL024,LARR: Large Language Model Aided Real-time Scene Recommendation with Semantic Understanding.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ShtoffVHSRB24,Low Rank Field-Weighted Factorization Machines for Low Latency Item Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/MonteilVLMH24,MARec: Metadata Alignment for cold-start Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YangGGYYCNZ24,MLoRA: Multi-Domain Low-Rank Adaptive Network for CTR Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/JiangLC0ZLJ0Z24,MMGCL: Meta Knowledge-Enhanced Multi-view Graph Contrastive Learning for Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/JeunenMPAVSU24,Multi-Objective Recommendation via Multivariate Policy Learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/DongHS24,Not All Videos Become Outdated: Short-Video Recommendation by Learning to Deconfound Release Interval Bias.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/0001JOR24,Optimal Baseline Corrections for Off-Policy Contextual Bandits.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/JiangC0WJZLJB24,Prompt Tuning for Item Cold-start Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/UngruhDVPH24,Putting Popularity Bias Mitigation to the Test: A User-Centric Evaluation in Music Recommenders.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiuJSWDXTZL24,Ranking-Aware Unbiased Post-Click Conversion Rate Estimation via AUC Optimization on Entire Exposure Space.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/TianHGCZYL0ZC24,ReLand: Integrating Large Language Models' Insights into Industrial Recommenders via a Controllable Reasoning Pool.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/DangLYGJ0Z24,Repeated Padding for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiSMSZ24,"Right Tool, Right Job: Recommendation for Repeat and Exploration Consumption in Food Delivery.",1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SuCWWZZWG24,RPAF: A Reinforcement Prediction-Allocation Framework for Cache Allocation in Large-Scale Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/MezentsevGOF24,Scalable Cross-Entropy Loss for Sequential Recommendations with Large Item Catalogs.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhangHLCZW24,Scaling Law of Large Sequential Recommendation Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiZLTZZ24,Scene-wise Adaptive Network for Dynamic Cold-start Scenes Optimization in CTR Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WangX0GCX24,SeCor: Aligning Semantic and Collaborative Representations by Large Language Models for Next-Point-of-Interest Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/QuXXKS24,The Elephant in the Room: Rethinking the Usage of Pre-trained Language Model in Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/BesbesKK24,The Fault in Our Recommendations: On the Perils of Optimizing the Measurable.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/PauwG24,The Role of Unknown Interactions in Implicit Matrix Factorization - A Probabilistic View.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/0007QLL024,Touch the Core: Exploring Task Dependence Among Hybrid Targets for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhangXL0RL0KRR24,Towards Empathetic Conversational Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/XiLLCZZCT0024,Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/TranSSH24,Transformers Meet ACT-R: Repeat-Aware and Sequential Listening Session Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ChuaD0WZO24,Unified Denoising Training for Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/YangC24,Unleashing the Retrieval Potential of Large Language Models in Conversational Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhaoCHS024,Unlocking the Hidden Treasures: Enhancing Recommendations with Unlabeled Data.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Huang0WJHDX24,Utilizing Non-click Samples via Semi-supervised Learning for Conversion Rate Prediction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/BorgersenGGS24,A Dataset for Adapting Recommender Systems to the Fashion Rental Economy.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SinghV0KSZHHWTC24,Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Sato24,Calibrating the Predictions for Top-N Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/EntrupEH24,Can Editorial Decisions Impair Journal Recommendations? Analysing the Impact of Journal Characteristics on Recommendation Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/CruzSKC24,CAPRI-FAIR: Integration of Multi-sided Fairness in Contextual POI Recommendation Framework.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/TammA24,Comparative Analysis of Pretrained Audio Representations in Music Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhuJLQD024,CoST: Contrastive Quantization based Semantic Tokenization for Generative Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Kusano24,Data Augmentation using Reverse Prompt for Cost-Efficient Cold-Start Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WangLZCZ0L24,Do Not Wait: Learning Re-Ranking Model Without User Feedback At Serving Time in E-Commerce.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/KlenitskiyVPV24,Does It Look Sequential? An Analysis of Datasets for Evaluation of Sequential Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/PetrovMT24,Efficient Inference of Sub-Item Id-based Sequential Recommendation Models with Millions of Items.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ZhangSWCLAJLZPY24,EmbSum: Leveraging the Summarization Capabilities of Large Language Models for Content-Based Recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SeshadriSK24,Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/JametMSV24,Evaluation and simplification of text difficulty using LLMs in the context of recommending texts in French to facilitate language learning.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Tommasel24,Fairness Matters: A look at LLM-generated group recommendations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/AliQ0MK024,GLAMOR: Graph-based LAnguage MOdel embedding for citation Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/VandenbrouckeS24,It's (not) all about that CTR: A Multi-Stakeholder Perspective on News Recommender Metrics.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/FerraroE024,"It's Not You, It's Me: The Impact of Choice Models and Ranking Strategies on Gender Imbalance in Music Recommendation.",1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/MengYO24,Knowledge-Enhanced Multi-Behaviour Contrastive Learning for Effective Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WuCS0WH24,Learned Ranking Function: From Short-term Behavior Predictions to Long-term User Satisfaction.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/WangLLMWGZHBBCC24,LLMs for User Interest Exploration in Large-scale Recommendation Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/DuncanKBM24,MAWI Rec: Leveraging Severe Weather Data in Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiZFLLH24,MODEM: Decoupling User Behavior for Shared-Account Video Recommendations on Large Screen Devices.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ElsayedRS24,Multi-Behavioral Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/XieWJHSJLKM24,Neighborhood-Based Collaborative Filtering for Conversational Recommendation.,1683,0,1683
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LesotaGWKS24,"Oh, Behave! Country Representation Dynamics Created by Feedback Loops in Music Recommender Systems.",1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SpisakBHP24,On Interpretability of Linear Autoencoders.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Raziperchikolaei24,One-class recommendation systems with the hinge pairwise distance loss and orthogonal representations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LiuLL24,Pay Attention to Attention for Sequential Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Merinov024,Positive-Sum Impact of Multistakeholder Recommender Systems for Urban Tourism Promotion and User Utility.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/XuLWCZW24,Promoting Two-sided Fairness with Adaptive Weights for Providers and Customers in Recommendation.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/PetruzzelliMCTS24,Recommending Healthy and Sustainable Meals exploiting Food Retrieval and Large Language Models.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/Feely0LS24,Recommending Personalised Targeted Training Adjustments for Marathon Runners.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/LeeKS24,"Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation.",1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/FrolovMMO24,Self-Attentive Sequential Recommendations with Hyperbolic Representations.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/ThorburnPV24,Societal Sorting as a Systemic Risk of Recommenders.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/AridorGKKK24,The MovieLens Beliefs Dataset: Collecting Pre-Choice Data for Online Recommender Systems.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/SpilloFMMS24,Towards Green Recommender Systems: Investigating the Impact of Data Reduction on Carbon Footprint and Algorithm Performances.,1683,1683,0
+2023,name:qian zhao,Qian Zhao,2024,conf/recsys/JeunenU24,Δ-OPE: Off-Policy Estimation with Pairs of Policies.,1683,1683,0

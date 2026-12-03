@@ -1,0 +1,9 @@
+﻿group,pattern,n
+A,both,5
+A,entirely_changed_peers_only,4
+A,no_return,323
+A,repeat_peers_only,46
+B,both,3
+B,entirely_changed_peers_only,13
+B,no_return,347
+B,repeat_peers_only,20

@@ -1,0 +1,65 @@
+﻿scenario,assignment,newcomers,returning,raw_gap_pp
+1,unresolved:conf/recsys/SeoHYL17/hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,764,92,5.298684922870281
+2,unresolved:conf/recsys/SeoHYL17/hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-7,763,92,5.337364298474645
+3,unresolved:conf/recsys/SeoHYL17/hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-45,763,92,6.07022607022607
+4,unresolved:conf/recsys/SeoHYL17/hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|other:hao yang,764,92,5.298684922870281
+5,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-7|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,92,5.337364298474645
+6,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-7|dblp:54/4089-7,762,92,5.376247786879035
+7,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-7|dblp:54/4089-45,762,92,6.109457671957672
+8,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-7|other:hao yang,763,92,5.337364298474645
+9,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-45|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,92,6.07022607022607
+10,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-45|dblp:54/4089-7,762,92,6.109457671957672
+11,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-45|dblp:54/4089-45,762,92,6.109457671957672
+12,unresolved:conf/recsys/SeoHYL17/hao yang|dblp:54/4089-45|other:hao yang,763,92,6.07022607022607
+13,unresolved:conf/recsys/SeoHYL17/hao yang|other:hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,764,92,5.298684922870281
+14,unresolved:conf/recsys/SeoHYL17/hao yang|other:hao yang|dblp:54/4089-7,763,92,5.337364298474645
+15,unresolved:conf/recsys/SeoHYL17/hao yang|other:hao yang|dblp:54/4089-45,763,92,6.07022607022607
+16,unresolved:conf/recsys/SeoHYL17/hao yang|other:hao yang|other:hao yang,763,93,5.6005221932114875
+17,dblp:54/4089-7|unresolved:conf/recsys/ChenLWY21/hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,91,5.074206403737805
+18,dblp:54/4089-7|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-7,762,91,5.11239554413497
+19,dblp:54/4089-7|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-45,762,91,5.849041005291006
+20,dblp:54/4089-7|unresolved:conf/recsys/ChenLWY21/hao yang|other:hao yang,763,91,5.074206403737805
+21,dblp:54/4089-7|dblp:54/4089-7|unresolved:conf/recsys/ChenLZHYZY22/hao yang,762,91,5.11239554413497
+22,dblp:54/4089-7|dblp:54/4089-7|dblp:54/4089-7,761,91,5.150786743476038
+23,dblp:54/4089-7|dblp:54/4089-7|dblp:54/4089-45,761,91,5.8877975327061485
+24,dblp:54/4089-7|dblp:54/4089-7|other:hao yang,762,91,5.11239554413497
+25,dblp:54/4089-7|dblp:54/4089-45|unresolved:conf/recsys/ChenLZHYZY22/hao yang,762,91,5.849041005291006
+26,dblp:54/4089-7|dblp:54/4089-45|dblp:54/4089-7,761,91,5.8877975327061485
+27,dblp:54/4089-7|dblp:54/4089-45|dblp:54/4089-45,761,91,5.8877975327061485
+28,dblp:54/4089-7|dblp:54/4089-45|other:hao yang,762,91,5.849041005291006
+29,dblp:54/4089-7|other:hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,91,5.074206403737805
+30,dblp:54/4089-7|other:hao yang|dblp:54/4089-7,762,91,5.11239554413497
+31,dblp:54/4089-7|other:hao yang|dblp:54/4089-45,762,91,5.849041005291006
+32,dblp:54/4089-7|other:hao yang|other:hao yang,762,92,5.376247786879035
+33,dblp:54/4089-45|unresolved:conf/recsys/ChenLWY21/hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,91,5.81048581048581
+34,dblp:54/4089-45|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-7,762,91,5.849041005291006
+35,dblp:54/4089-45|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-45,762,91,5.849041005291006
+36,dblp:54/4089-45|unresolved:conf/recsys/ChenLWY21/hao yang|other:hao yang,763,91,5.81048581048581
+37,dblp:54/4089-45|dblp:54/4089-7|unresolved:conf/recsys/ChenLZHYZY22/hao yang,762,91,5.849041005291006
+38,dblp:54/4089-45|dblp:54/4089-7|dblp:54/4089-7,761,91,5.8877975327061485
+39,dblp:54/4089-45|dblp:54/4089-7|dblp:54/4089-45,761,91,5.8877975327061485
+40,dblp:54/4089-45|dblp:54/4089-7|other:hao yang,762,91,5.849041005291006
+41,dblp:54/4089-45|dblp:54/4089-45|unresolved:conf/recsys/ChenLZHYZY22/hao yang,762,91,5.849041005291006
+42,dblp:54/4089-45|dblp:54/4089-45|dblp:54/4089-7,761,91,5.8877975327061485
+43,dblp:54/4089-45|dblp:54/4089-45|dblp:54/4089-45,761,91,5.8877975327061485
+44,dblp:54/4089-45|dblp:54/4089-45|other:hao yang,762,91,5.849041005291006
+45,dblp:54/4089-45|other:hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,91,5.81048581048581
+46,dblp:54/4089-45|other:hao yang|dblp:54/4089-7,762,91,5.849041005291006
+47,dblp:54/4089-45|other:hao yang|dblp:54/4089-45,762,91,5.849041005291006
+48,dblp:54/4089-45|other:hao yang|other:hao yang,762,92,6.109457671957672
+49,other:hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,764,92,5.298684922870281
+50,other:hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-7,763,92,5.337364298474645
+51,other:hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|dblp:54/4089-45,763,92,6.07022607022607
+52,other:hao yang|unresolved:conf/recsys/ChenLWY21/hao yang|other:hao yang,763,92,5.337364298474645
+53,other:hao yang|dblp:54/4089-7|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,92,5.337364298474645
+54,other:hao yang|dblp:54/4089-7|dblp:54/4089-7,762,92,5.376247786879035
+55,other:hao yang|dblp:54/4089-7|dblp:54/4089-45,762,92,6.109457671957672
+56,other:hao yang|dblp:54/4089-7|other:hao yang,762,92,5.376247786879035
+57,other:hao yang|dblp:54/4089-45|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,92,6.07022607022607
+58,other:hao yang|dblp:54/4089-45|dblp:54/4089-7,762,92,6.109457671957672
+59,other:hao yang|dblp:54/4089-45|dblp:54/4089-45,762,92,6.109457671957672
+60,other:hao yang|dblp:54/4089-45|other:hao yang,762,92,6.109457671957672
+61,other:hao yang|other:hao yang|unresolved:conf/recsys/ChenLZHYZY22/hao yang,763,92,5.337364298474645
+62,other:hao yang|other:hao yang|dblp:54/4089-7,762,92,5.376247786879035
+63,other:hao yang|other:hao yang|dblp:54/4089-45,762,92,6.109457671957672
+64,other:hao yang|other:hao yang|other:hao yang,762,92,5.376247786879035

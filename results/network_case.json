@@ -1,0 +1,22 @@
+{
+  "key": "conf/recsys/MysoreMZ23",
+  "title": "Large Language Model Augmented Narrative Driven Recommendations.",
+  "members": [
+    {
+      "author": "Sheshera Mysore",
+      "role": "new",
+      "community_id": null
+    },
+    {
+      "author": "Andrew McCallum",
+      "role": "returning coauthor",
+      "community_id": 26
+    },
+    {
+      "author": "Hamed Zamani",
+      "role": "returning coauthor",
+      "community_id": 66
+    }
+  ],
+  "plot_selection": "Smallest qualifying 2023 team, tie broken by paper key. Up to two historical neighbors per prior coauthor."
+}

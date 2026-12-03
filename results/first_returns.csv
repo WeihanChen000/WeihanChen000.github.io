@@ -1,0 +1,762 @@
+uid,cohort,group,years_observed,first_lag,first_team,first_papers,published_y1,published_y2
+orcid:0000-0002-2101-1484,2020,A,5,,no_observed_return,,0,0
+name:hanze li,2020,A,5,,no_observed_return,,0,0
+name:chang li,2020,A,5,,no_observed_return,,0,0
+name:haoyun feng,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-3990-4774,2020,A,5,,no_observed_return,,0,0
+name:yun he,2020,A,5,,no_observed_return,,0,0
+name:casper hansen,2020,A,5,,no_observed_return,,0,0
+name:christian hansen,2020,A,5,,no_observed_return,,0,0
+name:lucas maystre,2020,A,5,,no_observed_return,,0,0
+name:brian brost,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-8718-3844,2020,A,5,5,all_retain,conf/recsys/TomasiFCKLD25,0,0
+orcid:0000-0002-3531-3096,2020,A,5,5,all_retain,conf/recsys/TomasiFCKLD25,0,0
+orcid:0000-0002-7700-2341,2020,B,5,,no_observed_return,,0,0
+name:bo an,2020,B,5,,no_observed_return,,0,0
+name:yanghua li,2020,B,5,,no_observed_return,,0,0
+name:haikai chen,2020,B,5,,no_observed_return,,0,0
+name:qingyu guo,2020,B,5,,no_observed_return,,0,0
+name:xin li,2020,B,5,,no_observed_return,,0,0
+name:zhirong wang,2020,B,5,,no_observed_return,,0,0
+name:tobias schnabel,2020,B,5,1,all_retain,conf/recsys/YangSBD21,1,0
+name:paul n. bennett,2020,B,5,1,all_retain,conf/recsys/YangSBD21,1,0
+orcid:0000-0003-3109-4241,2020,B,5,4,all_retain,conf/recsys/AridorGKKK24,0,0
+orcid:0000-0002-8586-6078,2020,B,5,4,all_retain,conf/recsys/AridorGKKK24,0,0
+name:shan sikdar,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0003-4357-5835,2020,B,5,1,none_retain,conf/recsys/SaitoUKMNT21,1,0
+name:liu yang,2020,B,5,,no_observed_return,,0,0
+name:bo liu,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0001-5471-500X,2020,B,5,3,none_retain,conf/recsys/DingXHYGZZL23|conf/recsys/MaXMCZLZ23|conf/recsys/SunXZZLW23,0,0
+name:feng xia,2020,B,5,,no_observed_return,,0,0
+name:kai chen,2020,B,5,,no_observed_return,,0,0
+name:qiang yang,2020,B,5,,no_observed_return,,0,0
+name:jing lin,2020,A,5,,no_observed_return,,0,0
+name:xiquan cui,2020,A,5,,no_observed_return,,0,0
+name:edo liberty,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0003-3918-6925,2020,A,5,2,all_retain,conf/recsys/WangZW22,0,1
+name:qingyun wu,2020,A,5,,no_observed_return,,0,0
+name:shubham chopra,2020,A,5,,no_observed_return,,0,0
+name:abhinav khaitan,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-6524-9195,2020,A,5,2,all_retain,conf/recsys/WangZW22,0,1
+name:samarth aggarwal,2020,B,5,,no_observed_return,,0,0
+name:rohin garg,2020,B,5,,no_observed_return,,0,0
+name:abhilasha sancheti,2020,B,5,,no_observed_return,,0,0
+name:bhanu prakash reddy guda,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0003-0220-1837,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-7708-3110,2020,A,5,,no_observed_return,,0,0
+name:jesús omar álvarez márquez,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0001-9273-9037,2020,A,5,5,all_retain,conf/recsys/Zhao0LW0R25,0,0
+orcid:0000-0002-0458-9233,2020,A,5,3,none_retain,conf/recsys/KnyazevO23,0,0
+name:herke van hoof,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-5403-3700,2020,B,5,,no_observed_return,,0,0
+name:jianxun lian,2020,B,5,,no_observed_return,,0,0
+name:shiyin wang,2020,B,5,,no_observed_return,,0,0
+name:ying qiao,2020,B,5,,no_observed_return,,0,0
+name:jiun-hung chen,2020,B,5,,no_observed_return,,0,0
+name:guangzhong sun,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-8608-8482,2020,B,5,,no_observed_return,,0,0
+name:rundong wang,2020,B,5,,no_observed_return,,0,0
+name:xinrun wang,2020,B,5,,no_observed_return,,0,0
+name:runsheng yu,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-4315-1461,2020,B,5,3,all_retain,conf/recsys/AfcharHG23,0,0
+orcid:0000-0001-8158-5562,2020,B,5,1,none_retain,conf/recsys/Salha-GalvanHCT21|conf/recsys/TranSHM21,1,0
+name:shayan jawed,2020,A,5,,no_observed_return,,0,0
+name:andre hintsches,2020,A,5,,no_observed_return,,0,0
+name:mawulolo k. ameko,2020,B,5,,no_observed_return,,0,0
+name:miranda l. beltzer,2020,B,5,,no_observed_return,,0,0
+name:lihua cai,2020,B,5,,no_observed_return,,0,0
+name:mehdi boukhechba,2020,B,5,,no_observed_return,,0,0
+name:bethany a. teachman,2020,B,5,,no_observed_return,,0,0
+name:laura e. barnes,2020,B,5,,no_observed_return,,0,0
+name:hongyan tang,2020,B,5,,no_observed_return,,0,0
+name:junning liu,2020,B,5,,no_observed_return,,0,0
+name:ming zhao,2020,B,5,,no_observed_return,,0,0
+name:xudong gong,2020,B,5,,no_observed_return,,0,0
+name:maofei que,2020,A,5,,no_observed_return,,0,0
+name:zhichao jiang,2020,A,5,,no_observed_return,,0,0
+orcid:0009-0006-1274-7111,2020,A,5,5,none_retain,conf/recsys/ZhaoMCZY025,0,0
+name:marialena kyriakidi,2020,B,5,,no_observed_return,,0,0
+name:georgia koutrika,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-1705-8247,2020,B,5,,no_observed_return,,0,0
+name:andrea janes,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-1053-1783,2020,A,5,,no_observed_return,,0,0
+name:philip giuliani,2020,A,5,,no_observed_return,,0,0
+name:daniel morandini,2020,A,5,,no_observed_return,,0,0
+name:andreas unterhuber,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0003-1905-7472,2020,A,5,3,none_retain,conf/recsys/YuanWC23,0,0
+name:théo moins,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-9876-2921,2020,B,5,,no_observed_return,,0,0
+name:simon j. blanchard,2020,B,5,,no_observed_return,,0,0
+name:jiaxi tang,2020,A,5,,no_observed_return,,0,0
+name:ke wang,2020,A,5,,no_observed_return,,0,0
+name:liwei wu,2020,B,5,,no_observed_return,,0,0
+name:shuqing li,2020,B,5,,no_observed_return,,0,0
+name:cho-jui hsieh,2020,B,5,,no_observed_return,,0,0
+name:james sharpnack,2020,B,5,,no_observed_return,,0,0
+name:jin peng zhou,2020,B,5,,no_observed_return,,0,0
+name:zhaoyue cheng,2020,B,5,,no_observed_return,,0,0
+name:felipe pérez,2020,B,5,,no_observed_return,,0,0
+name:maksims volkovs,2020,B,5,,no_observed_return,,0,0
+name:sami khenissi,2020,A,5,1,all_retain,conf/recsys/DamakKN21,1,0
+name:mariem boujelbene,2020,A,5,,no_observed_return,,0,0
+name:gourab k. patro,2020,A,5,,no_observed_return,,0,0
+name:abhijnan chakraborty,2020,A,5,,no_observed_return,,0,0
+name:ashmi banerjee,2020,A,5,,no_observed_return,,0,0
+name:bo-wen yuan,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-0505-445X,2020,A,5,,no_observed_return,,0,0
+name:jui-yang hsia,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0002-2231-4663,2020,A,5,1,none_retain,conf/recsys/LiuCZDHP021,1,0
+name:claudia hauff,2020,A,5,,no_observed_return,,0,0
+name:gonzalo a. ramos,2020,B,5,,no_observed_return,,0,0
+name:saleema amershi,2020,B,5,,no_observed_return,,0,0
+name:yagmur gizem cinar,2020,B,5,,no_observed_return,,0,0
+name:jean-michel renders,2020,B,5,,no_observed_return,,0,0
+name:fei mi,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0003-3240-3683,2020,A,5,,no_observed_return,,0,0
+orcid:0009-0001-7510-650X,2020,B,5,3,all_retain,conf/recsys/BendadaSHBC23,0,0
+orcid:0000-0002-2452-1041,2020,B,5,1,none_retain,conf/recsys/Salha-GalvanHCT21|conf/recsys/TranSHM21,1,0
+name:théo bontempelli,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0002-6617-4842,2020,A,5,,no_observed_return,,0,0
+name:denis kotkov,2020,A,5,,no_observed_return,,0,0
+name:kati launis,2020,A,5,,no_observed_return,,0,0
+name:mats neovius,2020,A,5,,no_observed_return,,0,0
+name:diarmuid o'reilly-morgan,2020,A,5,,no_observed_return,,0,0
+name:marlesson r. o. santana,2020,B,5,,no_observed_return,,0,0
+name:luckeciano c. melo,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0003-4803-3349,2020,B,5,,no_observed_return,,0,0
+name:bruno brandão,2020,B,5,,no_observed_return,,0,0
+name:anderson soares,2020,B,5,,no_observed_return,,0,0
+name:renan m. oliveira,2020,B,5,,no_observed_return,,0,0
+name:sandor caetano,2020,B,5,,no_observed_return,,0,0
+name:madeleine traverse,2020,A,5,,no_observed_return,,0,0
+name:trevor potter,2020,A,5,,no_observed_return,,0,0
+name:emma marriott,2020,A,5,,no_observed_return,,0,0
+name:daniel li,2020,A,5,,no_observed_return,,0,0
+name:chris haulk,2020,A,5,,no_observed_return,,0,0
+name:dalin guo,2020,A,5,,no_observed_return,,0,0
+name:ferenc huszar,2020,A,5,,no_observed_return,,0,0
+name:michael kneier,2020,A,5,,no_observed_return,,0,0
+name:sourav das,2020,A,5,,no_observed_return,,0,0
+name:yonatan fuchs,2020,A,5,,no_observed_return,,0,0
+name:avi caciularu,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0003-1236-2503,2020,A,5,4,none_retain,conf/recsys/FerraroE024,0,0
+orcid:0000-0003-1395-2345,2020,A,5,,no_observed_return,,0,0
+name:dmitri goldenberg,2020,B,5,,no_observed_return,,0,0
+name:javier albert,2020,B,5,,no_observed_return,,0,0
+name:lucas bernardi,2020,B,5,,no_observed_return,,0,0
+name:pablo estevez,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0001-9045-0141,2020,B,5,3,all_retain,conf/recsys/GhiyeBCV23,0,0
+orcid:0009-0000-0631-6100,2020,B,5,3,all_retain,conf/recsys/GhiyeBCV23,0,0
+name:chu-jen shao,2020,B,5,,no_observed_return,,0,0
+name:hao-ming fu,2020,B,5,,no_observed_return,,0,0
+name:pu-jen cheng,2020,B,5,,no_observed_return,,0,0
+name:andrés villa,2020,A,5,,no_observed_return,,0,0
+name:francisca cattan,2020,A,5,,no_observed_return,,0,0
+name:siyi liu,2020,B,5,,no_observed_return,,0,0
+orcid:0009-0003-5225-6366,2020,B,5,,no_observed_return,,0,0
+name:sung min cho,2020,B,5,2,none_retain,conf/recsys/RheeCS22,0,1
+name:eunhyeok park,2020,B,5,,no_observed_return,,0,0
+name:sungjoo yoo,2020,B,5,,no_observed_return,,0,0
+name:caojin zhang,2020,A,5,,no_observed_return,,0,0
+name:yicun liu,2020,A,5,,no_observed_return,,0,0
+name:yuanpu xie,2020,A,5,,no_observed_return,,0,0
+name:akshay gupta,2020,A,5,,no_observed_return,,0,0
+name:suvadip paul,2020,A,5,,no_observed_return,,0,0
+name:ikuhiro ihara,2020,A,5,,no_observed_return,,0,0
+name:prasang upadhyaya,2020,A,5,,no_observed_return,,0,0
+orcid:0009-0000-5798-8492,2020,A,5,4,all_retain,conf/recsys/FrolovMMO24,0,0
+name:valentin khrulkov,2020,A,5,,no_observed_return,,0,0
+orcid:0000-0003-1643-1166,2020,A,5,2,all_retain,conf/recsys/MelchiorreRGS22,0,1
+orcid:0000-0003-3195-8273,2020,A,5,3,none_retain,conf/recsys/PeintnerMZ23,0,0
+orcid:0009-0001-6645-8802,2020,A,5,4,all_retain,conf/recsys/Feely0LS24,0,0
+orcid:0000-0003-0290-9587,2020,A,5,4,all_retain,conf/recsys/Feely0LS24,0,0
+name:janhavi dahihande,2020,A,5,,no_observed_return,,0,0
+name:akshay jaiswal,2020,A,5,,no_observed_return,,0,0
+name:akshay anil pagar,2020,A,5,,no_observed_return,,0,0
+name:ajinkya thakare,2020,A,5,,no_observed_return,,0,0
+name:iraklis varlamis,2020,A,5,,no_observed_return,,0,0
+name:tushar shandhilya,2020,B,5,,no_observed_return,,0,0
+orcid:0000-0001-9272-8418,2020,B,5,3,none_retain,conf/recsys/JaiswalCS23,0,0
+name:farwa k. khan,2021,B,4,,no_observed_return,,0,0
+name:adrian flanagan,2021,B,4,,no_observed_return,,0,0
+name:kuan eeik tan,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-2831-6483,2021,B,4,,no_observed_return,,0,0
+name:muhammad ammad-ud-din,2021,B,4,,no_observed_return,,0,0
+name:yves raimond,2021,A,4,,no_observed_return,,0,0
+name:matús tomlein,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0003-0344-8620,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0003-0239-4237,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0002-3052-8290,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0001-8683-939X,2021,A,4,4,none_retain,conf/recsys/AirdSBAHMB25,0,0
+name:michal kompan,2021,A,4,,no_observed_return,,0,0
+name:andrea hrckova,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0002-9691-0310,2021,A,4,,no_observed_return,,0,0
+name:zhenrui yue,2021,A,4,1,all_retain,conf/recsys/YueZKSW22,1,0
+orcid:0000-0002-9139-8004,2021,A,4,1,all_retain,conf/recsys/HeZ0KDM22,1,0
+name:huimin zeng,2021,A,4,1,all_retain,conf/recsys/YueZKSW22,1,0
+orcid:0000-0001-7458-5281,2021,B,4,,no_observed_return,,0,0
+name:antoine ledent,2021,B,4,,no_observed_return,,0,0
+name:marius kloft,2021,B,4,,no_observed_return,,0,0
+orcid:0009-0008-0824-5471,2021,B,4,3,all_retain,conf/recsys/Balasubramanian24,0,0
+orcid:0009-0009-7619-874X,2021,B,4,3,all_retain,conf/recsys/Balasubramanian24,0,0
+name:joshua d. choe,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-4633-6867,2021,B,4,3,all_retain,conf/recsys/Balasubramanian24,0,0
+name:benjamin chapus,2021,A,4,,no_observed_return,,0,0
+orcid:0009-0002-9023-6772,2021,A,4,2,all_retain,conf/recsys/SguerraTH23,0,1
+orcid:0000-0001-5923-4440,2021,A,4,2,none_retain,conf/recsys/GhiyeBCV23,0,1
+name:khalil damak,2021,A,4,,no_observed_return,,0,0
+name:zhi bian,2021,B,4,,no_observed_return,,0,0
+name:shaojun zhou,2021,B,4,,no_observed_return,,0,0
+name:hao fu,2021,B,4,,no_observed_return,,0,0
+name:qihong yang,2021,B,4,,no_observed_return,,0,0
+name:zhenqi sun,2021,B,4,,no_observed_return,,0,0
+name:junjie tang,2021,B,4,,no_observed_return,,0,0
+name:guiquan liu,2021,B,4,,no_observed_return,,0,0
+name:kaikui liu,2021,B,4,,no_observed_return,,0,0
+name:xiaolong li,2021,B,4,,no_observed_return,,0,0
+name:yusuke narita,2021,A,4,,no_observed_return,,0,0
+name:shota yasui,2021,B,4,,no_observed_return,,0,0
+name:kohei yata,2021,B,4,,no_observed_return,,0,0
+orcid:0009-0001-7441-5773,2021,A,4,4,all_retain,conf/recsys/DuUT25,0,0
+orcid:0009-0000-6378-4365,2021,A,4,3,all_retain,conf/recsys/ShimizuTKKNS24,0,0
+name:kazuki mogi,2021,A,4,,no_observed_return,,0,0
+orcid:0009-0000-8249-2659,2021,A,4,4,all_retain,conf/recsys/DuUT25,0,0
+name:yikun xian,2021,A,4,,no_observed_return,,0,0
+name:tong zhao,2021,A,4,,no_observed_return,,0,0
+name:jin li,2021,A,4,,no_observed_return,,0,0
+name:jim chan,2021,A,4,,no_observed_return,,0,0
+name:andrey kan,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0003-4679-9500,2021,A,4,,no_observed_return,,0,0
+name:xin luna dong,2021,A,4,,no_observed_return,,0,0
+name:christos faloutsos,2021,A,4,,no_observed_return,,0,0
+name:s. muthukrishnan,2021,A,4,,no_observed_return,,0,0
+name:diego antognini,2021,A,4,,no_observed_return,,0,0
+name:quentin villermet,2021,B,4,,no_observed_return,,0,0
+name:jérémie poiroux,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-0886-5423,2021,A,4,4,mixed,conf/recsys/MelchiorreEMEHM25|conf/recsys/SguerraELM25|conf/recsys/TranSMBM25,0,0
+orcid:0000-0001-8563-6881,2021,B,4,,no_observed_return,,0,0
+name:camille roth,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0001-6091-8305,2021,B,4,3,none_retain,conf/recsys/Tommasel24,0,0
+orcid:0000-0002-1130-8065,2021,B,4,,no_observed_return,,0,0
+name:daniela godoy,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-0103-8778,2021,B,4,,no_observed_return,,0,0
+name:julien velcin,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-0494-0169,2021,B,4,,no_observed_return,,0,0
+name:ali montazeralghaem,2021,B,4,,no_observed_return,,0,0
+name:james allan,2021,B,4,,no_observed_return,,0,0
+name:philip s. thomas,2021,B,4,,no_observed_return,,0,0
+name:xin zhou,2021,B,4,,no_observed_return,,0,0
+name:yang li,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-0884-9597,2021,A,4,,no_observed_return,,0,0
+name:sinno jialin pan,2021,A,4,,no_observed_return,,0,0
+name:anxiang zeng,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0002-1753-8099,2021,A,4,4,none_retain,conf/recsys/ChengHJ25,0,0
+name:chia-jung lee,2021,A,4,,no_observed_return,,0,0
+name:bahareh sarrafzadeh,2021,A,4,,no_observed_return,,0,0
+name:brent j. hecht,2021,A,4,,no_observed_return,,0,0
+name:jaime teevan,2021,A,4,,no_observed_return,,0,0
+name:susan t. dumais,2021,A,4,,no_observed_return,,0,0
+name:florian wilhelm,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-3612-709X,2021,A,4,2,all_retain,conf/recsys/LiuWLZWY023,0,1
+name:pengxiang cheng,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0003-2943-7997,2021,A,4,3,none_retain,conf/recsys/XiLLCZZCT0024,0,0
+orcid:0000-0002-1607-3402,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-1133-9379,2021,B,4,2,none_retain,conf/recsys/ZhouGXYHKW023,0,1
+orcid:0000-0002-5344-1884,2021,B,4,2,none_retain,conf/recsys/ZhuW0S23,0,1
+name:shengsheng wang,2021,B,4,,no_observed_return,,0,0
+name:chieh lo,2021,A,4,,no_observed_return,,0,0
+name:hongliang yu,2021,A,4,,no_observed_return,,0,0
+name:xin yin,2021,A,4,,no_observed_return,,0,0
+name:krutika shetty,2021,A,4,,no_observed_return,,0,0
+name:changchen he,2021,A,4,,no_observed_return,,0,0
+name:kathy hu,2021,A,4,,no_observed_return,,0,0
+name:justin m. platz,2021,A,4,,no_observed_return,,0,0
+name:adam ilardi,2021,A,4,,no_observed_return,,0,0
+orcid:0000-0002-1860-0122,2021,B,4,1,all_retain,conf/recsys/0001MO22,1,1
+orcid:0000-0003-3143-279X,2021,B,4,1,mixed,conf/recsys/0001MO22|conf/recsys/PetrovM22,1,1
+orcid:0000-0003-4701-3223,2021,B,4,1,all_retain,conf/recsys/0001MO22,1,1
+name:alon ben horin,2021,A,4,,no_observed_return,,0,0
+name:aravind sankar,2021,B,4,,no_observed_return,,0,0
+orcid:0009-0009-1205-9492,2021,B,4,3,all_retain,conf/recsys/WangRS24,0,0
+name:adit krishnan,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-3315-6055,2021,B,4,3,all_retain,conf/recsys/WangRS24,0,0
+name:jérémie rappaz,2021,A,4,,no_observed_return,,0,0
+name:karl aberer,2021,A,4,,no_observed_return,,0,0
+name:daichi amagata,2021,B,4,1,all_retain,conf/recsys/HirataAFH22,1,0
+name:takahiro hara,2021,B,4,1,all_retain,conf/recsys/HirataAFH22,1,0
+name:ambareesh revanur,2021,B,4,,no_observed_return,,0,0
+name:vijay kumar,2021,B,4,,no_observed_return,,0,0
+name:deepthi sharma,2021,B,4,,no_observed_return,,0,0
+name:edis asotic,2021,A,4,,no_observed_return,,0,0
+orcid:0009-0007-5811-1079,2021,B,4,3,all_retain,conf/recsys/Raziperchikolaei24,0,0
+name:guannan liang,2021,B,4,,no_observed_return,,0,0
+orcid:0009-0001-8430-5391,2021,B,4,3,all_retain,conf/recsys/Raziperchikolaei24,0,0
+orcid:0000-0002-1921-8304,2021,A,4,2,all_retain,conf/recsys/MancinoFBMNS23,0,1
+orcid:0000-0001-8027-9475,2021,A,4,2,all_retain,conf/recsys/MancinoFBMNS23,0,1
+name:lorenzo minto,2021,B,4,,no_observed_return,,0,0
+name:moritz haller,2021,B,4,,no_observed_return,,0,0
+name:benjamin livshits,2021,B,4,,no_observed_return,,0,0
+name:hamed haddadi,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-4034-2211,2021,A,4,1,all_retain,conf/recsys/LiangW22,1,0
+name:marco polignano,2021,A,4,,no_observed_return,,0,0
+name:yusan lin,2021,A,4,1,all_retain,conf/recsys/ChenLPWYLZWY22,1,0
+orcid:0000-0001-8265-0602,2021,A,4,1,all_retain,conf/recsys/ChenLPWYLZWY22,1,1
+name:aghiles salah,2021,A,4,,no_observed_return,,0,0
+name:thanh-binh tran,2021,A,4,,no_observed_return,,0,0
+name:gabriel de souza pereira moreira,2021,B,4,,no_observed_return,,0,0
+name:sara rabhi,2021,B,4,,no_observed_return,,0,0
+name:jeongmin lee,2021,B,4,,no_observed_return,,0,0
+name:ronay ak,2021,B,4,,no_observed_return,,0,0
+name:even oldridge,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0003-1782-5554,2021,B,4,,no_observed_return,,0,0
+orcid:0000-0002-5842-838X,2021,B,4,1,none_retain,conf/recsys/ChenHNPC022,1,1
+name:yuyan wang,2021,A,4,,no_observed_return,,0,0
+name:can xu,2021,A,4,1,all_retain,conf/recsys/ChenXGJKC22,1,0
+name:ya le,2021,A,4,,no_observed_return,,0,0
+name:mohit sharma,2021,A,4,,no_observed_return,,0,0
+name:lee richardson,2021,A,4,,no_observed_return,,0,0
+name:su-lin wu,2021,A,4,,no_observed_return,,0,0
+name:yingcan wei,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0003-1776-8000,2022,B,3,2,all_retain,conf/recsys/LiuZKSZLZLW24,0,1
+name:fan yu,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-8367-1939,2022,B,3,2,all_retain,conf/recsys/LiuZKSZLZLW24,0,1
+name:jie liu,2022,B,3,,no_observed_return,,0,0
+name:ji shi,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-1072-2651,2022,B,3,2,all_retain,conf/recsys/LiuZKSZLZLW24,0,1
+name:giovanni gabbolini,2022,A,3,,no_observed_return,,0,0
+name:pannaga shivaswamy,2022,B,3,,no_observed_return,,0,0
+name:dario garcía-garcía,2022,B,3,,no_observed_return,,0,0
+name:wei cai,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0001-9276-7679,2022,A,3,,no_observed_return,,0,0
+name:zhechao yu,2022,A,3,,no_observed_return,,0,0
+name:congfu xu,2022,A,3,,no_observed_return,,0,0
+name:tzoof avny brosh,2022,A,3,,no_observed_return,,0,0
+name:amit livne,2022,A,3,,no_observed_return,,0,0
+name:mark last,2022,A,3,,no_observed_return,,0,0
+name:handong zhao,2022,A,3,,no_observed_return,,0,0
+name:tong yu,2022,A,3,,no_observed_return,,0,0
+name:sungchul kim,2022,A,3,,no_observed_return,,0,0
+name:fan du,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0001-7328-2924,2022,B,3,,no_observed_return,,0,0
+name:ning liu,2022,B,3,,no_observed_return,,0,0
+name:jingsong yuan,2022,B,3,,no_observed_return,,0,0
+name:huafeng yang,2022,B,3,,no_observed_return,,0,0
+name:jiandong zhang,2022,B,3,,no_observed_return,,0,0
+orcid:0009-0006-9030-5597,2022,A,3,2,all_retain,conf/recsys/ElsayedRS24,0,1
+orcid:0000-0002-6404-1392,2022,A,3,,no_observed_return,,0,0
+name:ziyi kou,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0002-7480-6889,2022,A,3,,no_observed_return,,0,0
+name:menghai pan,2022,A,3,,no_observed_return,,0,0
+name:lan wang,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0002-9807-2963,2022,A,3,1,all_retain,conf/recsys/Chen0LYF0D023|conf/recsys/ChenZLYZH023|conf/recsys/LaiCY0C023,1,0
+orcid:0000-0002-1538-3644,2022,A,3,1,all_retain,conf/recsys/Chen0LYF0D023,1,0
+orcid:0000-0003-4422-9889,2022,A,3,1,all_retain,conf/recsys/Chen0LYF0D023|conf/recsys/ChenZLYZH023,1,0
+name:roberto pellegrini,2022,B,3,,no_observed_return,,0,0
+name:wenjie zhao,2022,B,3,,no_observed_return,,0,0
+name:iain murray,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0003-0842-568X,2022,A,3,,no_observed_return,,0,0
+name:dipankar das,2022,A,3,,no_observed_return,,0,0
+name:prakash mandayam comar,2022,A,3,,no_observed_return,,0,0
+name:david zhao,2022,A,3,,no_observed_return,,0,0
+name:lin ning,2022,B,3,,no_observed_return,,0,0
+name:steve chien,2022,B,3,,no_observed_return,,0,0
+name:shuang song,2022,B,3,,no_observed_return,,0,0
+name:mei chen,2022,B,3,,no_observed_return,,0,0
+name:yunqi xue,2022,B,3,,no_observed_return,,0,0
+name:devora berlowitz,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-0911-3605,2022,A,3,1,all_retain,conf/recsys/PetrovM23,1,1
+orcid:0000-0002-2588-2674,2022,B,3,,no_observed_return,,0,0
+name:kyogu lee,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-1440-911X,2022,A,3,3,none_retain,conf/recsys/MengZW0FH00G25|conf/recsys/Zhao0LW0R25,0,0
+name:yingqiang ge,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0003-0865-5223,2022,A,3,,no_observed_return,,0,0
+name:amélie marian,2022,A,3,,no_observed_return,,0,0
+name:dilina chandika rajapakse,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0003-4056-4014,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-4435-4017,2022,A,3,3,all_retain,conf/recsys/Chen00P25,0,0
+name:mingkai he,2022,A,3,,no_observed_return,,0,0
+name:yongxin ni,2022,A,3,,no_observed_return,,0,0
+name:maryam aziz,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0003-0405-2441,2022,A,3,,no_observed_return,,0,0
+name:kevin jamieson,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0001-8827-3780,2022,A,3,,no_observed_return,,0,0
+name:javed a. aslam,2022,A,3,,no_observed_return,,0,0
+name:simone borg bruun,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-7001-4817,2022,B,3,3,all_retain,conf/recsys/RampiselaMRSL25,0,0
+orcid:0000-0003-2600-2701,2022,B,3,3,all_retain,conf/recsys/RampiselaMRSL25,0,0
+name:nir zabari,2022,A,3,,no_observed_return,,0,0
+name:bhumika,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0001-6205-4096,2022,B,3,,no_observed_return,,0,0
+name:chen yang,2022,B,3,3,all_retain,conf/recsys/0005L0YBLLZW25,0,0
+orcid:0000-0002-0747-8010,2022,B,3,1,all_retain,conf/recsys/ZhengHZSZ23,1,1
+dblp:24/4470-21,2022,B,3,1,all_retain,conf/recsys/ZhengHZSZ23,1,0
+name:tao zhang,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-9777-9676,2022,B,3,1,mixed,conf/recsys/SunXZZLW23|conf/recsys/ZhaoZWZPCW23|conf/recsys/ZhaoZXCDW23,1,1
+orcid:0000-0002-8333-6196,2022,B,3,1,all_retain,conf/recsys/SunXZZLW23|conf/recsys/ZhaoZWZPCW23|conf/recsys/ZhengHZSZ23,1,1
+orcid:0000-0002-0398-0900,2022,B,3,,no_observed_return,,0,0
+name:cunxiang yin,2022,B,3,,no_observed_return,,0,0
+name:yancheng he,2022,B,3,,no_observed_return,,0,0
+name:guoqiang xu,2022,B,3,,no_observed_return,,0,0
+name:jing cai,2022,B,3,,no_observed_return,,0,0
+name:leeven luo,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-7524-5999,2022,B,3,,no_observed_return,,0,0
+name:vince gatto,2022,A,3,,no_observed_return,,0,0
+name:devanshu jain,2022,A,3,,no_observed_return,,0,0
+name:aviral kumar,2022,A,3,,no_observed_return,,0,0
+name:navid rekabsaz,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0003-1850-2626,2022,A,3,2,all_retain,conf/recsys/GanhorMHNS24,0,1
+orcid:0000-0002-1031-4746,2022,A,3,,no_observed_return,,0,0
+name:gabriel bénédict,2022,A,3,,no_observed_return,,0,0
+name:mateo gutierrez granada,2022,A,3,,no_observed_return,,0,0
+name:daan odijk,2022,A,3,,no_observed_return,,0,0
+name:shijie geng,2022,A,3,,no_observed_return,,0,0
+name:zuohui fu,2022,A,3,,no_observed_return,,0,0
+name:karthik shivaram,2022,B,3,,no_observed_return,,0,0
+name:ping liu,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0001-8845-3706,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0001-5123-9992,2022,B,3,,no_observed_return,,0,0
+name:aron culotta,2022,B,3,,no_observed_return,,0,0
+name:shuyang li,2022,A,3,,no_observed_return,,0,0
+name:bodhisattwa prasad majumder,2022,A,3,,no_observed_return,,0,0
+name:kohei hirata,2022,A,3,,no_observed_return,,0,0
+name:sumio fujita,2022,A,3,,no_observed_return,,0,0
+orcid:0000-0001-5226-8736,2022,A,3,1,all_retain,conf/recsys/ChenZLYZH023,1,0
+orcid:0000-0003-2234-3226,2022,A,3,1,all_retain,conf/recsys/ChenZLYZH023,1,0
+name:kiwan maeng,2022,B,3,,no_observed_return,,0,0
+name:haiyu lu,2022,B,3,,no_observed_return,,0,0
+name:luca melis,2022,B,3,,no_observed_return,,0,0
+name:john nguyen,2022,B,3,,no_observed_return,,0,0
+name:mike rabbat,2022,B,3,,no_observed_return,,0,0
+name:carole-jean wu,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0002-3918-3065,2022,B,3,1,none_retain,conf/recsys/CurmeiK0S23,1,0
+name:andreas a. haupt,2022,B,3,,no_observed_return,,0,0
+name:benjamin recht,2022,B,3,,no_observed_return,,0,0
+name:dylan hadfield-menell,2022,B,3,,no_observed_return,,0,0
+name:chen almagor,2022,B,3,,no_observed_return,,0,0
+name:yedid hoshen,2022,B,3,,no_observed_return,,0,0
+orcid:0000-0001-5036-3780,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0009-4922-2011,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-3165-6136,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-2635-9420,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1714-1996,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1701-0286,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-0650-9521,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-3685-3606,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0005-6194-3939,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-4214-7858,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1427-4139,2023,A,2,1,all_retain,conf/recsys/ZhaoCHS024,1,1
+orcid:0000-0002-3853-6308,2023,A,2,1,all_retain,conf/recsys/ZhaoCHS024,1,0
+orcid:0000-0001-9390-8234,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5185-8387,2023,A,2,1,all_retain,conf/recsys/ZhaoCHS024,1,0
+orcid:0000-0001-6132-5843,2023,A,2,1,all_retain,conf/recsys/ZhaoCHS024,1,0
+orcid:0000-0001-6658-2371,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4360-0754,2023,A,2,1,none_retain,conf/recsys/0007QLL024|conf/recsys/SunYLW0024,1,0
+orcid:0000-0003-3750-2533,2023,A,2,1,all_retain,conf/recsys/WangLLCZT0024|conf/recsys/XiLLCZZCT0024|conf/recsys/YangCZZDGZDT24,1,0
+orcid:0009-0003-9313-6408,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8492-3069,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0009-3560-6444,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0004-9328-7019,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-0573-8050,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0924-4741,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-0166-7590,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-5856-9246,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0002-7566-6811,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-9046-3206,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-2887-3125,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-6537-7171,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6711-553X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-7181-4939,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5186-8454,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5666-8320,2023,A,2,1,mixed,conf/recsys/XiLLCZZCT0024|conf/recsys/ZhuJLQD024,1,0
+orcid:0000-0002-7791-5511,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8132-6250,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4414-8122,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8349-3626,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-3683-4034,2023,A,2,2,all_retain,conf/recsys/LaiJZZDCLW25|conf/recsys/LaiJZZZDLW25,0,1
+orcid:0000-0003-0805-0355,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4207-3374,2023,A,2,2,all_retain,conf/recsys/LaiJZZZDLW25,0,1
+orcid:0000-0001-8498-9589,2023,A,2,2,all_retain,conf/recsys/LaiJZZDCLW25|conf/recsys/LaiJZZZDLW25,0,1
+orcid:0000-0001-8865-839X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5495-0827,2023,A,2,2,all_retain,conf/recsys/LaiJZZDCLW25|conf/recsys/LaiJZZZDLW25,0,1
+orcid:0000-0001-6164-5361,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1104-395X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-4480-169X,2023,A,2,1,all_retain,conf/recsys/ChuaD0WZO24,1,0
+orcid:0009-0007-8741-460X,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0002-7948-0758,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2839-0832,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-7320-9508,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2846-7652,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8673-1477,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4200-0423,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0005-1795-9175,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-4442-3825,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4149-839X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6763-5236,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0003-4657-3648,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5169-3180,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0005-7151-4257,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7779-1208,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5451-6617,2023,A,2,,no_observed_return,,0,0
+name:sunghun kim,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-4621-5213,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-3170-5647,2023,A,2,1,none_retain,conf/recsys/QuXXKS24|conf/recsys/ZhangXL0RL0KRR24,1,0
+orcid:0000-0002-0273-5946,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0007-2070-141X,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0006-5685-316X,2023,A,2,,no_observed_return,,0,0
+dblp:00/5012-16,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0007-6828-4424,2023,B,2,1,none_retain,conf/recsys/TomitaY24,1,0
+orcid:0000-0001-9026-0495,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-2827-1246,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-9584-4764,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0005-6145-0288,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0006-0320-7068,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-7975-0651,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-3447-5349,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-9311-102X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3321-5556,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-8356-878X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0965-9058,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-7758-8904,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4763-6060,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5571-3436,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-4570-643X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-6016-6465,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0004-6298-5711,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8573-3857,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-6412-8386,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1851-5390,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-0152-2460,2023,A,2,2,all_retain,conf/recsys/VandenbrouckeMM25,0,1
+orcid:0000-0002-9820-7653,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-2561-0932,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-0345-7770,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4771-7159,2023,A,2,1,none_retain,conf/recsys/VandenbrouckeS24,1,1
+orcid:0000-0001-6371-4906,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0006-2440-0596,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4356-4183,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-0214-4812,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0004-7793-0860,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0009-7783-9035,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-0570-6796,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-6979-1715,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-2228-0333,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4016-5048,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-9170-7009,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6680-160X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6441-4390,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5209-6268,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-7430-4961,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1113-8094,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5970-880X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-6653-3788,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0725-2211,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2062-1512,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6579-3441,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5660-766X,2023,A,2,2,all_retain,conf/recsys/ZhangY0ZXZY25,0,1
+orcid:0000-0001-5264-3305,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1525-1067,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7422-630X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-8365-7822,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0000-7959-9914,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0001-8076-2958,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0008-4663-8866,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-2165-7303,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0006-9449-2596,2023,A,2,1,all_retain,conf/recsys/LiLP024,1,0
+orcid:0000-0002-9641-2848,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0005-3370-9424,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-3621-5965,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-3010-7899,2023,A,2,2,all_retain,conf/recsys/0005L0YBLLZW25,0,1
+orcid:0000-0001-9138-1272,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-7337-524X,2023,A,2,2,all_retain,conf/recsys/MohammadiPMZ25,0,1
+orcid:0000-0003-3934-6941,2023,A,2,2,all_retain,conf/recsys/MohammadiPMZ25,0,1
+orcid:0000-0001-7212-7623,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-8227-8820,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-3448-4878,2023,A,2,,no_observed_return,,0,0
+name:chengxi li,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-2852-9910,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-0751-2602,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5976-0707,2023,A,2,,no_observed_return,,0,0
+name:yiqi wang,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-6755-871X,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0009-9114-7668,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2901-9608,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2465-4941,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0000-8749-5912,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0004-7398-4706,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-6817-626X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-3764-737X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-8051-1278,2023,B,2,,no_observed_return,,0,0
+dblp:54/4089-45,2023,B,2,1,none_retain,conf/recsys/SunYLW0024,1,0
+dblp:195/4399-1,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0048-1687,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-1891-5666,2023,B,2,1,none_retain,conf/recsys/Zhang00GZZG0Y24,1,0
+orcid:0000-0003-0144-1775,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-9932-2971,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0005-7643-458X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-0970-9214,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-9397-4180,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0004-3922-0948,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0000-3140-0021,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0007-4566-8767,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-7308-938X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7159-4975,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-2942-1576,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5604-7527,2023,A,2,1,all_retain,conf/recsys/LiSMSZ24,1,0
+orcid:0000-0003-2728-9724,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5292-2945,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4449-5247,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1134-2877,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1603-4996,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7170-111X,2023,A,2,1,none_retain,conf/recsys/WangLZCZ0L24,1,1
+orcid:0000-0002-9000-857X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-5274-5205,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-7561-5646,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-7886-9238,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0007-8662-3696,2023,B,2,,no_observed_return,,0,0
+dblp:24/4470-8,2023,B,2,2,none_retain,conf/recsys/ShiX0Z00Y25,0,1
+orcid:0000-0002-3636-3618,2023,B,2,1,none_retain,conf/recsys/ChenSJCZLLG024|conf/recsys/SuCWWZZWG24,1,1
+orcid:0000-0003-0419-5514,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5617-1659,2023,B,2,,no_observed_return,,0,0
+dblp:51/3710-254,2023,B,2,2,all_retain,conf/recsys/Liu0MG25,0,1
+orcid:0000-0002-5139-9483,2023,B,2,2,all_retain,conf/recsys/Liu0MG25,0,1
+orcid:0000-0001-7008-3380,2023,B,2,2,all_retain,conf/recsys/Liu0MG25,0,1
+orcid:0000-0001-9543-8889,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0002-5442-2121,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0003-2711-047X,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0002-1850-3848,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2997-3386,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-3620-3769,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-4699-121X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4896-3506,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-0306-7310,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-5828-9842,2023,A,2,2,all_retain,conf/recsys/Bao0LZSFC25,0,1
+orcid:0000-0001-8472-7992,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7935-1222,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-4795-6205,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4957-9140,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8993-0751,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-9895-9927,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2930-5057,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2692-7504,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4973-8458,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-7115-8986,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0007-5748-9571,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5167-285X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3153-5177,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-2335-289X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-1162-106X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-5024-3786,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5778-975X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0108-3146,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3550-8352,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-1460-7678,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6849-8771,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0009-7547-7958,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-5649-6910,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-8441-8791,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-9519-5741,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4838-7828,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-5303-9641,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-9688-7691,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-5898-3404,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0006-3547-9615,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0005-4747-3088,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2230-4219,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0008-8864-915X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-9744-3443,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-6155-1741,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-0778-3813,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-5696-9732,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8933-7117,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0006-7763-5575,2023,B,2,1,all_retain,conf/recsys/SpisakBHP24,1,0
+orcid:0000-0002-5482-0886,2023,B,2,1,all_retain,conf/recsys/SpisakBHP24,1,0
+orcid:0000-0003-1963-0283,2023,B,2,1,all_retain,conf/recsys/SpisakBHP24,1,0
+orcid:0000-0001-8082-4509,2023,B,2,1,all_retain,conf/recsys/SpisakBHP24,1,1
+orcid:0000-0003-2808-6929,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-7181-2052,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-9062-3428,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-4130-6930,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6453-3242,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0003-0752-1132,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-7746-2468,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-3532-4323,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0008-7088-0337,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-1066-9686,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0009-4214-2174,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-2031-7545,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-7987-8446,2023,A,2,2,all_retain,conf/recsys/LiHIB25,0,1
+orcid:0000-0002-4845-0946,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0000-2652-5129,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-8527-2504,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-7741-0537,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0004-5180-4540,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3931-3886,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-8777-0678,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8158-7453,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0004-6778-0344,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0009-0108-289X,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-0200-1484,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0002-4027-0083,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-3160-7115,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-0627-9722,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-4669-9374,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5541-4919,2023,A,2,1,all_retain,conf/recsys/GanhorMHNS24,1,0
+orcid:0009-0006-0612-5877,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-9576-2080,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-8345-4232,2023,A,2,1,all_retain,conf/recsys/SpilloFMMS24,1,0
+orcid:0000-0002-1954-7271,2023,A,2,1,all_retain,conf/recsys/SpilloFMMS24,1,0
+orcid:0000-0001-7379-1411,2023,A,2,1,all_retain,conf/recsys/SpilloFMMS24,1,0
+orcid:0000-0002-6612-5856,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-0612-6320,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0071-7856,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0007-1906-0432,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-6324-6284,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0000-7085-3306,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-8262-7207,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0003-4691-3526,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-7731-1892,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0626-7905,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-8709-7241,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2762-721X,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0003-5389-1230,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1094-1675,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-9254-8529,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0007-9364-0064,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-0540-5846,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-1988-792X,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3388-2316,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-1939-8963,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-6053-3015,2023,B,2,2,mixed,conf/recsys/DokoupilBP25|conf/recsys/FabbriB25,0,1
+orcid:0000-0003-4668-2476,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-1423-628X,2023,B,2,2,all_retain,conf/recsys/DokoupilBP25,0,1
+orcid:0000-0001-9893-3076,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6196-0564,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-6190-7587,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0001-4095-6432,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0004-1618-8981,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-3308-8825,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2116-6822,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-2919-3566,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0009-5336-8160,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-5114-7048,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0003-1181-8337,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0008-6981-3575,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-2768-5308,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8342-7875,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0002-8793-3315,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-6184-4771,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0006-0554-0761,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0001-8364-3746,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-1158-9095,2023,A,2,1,all_retain,conf/recsys/TranSSH24,1,1
+orcid:0009-0001-5910-0204,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-0251-465X,2023,A,2,,no_observed_return,,0,0
+orcid:0000-0002-5199-1428,2023,A,2,2,all_retain,conf/recsys/Bao0LZSFC25,0,1
+orcid:0000-0002-9517-8797,2023,A,2,,no_observed_return,,0,0
+orcid:0009-0001-4760-2733,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8894-9592,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-9885-2230,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-4820-987X,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0005-8744-7693,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0002-1846-2436,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0003-0788-0576,2023,B,2,,no_observed_return,,0,0
+orcid:0009-0008-8753-7674,2023,B,2,,no_observed_return,,0,0
+orcid:0000-0001-8735-2516,2023,B,2,,no_observed_return,,0,0
